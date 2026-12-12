@@ -1,0 +1,62 @@
+[
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X[-120, 48] Y(-31, 30) Z[-350, -307] mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R3 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-108.5, 36.5) Y(-16, 31) Z(-351, -306) mm"
+  },
+  {
+    "operation": "cut",
+    "detail": "Dry uprights beside removable pan"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-108.5, 36.5) Y(-32, -20) Z(-351, -306) mm"
+  },
+  {
+    "operation": "cut",
+    "detail": "Leave 4 mm pan bridge"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-108.5, 36.5) Y(-16, -3.7) Z(-310, -307) mm"
+  },
+  {
+    "operation": "union",
+    "detail": "Front sill with collar land"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-108.5, 36.5) Y(-16, -3.7) Z(-350, -347) mm"
+  },
+  {
+    "operation": "union",
+    "detail": "Rear sill with collar land"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X[-61.5, -10.5] Y[-11, -5.5] Z(-311, -306) mm"
+  },
+  {
+    "operation": "cut",
+    "detail": "Clear window for nonprinted overflow"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-116, 44) Y(28.5, 31) Z(-348, -309) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R5 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "cut",
+    "detail": "Inset liner bearing"
+  }
+]

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img" aria-labelledby="title desc">
+<title id="title">Rear overflow alternatives, section at X −36</title>
+<desc id="desc">At left a duct crosses the wall. At right a longer drawer with a lowered rim reaches under a free lip. Each detail uses the same scale.</desc>
+<defs>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="5" height="5" fill="#e8eceb"/><path d="M0 0V5" stroke="#b4c3c7" stroke-width="1"/></pattern>
+<g id="common">
+<path d="M170 72H330V144H170Z" fill="url(#hatch)" stroke="#637785"/>
+<text x="250" y="111" text-anchor="middle" font-size="15">C01 plate</text>
+<path d="M15 144H85V240H15" fill="#c4dfe9"/>
+<path d="M15 144H85" stroke="#40778c" stroke-dasharray="5 3"/>
+<path d="M15 240H86V264H15" fill="#536672"/>
+<text x="25" y="191" font-size="14">W09</text>
+<text x="25" y="211" font-size="13">−6 high</text>
+<path d="M15 120H85" stroke="#95a4ae" stroke-dasharray="3 4"/>
+<text x="15" y="109" font-size="13">−4 rim</text>
+</g>
+</defs>
+<rect width="760" height="390" fill="#fff"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#1d303b">
+<path d="M380 22V364" stroke="#dde2e5"/>
+<g transform="translate(19 0)">
+<text x="15" y="35" font-weight="600" font-size="18">A   /   Sealed connection</text>
+<use href="#common"/>
+<path d="M86 120H110V150H86ZM86 192H110V264H86Z" fill="#536672"/>
+<path d="M86 150L110 150L254 162V168L110 156H86ZM86 186H110L254 198V192L110 180H86Z" fill="#223e4d"/>
+<path d="M85 156H110L254 168V192L110 180H85Z" fill="#c4dfe9"/>
+<path d="M230 156H254V162L230 160ZM230 196L254 198V289H230Z" fill="#536672"/>
+<path d="M254 204H330V289H254Z" fill="#c4dfe9"/>
+<path d="M230 150V206" stroke="#ad5027" stroke-width="2" stroke-dasharray="4 2"/>
+<path d="M159 316V283L227 203" stroke="#ad5027" fill="none"/>
+<text x="290" y="235" text-anchor="middle" font-size="14">W19</text>
+<text x="291" y="255" text-anchor="middle" font-size="13">−11 high</text>
+<text x="15" y="339" font-size="16" fill="#914622">Joint crosses the rear wall</text>
+<text x="15" y="362" font-size="14">1 mm from the bore floor to high water</text>
+</g>
+<g transform="translate(402 0)">
+<text x="15" y="35" font-weight="600" font-size="18">B2   /   Open drop</text>
+<use href="#common"/>
+<path d="M86 153H110V264H86Z" fill="#536672"/>
+<path d="M86 153H110L158 156V162L110 159H86Z" fill="#203e4d"/>
+<path d="M84 144H110L158 147V156L110 153H84Z" fill="#c4dfe9"/>
+<path d="M122 174H146V289H122Z" fill="#536672"/>
+<path d="M146 222H330V289H146Z" fill="#c4dfe9"/>
+<path d="M154 156L170 217" fill="none" stroke="#3c8099" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M121 161V174M118 161H125M118 174H125" stroke="#ad5027" stroke-width="1.5"/>
+<path d="M193 316V299L148 172" stroke="#ad5027" fill="none"/>
+<text x="252" y="250" text-anchor="middle" font-size="14">W19</text>
+<text x="252" y="270" text-anchor="middle" font-size="13">−12.5 high</text>
+<text x="15" y="339" font-size="16" fill="#914622">1 mm minimum vertical gap</text>
+<text x="15" y="362" font-size="14">0.75 mm available above the spill crest</text>
+</g></g></svg>

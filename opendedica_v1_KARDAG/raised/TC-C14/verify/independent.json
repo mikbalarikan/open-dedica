@@ -1,0 +1,169 @@
+{
+  "id": "TC-C14",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "legacy_cord_d",
+      "from": 7,
+      "to": 7.125,
+      "observed": {
+        "box": [
+          85.0,
+          20.0,
+          -304.0,
+          105.0,
+          40.0,
+          -292.0
+        ],
+        "volume": 1430.7971407,
+        "centre": [
+          95.0,
+          30.0,
+          -299.2016518
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 1441.803916,
+        "faces": {
+          "Plane": 4,
+          "Cone": 2,
+          "Cylinder": 5
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 16.6406236,
+        "centre_mm": 0.0138149,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C14.step": "1e5f2a394eab3fc147c6859e51792ee8877d963e46d64114dd56d68dd85f440c",
+    "TC-C14.stl": "a6f3d257a7e28a3c2e4e4fecbb4bcf21de4a9121a427ffb318bb4b122b57fa87",
+    "features.json": "8798dc87ab4f2de9f208d91ab63ca510b17e1753e36531245a88b02d8a592bb4",
+    "params.json": "69dc47f5fbfa05effdbe3f18e917b38519919e283737b16a748141117555d8be",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "revolve",
+      "detail": "Stepped cord-entry and strain-relief purchasing proxy"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Confirm cord diameter range and actual jacket. Select documented one-piece insulating entry for the unchanged panel.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Obtain its profile, retention, compression and strain data. Register axis along Z.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Check seating, cable bend and release envelope with rating label in place.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        85.0,
+        20.0,
+        -304.0,
+        105.0,
+        40.0,
+        -292.0
+      ],
+      "volume": 1447.4377643,
+      "centre": [
+        95.0,
+        30.0,
+        -299.1878369
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      85.0,
+      20.0,
+      -304.0,
+      105.0,
+      40.0,
+      -292.0
+    ],
+    "volume": 1447.4377643,
+    "centre": [
+      95.0,
+      30.0,
+      -299.1878369
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1439.8649643,
+    "faces": {
+      "Plane": 4,
+      "Cone": 2,
+      "Cylinder": 5
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      85.0,
+      20.0,
+      -304.0,
+      105.0,
+      40.0,
+      -292.0
+    ],
+    "volume": 1447.4377643,
+    "centre": [
+      95.0,
+      30.0,
+      -299.1878369
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1439.8649643,
+    "faces": {
+      "Plane": 4,
+      "Cone": 2,
+      "Cylinder": 5
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 1776,
+    "facets": 3552,
+    "bounds": [
+      85.0,
+      20.0,
+      -304.0,
+      105.0,
+      40.0,
+      -292.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 1446.9287766,
+    "volume_error_pct": 0.035165
+  }
+}

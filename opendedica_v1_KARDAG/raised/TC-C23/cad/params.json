@@ -1,0 +1,33 @@
+{
+  "part": "TC-C23",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "rest_y_mm": 34,
+    "rest_y_limit_mm": 36.9,
+    "grid_y_trial_mm": [
+      28,
+      34
+    ],
+    "grid_x_trial_mm": [
+      -69,
+      50.75
+    ],
+    "grid_z_trial_mm": [
+      -9,
+      73
+    ],
+    "rib_count_trial": 16,
+    "rib_width_trial_mm": 4.25,
+    "flag_axis_trial_xz_mm": [
+      -55,
+      62
+    ],
+    "flag_clear_d_trial_mm": 10,
+    "locked_low_y_mm": 132.295552,
+    "cup_min_mm": 95
+  },
+  "revision": "D12 · dimensional development only"
+}

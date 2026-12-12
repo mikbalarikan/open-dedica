@@ -1,0 +1,36 @@
+{
+  "part": "TC-F22",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "qty": 4,
+    "x_abs": 110,
+    "z": [
+      -295,
+      90
+    ],
+    "diameter": 3,
+    "screw_length": 30,
+    "head_seat_y": 0,
+    "head_gauge_d": 8,
+    "head_gauge_h": 2,
+    "front_driver_d": 6,
+    "front_driver_y": [
+      2,
+      260
+    ],
+    "bore_d": 3.4,
+    "plate_thickness": 6,
+    "standoff_height": 17,
+    "foot_height": 10,
+    "seat_depth": 2.5,
+    "nut_height": 2.4,
+    "foot_penetration": 7,
+    "tip_y": -30,
+    "tip_clearance": 3,
+    "thread_beyond_nut": 2.1
+  },
+  "revision": "D12 · dimensional development only"
+}

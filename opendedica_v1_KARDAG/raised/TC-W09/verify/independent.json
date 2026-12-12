@@ -1,0 +1,204 @@
+{
+  "id": "TC-W09",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "trial_base_mm",
+      "from": 2,
+      "to": 2.125,
+      "observed": {
+        "box": [
+          -108.0,
+          -16.0,
+          -347.0,
+          36.0,
+          -4.0,
+          -310.0
+        ],
+        "volume": 18063.8070664,
+        "centre": [
+          -36.0,
+          -12.7184305,
+          -328.6860073
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 18134.1567117,
+        "faces": {
+          "Plane": 15,
+          "Cylinder": 12,
+          "Torus": 4
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 577.0707963,
+        "centre_mm": 0.0397066,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W09.step": "139f7bd506d95b7b90ed562ef388d806fd31301dc3c5b330e39682cdc9037e00",
+    "TC-W09.stl": "0e26e726d20af5463d6d44b27c858b30752307d45bc992513f0758871fe30c95",
+    "features.json": "608cdd01d5ae6c24ce2d5e43d502ba8e62d1c4904b2b10095a26e7a82d45275c",
+    "params.json": "62c5e88203f4464986f87a058aeac9246364e3ebd94d2d579a7ee8be0bd481ea",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X[-108, 36] Y[-16, -4] Z[-347, -310] mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R4 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-106, 34) Y(-14, -3) Z(-345, -312) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R2 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Continuous cavity floor R1 on 8 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Washable local collector"
+    },
+    {
+      "operation": "extrude",
+      "detail": "YZ local section [(-8.75, -313), (-9.083333333333334, -309), (-7.083333333333334, -309), (-6.75, -313)], normal interval (-60, -12)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Extend 1 in 12 fall back through collector"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Reserve the dry side rails and fit a central removable basin with smooth inside corners.",
+      "indicators": [
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Seat on the raised dry support with unchanged 2 mm air gap to the seat underside. Provide a smooth 48 mm outlet at the +Z wall into a nonprinted removable flat channel. Keep an accessible low basin for residual water.",
+      "indicators": [
+        "bore",
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Check withdrawal after unloading the dock and disconnecting the supply. Deduct supports and the outlet from capacity.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -108.0,
+        -16.0,
+        -347.0,
+        36.0,
+        -4.0,
+        -310.0
+      ],
+      "volume": 17486.7362701,
+      "centre": [
+        -36.0,
+        -12.6787239,
+        -328.6921456
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -108.0,
+      -16.0,
+      -347.0,
+      36.0,
+      -4.0,
+      -310.0
+    ],
+    "volume": 17486.7362701,
+    "centre": [
+      -36.0,
+      -12.6787239,
+      -328.6921456
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 18176.977508,
+    "faces": {
+      "Plane": 15,
+      "Cylinder": 12,
+      "Torus": 4
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -108.0,
+      -16.0,
+      -347.0,
+      36.0,
+      -4.0,
+      -310.0
+    ],
+    "volume": 17486.7362701,
+    "centre": [
+      -36.0,
+      -12.6787239,
+      -328.6921456
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 18176.977508,
+    "faces": {
+      "Plane": 15,
+      "Cylinder": 12,
+      "Torus": 4
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 6240,
+    "facets": 12480,
+    "bounds": [
+      -108.0,
+      -16.0,
+      -347.0,
+      36.0,
+      -4.0,
+      -310.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 17486.6725681,
+    "volume_error_pct": 0.000364
+  }
+}

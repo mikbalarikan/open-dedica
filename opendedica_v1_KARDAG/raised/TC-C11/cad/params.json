@@ -1,0 +1,79 @@
+{
+  "part": "TC-C11",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "wall_x": [
+      -116,
+      116
+    ],
+    "wall_y": [
+      0,
+      215
+    ],
+    "wall_z": [
+      -302,
+      -299
+    ],
+    "flange_x_abs": [
+      72,
+      104
+    ],
+    "flange_y": [
+      0,
+      4
+    ],
+    "flange_z": [
+      -299,
+      -277
+    ],
+    "flange_axis_x": [
+      -95,
+      -81,
+      81,
+      95
+    ],
+    "flange_axis_z": -282,
+    "flange_d": 3.4,
+    "ledge_x": [
+      -114,
+      114
+    ],
+    "ledge_y": [
+      211,
+      215
+    ],
+    "ledge_z": [
+      -299,
+      -287
+    ],
+    "lid_socket_abs_x": 90,
+    "lid_socket_z": -293,
+    "socket_d": 4,
+    "socket_depth": 6,
+    "entry_x": [
+      -100,
+      -84,
+      95
+    ],
+    "entry_y": 30,
+    "entry_d": 12,
+    "vent_x": [
+      78,
+      86,
+      94,
+      102,
+      110
+    ],
+    "vent_y": [
+      100,
+      180
+    ],
+    "vent_width": 4,
+    "vent_end_r": 2,
+    "driver_d": 6
+  },
+  "revision": "D12 · dimensional development only"
+}

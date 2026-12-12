@@ -1,0 +1,246 @@
+{
+  "id": "TC-C29",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "y_mm",
+      "from": 230,
+      "to": 230.125,
+      "observed": {
+        "box": [
+          -120.0,
+          30.0,
+          -350.0,
+          48.0,
+          230.125,
+          -307.0
+        ],
+        "volume": 30685.5303168,
+        "centre": [
+          20.4750276,
+          107.4198811,
+          -328.5
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 25973.2736556,
+        "faces": {
+          "Plane": 21,
+          "Cylinder": 12
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 13.212389,
+        "centre_mm": 0.0573916,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C29.step": "3e438709b2d4f2f213f4fe13e492a9741c422f04809de55bf24e50a697804a73",
+    "TC-C29.stl": "4556ee223fc1e5349c0e9351a24dc2d68f3fa31e9b5a1c8c5b458e000d29e4b7",
+    "features.json": "144f0f273bc974e588127a933fb682ab093047aae0965a04edac3e2ec2adfb86",
+    "params.json": "e1ec1c6913b03d2cc624b6b7ae21b2290fd6fdac474b9ef933e4657ecd946f8e",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X[-120, 48] Y[30, 230] Z[-350, -307] mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R7 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-116, 44) Y(29, 231) Z(-348, -309) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Liner slip pocket"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-121, -111) Y(38, 231) Z(-351, -306) mm"
+    },
+    {
+      "operation": "cut",
+      "detail": "Clear left sightline"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-112, 35) Y(40, 231) Z(-351, -306) mm"
+    },
+    {
+      "operation": "cut",
+      "detail": "Open front and rear, retained right spine"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(43, 49) Y(42, 218) Z(-340, -317) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R3 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Service slot through dry spine"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Place open dry uprights only where the liner and shielding leave room.",
+      "indicators": [
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Leave an uninterrupted left viewing corridor across both marks. Provide a keyed lower bearing to the dock.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Prove a releasable anti-tip restraint and free upward withdrawal before selecting any joint.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -120.0,
+        30.0,
+        -350.0,
+        48.0,
+        230.0,
+        -307.0
+      ],
+      "volume": 30672.3179278,
+      "centre": [
+        20.4651598,
+        107.3624895,
+        -328.5
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "bed": {
+    "01": {
+      "mesh": {
+        "vertices": 926,
+        "facets": 1856,
+        "bounds": [
+          0.0,
+          0.0,
+          0.0,
+          168.0,
+          43.0,
+          200.0
+        ],
+        "bounds_error_mm": 0.0,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "winding_errors": 0,
+        "degenerate": 0,
+        "volume": 30669.9917861,
+        "volume_error_pct": 0.007584
+      },
+      "sha256": "c8bbbf5e1ce199e23f525100069f233db7062518031902b38bb2b4e777b4bfc3",
+      "dimensions": [
+        168.0,
+        43.0,
+        200.0
+      ],
+      "spare": [
+        42.0,
+        167.0,
+        45.0
+      ]
+    }
+  },
+  "nominal": {
+    "box": [
+      -120.0,
+      30.0,
+      -350.0,
+      48.0,
+      230.0,
+      -307.0
+    ],
+    "volume": 30672.3179278,
+    "centre": [
+      20.4651598,
+      107.3624895,
+      -328.5
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 25963.0612667,
+    "faces": {
+      "Plane": 21,
+      "Cylinder": 12
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -120.0,
+      30.0,
+      -350.0,
+      48.0,
+      230.0,
+      -307.0
+    ],
+    "volume": 30672.3179278,
+    "centre": [
+      20.4651598,
+      107.3624895,
+      -328.5
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 25963.0612667,
+    "faces": {
+      "Plane": 21,
+      "Cylinder": 12
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 926,
+    "facets": 1856,
+    "bounds": [
+      -120.0,
+      30.0,
+      -350.0,
+      48.0,
+      230.0,
+      -307.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 30670.000006,
+    "volume_error_pct": 0.007557
+  }
+}

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="720" viewBox="0 0 1440 720" role="img" aria-labelledby="title desc">
+  <title id="title">Counter space · Side vessel and white rear study</title>
+  <desc id="desc">Top views in millimetres at the same scale, facing down. Moving the tank from the left to the rear reduces the installed rectangle from 356 by 437 to 256 by 450. The new study needs about 532 mm with the portafilter locked and 691 mm for removal, measured from the rear.</desc>
+  <defs>
+    <style>
+      text{font-family:"Segoe UI",Arial,sans-serif;fill:#192329;font-variant-numeric:tabular-nums}
+      .title{font-size:35px;font-weight:700;letter-spacing:-1px}
+      .small{font-size:16px;fill:#455860}
+      .kicker{font-size:14px;font-weight:700;letter-spacing:1.8px;fill:#42575f}
+      .size{font-size:23px;font-weight:700;letter-spacing:.1px}
+      .num{font-size:19px;font-weight:600}
+      .dim{fill:none;stroke:#526169;stroke-width:1.3}
+      .guide{fill:none;stroke:#a8b7bf;stroke-width:1}
+      .ref{fill:none;stroke:#738790;stroke-width:1.3;stroke-dasharray:6 5}
+      .body{stroke:#18252b;stroke-width:2.1;fill:white}
+      .vessel{fill:#cedfe7;stroke:#1f333d;stroke-width:1.7}
+      .centre{text-anchor:middle}
+      .right{text-anchor:end}
+    </style>
+    <pattern id="reserve" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 8L8 0" stroke="#c0cfd6" stroke-width="1.2"/>
+    </pattern>
+    <!-- Overlay coordinates use x and z directly in millimetres. -->
+    <g id="common">
+      <rect x="-120" y="-305" width="240" height="405" rx="10" class="ref"/>
+      <rect x="70" y="-240" width="50" height="210" fill="#e9eff2"/>
+      <path d="M70 -240H120V-30H70Z" class="ref"/>
+      <text class="small centre" transform="translate(101 -135) rotate(-90)">Dry bay below</text>
+      <path d="M0 -14V78M-23 32H23" class="dim"/>
+      <circle cy="32" r="10" fill="white" stroke="#34444c" stroke-width="1.5"/>
+      <circle cy="32" r="3.8" fill="#192329"/>
+      <text x="-34" y="38" class="right small">Group</text>
+    </g>
+  </defs>
+  <rect width="1440" height="720" fill="#fff"/>
+  <text x="45" y="55" class="title">Counter space</text>
+  <text x="1395" y="51" class="kicker right">PLAN VIEWS   /   SAME SCALE   /   FRONT BELOW   /   mm</text>
+  <path d="M45 80H1395M520 109V675M969 109V675" class="guide"/>
+
+  <g id="side">
+    <text x="90" y="117" class="kicker">01   /   FORMER SIDE LAYOUT</text>
+    <text x="90" y="149" class="size">356 × 437 × 282</text>
+    <!-- World x = 0 at 314. World z = 0 at 523. -->
+    <g transform="translate(314 523)">
+      <rect id="side-envelope" x="-224" y="-337" width="356" height="437" fill="#f5f8f9" stroke="#82949d" stroke-width="1.2" stroke-dasharray="6 5"/>
+      <rect x="-224" y="-337" width="356" height="32" fill="url(#reserve)"/>
+      <rect x="-132" y="-305" width="264" height="405" class="body" id="side-body"/>
+      <rect x="-224" y="-296" width="84" height="150" class="vessel" id="side-tank"/>
+      <use href="#common"/>
+    </g>
+    <text x="270" y="207" class="small centre" stroke="#f5f8f9" stroke-width="4" paint-order="stroke fill">32 mm bend reserve</text>
+    <g transform="translate(126 302) rotate(-90)" class="centre">
+      <text class="num">Tank</text><text y="23" class="small">84 × 150</text>
+    </g>
+    <text x="279" y="377" class="kicker centre">BODY</text>
+    <text x="279" y="405" class="num centre">264 × 405</text>
+    <path d="M84 186H49M84 623H49M90 631V672M446 631V672" class="guide"/>
+    <path d="M56 186V377M56 432V623M51 191L61 181M51 628L61 618M90 661H240M296 661H446M85 666L95 656M441 666L451 656" class="dim"/>
+    <text class="num centre" transform="translate(62 404.5) rotate(-90)">437</text>
+    <text x="268" y="668" class="num centre">356</text>
+  </g>
+
+  <g id="rear">
+    <text x="626" y="117" class="kicker">02   /   WHITE REAR STUDY</text>
+    <text x="626" y="149" class="size">256 × 450 × 266</text>
+    <!-- World x = 0 at 754. World z = 0 at 523. -->
+    <g transform="translate(754 523)">
+      <rect id="rear-envelope" x="-128" y="-350" width="256" height="450" fill="#f5f8f9" stroke="#82949d" stroke-width="1.2" stroke-dasharray="6 5"/>
+      <rect id="rear-body" x="-128" y="-305" width="256" height="405" class="body"/>
+      <rect id="rear-tank" x="-120" y="-350" width="168" height="43" class="vessel"/>
+      <use href="#common"/>
+    </g>
+    <text x="718" y="201" class="centre num">Tank 168 × 43</text>
+    <text x="719" y="377" class="kicker centre">BODY</text>
+    <text x="719" y="405" class="num centre">256 × 405</text>
+    <path d="M620 173H585M620 623H585M626 631V672M882 631V672" class="guide"/>
+    <path d="M592 173V371M592 425V623M587 178L597 168M587 628L597 618M626 661H726M782 661H882M621 666L631 656M877 666L887 656" class="dim"/>
+    <text class="num centre" transform="translate(598 398) rotate(-90)">450</text>
+    <text x="754" y="668" class="num centre">256</text>
+  </g>
+
+  <g id="comparison">
+    <text x="1012" y="117" class="kicker">CHANGE IN INSTALLED SIZE</text>
+    <text x="1009" y="193" style="font-size:72px;font-weight:700;letter-spacing:-3px">26%</text>
+    <text x="1012" y="226" class="size">less bounding area</text>
+    <text x="1012" y="257" class="small">155,572 mm² to 115,200 mm²</text>
+    <path d="M1012 284H1395" class="guide"/>
+    <text x="1012" y="318" class="num">100 mm narrower</text>
+    <text x="1395" y="318" class="num right">13 mm deeper</text>
+    <text x="1012" y="349" class="small">Height falls by 16 mm.</text>
+    <path d="M1012 377H1395" class="guide"/>
+    <text x="1012" y="412" class="kicker">WHITE STUDY   /   DEPTH FROM REAR</text>
+    <text x="1012" y="451" class="num">Installed</text><text x="1395" y="451" class="num right">450 mm</text>
+    <path d="M1012 467H1395" stroke="#e8eff2" stroke-width="6"/>
+    <path d="M1012 467H1261.42" stroke="#6f8793" stroke-width="6"/>
+    <text x="1012" y="504" class="num">Portafilter locked</text><text x="1395" y="504" class="num right">≈ 532 mm</text>
+    <path d="M1012 520H1395" stroke="#e8eff2" stroke-width="6"/>
+    <path d="M1012 520H1306.87" stroke="#405761" stroke-width="6"/>
+    <text x="1012" y="557" class="num">Portafilter removal</text><text x="1395" y="557" class="num right">≈ 691 mm</text>
+    <path d="M1012 573H1395" stroke="#192329" stroke-width="6"/>
+    <text x="1012" y="612" class="small">Allow extra room for hands and servicing.</text>
+    <text x="1012" y="640" class="small">Hose and cord routing still need verification.</text>
+  </g>
+  <path d="M45 688H1395" class="guide"/>
+  <text x="45" y="711" class="small">W × D × H in mm. Group axis unchanged at x 0, z 32. Dashed inner outline shows the 240 × 405 base.</text>
+  <text x="1395" y="711" class="small right">Concept study only</text>
+</svg>

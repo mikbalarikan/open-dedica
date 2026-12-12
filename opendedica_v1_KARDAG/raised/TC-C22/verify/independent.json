@@ -1,0 +1,181 @@
+{
+  "id": "TC-C22",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "body_dh_trial_mm",
+      "from": 10,
+      "to": 10.125,
+      "observed": {
+        "box": [
+          -63.0,
+          3.0,
+          54.0,
+          -47.0,
+          25.125,
+          70.0
+        ],
+        "volume": 2371.3000823,
+        "centre": [
+          -55.0,
+          9.6187774,
+          62.0
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 1128.7214155,
+        "faces": {
+          "Cylinder": 2,
+          "Torus": 1,
+          "Plane": 3
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 25.1327412,
+        "centre_mm": 0.0547675,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C22.step": "aa4121772fbea8c4ab24988a57a0365a6de4917b03deb7948745637865c7e7a7",
+    "TC-C22.stl": "482a7e3c476804bb97f9e66668f3a14c4a75f661cb372d6cbae6549b2dc62b09",
+    "features.json": "bb180b56624b37e0f4db2729ed5223699452d7af4fd0f3fc4572cd7ccbd3df66",
+    "params.json": "a8288ff0825f66bd954ebde49bb7d5b5cff20acfcd282986d6e15b500be153e0",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Round D16 at X-55, transverse 62, Y(3, 13)"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D6 at X-55, transverse 62, Y(13, 25)"
+    },
+    {
+      "operation": "union",
+      "detail": "Integral stem, shown down"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Flag crown R1 on 1 geometrically selected edges"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Select a sealed cleanable PP float with a distinguishable head shape.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Check the free stroke, then the upper stop and visibility against Snow.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Remove from the opened guide by hand and verify cleanability.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -63.0,
+        3.0,
+        54.0,
+        -47.0,
+        25.0,
+        70.0
+      ],
+      "volume": 2346.1673411,
+      "centre": [
+        -55.0,
+        9.5640099,
+        62.0
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -63.0,
+      3.0,
+      54.0,
+      -47.0,
+      25.0,
+      70.0
+    ],
+    "volume": 2346.1673411,
+    "centre": [
+      -55.0,
+      9.5640099,
+      62.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1122.4382302,
+    "faces": {
+      "Cylinder": 2,
+      "Torus": 1,
+      "Plane": 3
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -63.0,
+      3.0,
+      54.0,
+      -47.0,
+      25.0,
+      70.0
+    ],
+    "volume": 2346.1673411,
+    "centre": [
+      -55.0,
+      9.5640099,
+      62.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1122.4382302,
+    "faces": {
+      "Cylinder": 2,
+      "Torus": 1,
+      "Plane": 3
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 6068,
+    "facets": 12132,
+    "bounds": [
+      -63.0,
+      3.0,
+      54.0,
+      -47.0,
+      25.0,
+      70.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 2345.4585507,
+    "volume_error_pct": 0.030211
+  }
+}

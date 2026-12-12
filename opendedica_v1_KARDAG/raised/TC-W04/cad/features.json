@@ -1,0 +1,30 @@
+[
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X[-120, 48] Y(230, 236) Z[-350, -307] mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R7 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X[-120, 48] Y(236, 240) Z(-319, -307) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R5 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "union",
+    "detail": "Raised lip beside stowed bail"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Round D3 at X-105, transverse -328.5, Y(229, 241)"
+  },
+  {
+    "operation": "cut",
+    "detail": "Vessel vent location study"
+  }
+]

@@ -1,0 +1,1630 @@
+{
+  "TC-000": {
+    "function": "Integrate the KARDAG espresso machine and separately supported rear water module on a shared counter.",
+    "interfaces": [
+      "TC-C00, TC-E00, TC-W00, OD-G00 and OD-H00 on the OD-C01 datum.",
+      "Pinned OD-000 joints and concept/kardag/VERIFICATION.md. Preserve OD-H18 thermal cutoff and the OEM hydraulic interfaces.",
+      "Raised study per record/OWNER_FORK.md. Plate frame unchanged. TC-C38 and TC-C15 support the machine, TC-C06 supports the rear vessel and TC-W19 rides separately on the counter."
+    ],
+    "params": {
+      "shell_x": [
+        -128,
+        128
+      ],
+      "system_y": [
+        -33,
+        250
+      ],
+      "system_z": [
+        -350,
+        100
+      ],
+      "owner_limits_wdh": [
+        360,
+        450,
+        285
+      ],
+      "module_x": [
+        -120,
+        48
+      ],
+      "module_z": [
+        -350,
+        -307
+      ],
+      "module_y": [
+        -33,
+        240
+      ],
+      "motion_front_z": [
+        182.0834,
+        198.264323,
+        341.446138
+      ],
+      "mass_limit_kg": 8,
+      "max_water_ml": 1000,
+      "thermal_cutoff_C": 192,
+      "hot_gap_min": 10,
+      "rise": 17,
+      "counter_y": -33,
+      "receiver_x": [
+        -99,
+        55
+      ],
+      "receiver_y": [
+        -33,
+        -7
+      ],
+      "receiver_z": [
+        -300,
+        84
+      ],
+      "pull_z": [
+        84,
+        98
+      ],
+      "receiver_travel_z": 401,
+      "receiver_full_y": -11,
+      "receiver_ideal_ml": 1140
+    },
+    "features": [
+      "Ground OD-C01, recover placements from OD-000 and suppress superseded bodies.",
+      "Place the retained group, pump, heater and controls and register replacement interfaces.",
+      "Locate TC-W00 on independent supports. Include every fitting, fastener, hose and service loop in the installed check.",
+      "Locate the independent TC-W19 drawer at y −33, reconcile TC-W24 and the rear overflow interface, and sweep the entire assembly including the pull 401 toward +Z.",
+      "Evaluate full and empty vessel, receiver and machine states independently and through water transfer. Recheck operating, cleaning and service poses before STEP return."
+    ],
+    "checks": [
+      "Measure installed widths along X, depths along Z and heights along Y. Target 256 × 450 × 283 excluding movable handle and temporary service travel, including every permanent projection. Reject exceeding 360 × 450 × 285.",
+      "At z −350 rear, reserve 532.0834 locked, at least 548.2643 swept and 691.4462 extraction depth. Verify continuous motion and hands.",
+      "Minimum Euclidean H11 to every printed surface ≥10. No conductive path across the wet boundary. Retain one OD-H18 at 192 °C.",
+      "Measure total full mass ≤8 kg pending confirmation. Calculate independent centres of gravity and tipping about each support edge under measured locking forces, no negative reactions.",
+      "Receiver service stroke +401 moves rear z −300 to +101 and pull front z 98 to 499. Preserve a collision-free 849 overall depth from rear z −350 during extraction, plus operating hand space. Confirm positive clearance through the full stroke.",
+      "Check delivered net capacity ≥1,000 mL plus measured residual and required margin. Deduct all intrusions from the ideal 1,140 mL bound. Do not count the same displaced water twice. Require verified containment throughout disconnection and transfer.",
+      "For over-roof transfer, a lowest moving point at y −2 needs more than 252 lift and a top above 525 from counter. Verify actual constrained lift and wet-side removal including tilt."
+    ],
+    "overlaps": [
+      "Non-fit pairs target 0 mm³. Aggregate OD-F01 pockets once at their host IDs, including TC-C11 and TC-C34. C14, F17, F19, wetted seals and retained screw/thread/press volumes remain unquantified until mating profiles are measured. No blanket volume exemption."
+    ],
+    "orientation": "Assembly only. Machine +Y up and +Z toward operator. No print orientation.",
+    "decisions": [
+      "250 − (−33) = 283 and 100 − (−350) = 450, leaving 2 nominal height reserve and zero depth reserve. Keep all internal poses fixed relative to OD-C01. The bound for swinging is sampled.",
+      "At approximately 1 kg for one litre the dry budget is approximately 7 kg under the provisional 8 kg combined assumption if other inventory is zero. Add residual and simultaneous fills when physically possible. Independent wet modules provide no stabilising ballast.",
+      "Adding 17 to the support stack raises each fixed mass and the handle by 17 relative to the counter. For water centroid y 124.27 and trial 40 pad span, atan(20 / 157.27) ≈ 7.247° is only the water contribution. Recalculate actual support polygons, tip angles and lock moment.",
+      "The proposed inner receiver screen is 150 × 380 × 20 = 1,140,000 mm³. Its nominal 140 mL reserve must cover all slopes, seals, collectors, tolerances, retained water and safety margin. No confirmation of purchased net volume."
+    ],
+    "open": [
+      "TC-W09 alone cannot contain a 1 L loss. Prove positive shutoff, independent collection and backflow protection. Nominal W09 rim y −4 to W19 full level y −11 gives only 7 geometric head before slope and connection losses. Confirm actual overflow elevation and no-path cases including drawer absent.",
+      "270 feed versus 272.165 shortest assumed route to the H24 surface fails by 2.165 before bends. Validate actual connections.",
+      "Obtain full/empty masses, lock torque, tip criterion, ingress, flame and electrical evidence per system/SAFETY.md. G01 load strength and C07 seat deviations unresolved. Recheck invalid OEM booleans.",
+      "Verify rear support restraint and independently loaded receiver. Provide real access for full drawer withdrawal and controlled spill-safe emptying. The 283 figure assumes nominal uncompressed supports and a level counter."
+    ]
+  },
+  "TC-C00": {
+    "function": "Carry the dry chassis and removable enclosure without altering the plate or loading the rear module through hoses.",
+    "interfaces": [
+      "OD-C01, C02 and retained mounts. Use skeleton/manifest.json HP_BASE axes and KO gauges.",
+      "TC-C09, TC-C10, TC-C11 and TC-C12/13 retain the established plate and lid datums. Four TC-C38 rigid standoffs take TC-C15 feet below OD-C01. TC-C06 and TC-W19 bear independently.",
+      "Four TC-F22 M3×30 screws from y 0 replace former foot screws. Retain exactly four OD-F10 M3×12 only at OD-C02, x 65 and z −45, −105, −165, −225. OD-F12 nuts remain captive in the feet."
+    ],
+    "params": {
+      "plate_wdh": [
+        240,
+        405,
+        6
+      ],
+      "plate_top_y": 0,
+      "plate_bottom_y": -6,
+      "base_counts": [
+        38,
+        4,
+        2
+      ],
+      "base_d": [
+        4,
+        3.4,
+        8
+      ],
+      "insert_count": 34,
+      "drain_x": -80,
+      "drain_z": [
+        -120,
+        -230
+      ],
+      "bulkhead_x": [
+        59,
+        71
+      ],
+      "bulkhead_z": [
+        -240,
+        -30
+      ],
+      "electric_x_min": 70,
+      "side_allowance": 8,
+      "seat_y": 215,
+      "thermal_gap_min": 10,
+      "rise": 17,
+      "counter_y": -33,
+      "standoff_y": [
+        -23,
+        -6
+      ],
+      "foot_y": [
+        -33,
+        -23
+      ],
+      "support_x_abs": 110,
+      "support_z": [
+        -295,
+        90
+      ],
+      "support_d": 18,
+      "standoff_bore_d": 3.4,
+      "F22_qty": 4,
+      "F22_length": 30,
+      "F10_qty": 4,
+      "F10_length": 12,
+      "receiver_x": [
+        -99,
+        55
+      ],
+      "receiver_y": [
+        -33,
+        -7
+      ],
+      "receiver_z": [
+        -300,
+        84
+      ],
+      "pull_z": [
+        84,
+        98
+      ],
+      "stroke_z": 401
+    },
+    "features": [
+      "Import the plate as one unchanged body. Match all insert, foot and drain axes.",
+      "Register the four Ø18 standoffs and four unchanged Ø18 × 10 feet at the plate foot axes. Capture OD-F12 and check TC-F22 engagement before installing obstructing panels.",
+      "Seat retained mounts and bulkhead before dry closures. Preserve access from left for OD-H22.",
+      "Fit pier assembly and rear panel, six C16 brackets and side panels. Add roof last.",
+      "Locate tray, independent rear dock and receiver. Rework the old TC-W24 box as a removable or clear interface to TC-W19. Reverse every service path including the +401 drawer stroke."
+    ],
+    "checks": [
+      "Measure all 44 axes in XZ against HP_BASE within 0.1, retaining 38 Ø4 with 34 inserts, four Ø3.4 feet and two open Ø8 drains.",
+      "Keep every spill path at x <59, mains x ≥70. Maintain ≥10 true distance to H11 for every print.",
+      "Check each +Y rail contact at 215 and all six outward side drives Ø8 for 20 travel. Keep 0 mm³ obstruction in both drains.",
+      "Along −Y from y 0 require a 6 plate, 17 rigid spacer and 10 foot to y −33. Confirm coaxiality within 0.10 in XZ and positive net radial clearance through the stack.",
+      "Maintain nominal X clearance of 2 from receiver left wall x −99 to support tangent x −101, and 46 from x 55 to x 101 on right. Confirm ≥0.0 signed gaps and strictly positive operating clearance after load, deflection, rocking and tolerance for both support rows.",
+      "Check 1 nominal in Y from drawer rim y −7 to plate underside y −6. Include all underside screw heads. The OD-F10 axes lie at x 65, only 10 from x 55. Confirm actual heads, no protruding inserts and no interference anywhere along +401.",
+      "The drawer rear begins 7 ahead in +Z of the rear module front z −307. At full withdrawal z 101 is 1 beyond the plate front. Verify the real pull stays in the protected wet-side envelope and no fixed drain, tube or stop catches the moving rim."
+    ],
+    "overlaps": [
+      "Unintended common volume 0 mm³. Host pocket totals are not additive across assemblies. For the 34 OD-C01 Ø4 seats the nominal Ø4.6 × 5.7 OD-F01 annulus estimate is 34 × 23.10013 = 785.4044 mm³ before installation. Other inherited sockets, OD-F16 forming threads, compressed cord and seal volumes need measured profiles and per-host accounting.",
+      "New TC-C38 and TC-C15 contacts are seated at zero volume. TC-F22 passes through clearance bores to a matched OD-F12 thread. No press fit or permitted intersection with TC-W19. Actual thread and deflection evidence remains open."
+    ],
+    "orientation": "Assembly only. Machine +Y up and +Z toward operator. No print orientation.",
+    "decisions": [
+      "38 − 4 through to OD-C02 = 34 inserts. The outer allowance is (256 − 240)/2 = 8 per side.",
+      "C02 ends at z −240 while dock front is −307. There is 67 axial separation and no rear shielding.",
+      "−6 − (−33) = 27 below plate, with a 26 drawer leaving 1 nominal. The dry annular standoff carries axial load without widening the original foot envelope. The left margin is 110 − 9 − 99 = 2. The 4 clearance to x 59 is a wet limit, separate from hardware clearance."
+    ],
+    "open": [
+      "Prior TC-W24 trial envelope overlapped TC-W19 by 30.912 mL of box volume. Require independent verification of revised drain mouths, sweep, reverse extraction and rain-off paths from OD-C01. Do not approve an overlap.",
+      "Close C02 end-run and wire-window leakage and C05 trough discharge. Confirm dry protection of all printed components, screw and panel removal, loaded plate deflection, wall temperatures and inherited mount assumptions. Verify clearance to OD-F10 tips at the rail bore floor."
+    ]
+  },
+  "TC-C09": {
+    "function": "Frame the front with a clear brew opening and tray slot. Retire the old left control apertures.",
+    "interfaces": [
+      "TC-C17 and TC-C18 on OD-C01. TC-C33 spans between inner returns and TC-C10 seats above.",
+      "OD-G01, OD-G10, TC-C21 through TC-C24 and KO_STEAM. Retain OD-C09 REQ-03, REQ-05 and REQ-07."
+    ],
+    "params": {
+      "window_x": [
+        -57.5,
+        75
+      ],
+      "window_y": [
+        0,
+        188
+      ],
+      "slot_x": [
+        -75,
+        75
+      ],
+      "slot_y": [
+        0,
+        50
+      ],
+      "wall_z": [
+        94,
+        97
+      ],
+      "seat_y": 215,
+      "slide_x": [
+        -74.8,
+        74.8
+      ],
+      "slide_y": [
+        0,
+        49.8
+      ],
+      "slide_z": [
+        -15,
+        120
+      ],
+      "pivot_xz": [
+        0,
+        32
+      ],
+      "angles_deg": [
+        -55,
+        10
+      ],
+      "carry_deg": -50,
+      "lower": 15,
+      "extract": 150,
+      "lock_gap_min": 2,
+      "clear_mug_min": 95,
+      "cup_top_y": 34
+    },
+    "features": [
+      "Locate piers and top header on y 0 and 215 datums. Register joints at the two inner X edges.",
+      "Union the opening and low slot as negative gauges across the skin. Keep front closed elsewhere.",
+      "Apply installed and extraction motion tests to the complete frame."
+    ],
+    "checks": [
+      "Section at z 95.5. Window 132.5 × 188, slot 150 × 50, edges within ±0.1. No E02 holes left.",
+      "Rotate G10 about +Y from −55 to +10 in ≤5° increments plus intermediate limiting poses. Minimum true distance ≥2 to frame and E02. At −50 lower 15 along −Y then +150 along Z in ≤5 steps, require positive clearance throughout.",
+      "Tray gauge x ±74.8, y 0…49.8, z −15…120 clear. Cup rest ≤36.9 and ≥95 along +Y to lowest locked spout."
+    ],
+    "overlaps": [
+      "No interference fit specified. Seated contacts and all other pairs target 0 mm³. Header registration and flange seats are butt contacts, no crush or snap assigned."
+    ],
+    "orientation": "Assembly only. Machine +Y up and +Z toward operator. No print orientation.",
+    "decisions": [
+      "75 + 57.5 = 132.5. At y 34 the locked vertical gap is 132.295552 − 34 = 98.295552.",
+      "Old panel clearance was 2.511 at +10 and contact at +12. Do not transfer the result to the new shape."
+    ],
+    "open": [
+      "Verify full extraction beyond z 120, hand reach and worn lock angle. Demonstrate flush corner closure, split stiffness and no trapped spills. G10 boolean unsound."
+    ]
+  },
+  "TC-C10": {
+    "function": "Close the removable roof and carry the reduced lintel while preserving the carrier loop.",
+    "interfaces": [
+      "TC-C31 above TC-C32. Mate to OD-C02, TC-C11 ledge, TC-C09 and TC-C12/13 tops.",
+      "C10 REQ-06 and REQ-07, KO_LOOP and HP_LID_1…4."
+    ],
+    "params": {
+      "roof_y": [
+        247,
+        250
+      ],
+      "seat_y": 215,
+      "loop_x": [
+        -42,
+        42
+      ],
+      "loop_z": [
+        -70,
+        70
+      ],
+      "loop_y": [
+        210,
+        247
+      ],
+      "lid_x": [
+        -90,
+        90,
+        65,
+        65
+      ],
+      "lid_z": [
+        -293,
+        -293,
+        -60,
+        -210
+      ],
+      "well_d": 6.5,
+      "driver_d": 6,
+      "lift": 40,
+      "lip_gap": 0.4
+    },
+    "features": [
+      "Index the lintel under the roof, register a backed seam at z 75 and retain continuous top skin.",
+      "Bring roof down along −Y onto four columns and panel edges. Retain access to all four fasteners.",
+      "Remove in reverse with tank detached. Probe loop and lip interfaces during travel."
+    ],
+    "checks": [
+      "No roof intrusion in x ±42, z ±70 between y 210 and 247. Seat y 215, top y 250 ±0.10.",
+      "Four Ø6.5 wells from y 250 to 218, accessible along −Y with Ø6 driver. Check +40 lift in ≤2 steps and side lip gap 0.40 ±0.05 across X."
+    ],
+    "overlaps": [
+      "No interference fit specified. Seated contacts and all other pairs target 0 mm³. Split and columns use seated contact. Two TC-C11 and two OD-C02 insert joints belong to their hosts. No seam compression model approved."
+    ],
+    "orientation": "Assembly only. Machine +Y up and +Z toward operator. No print orientation.",
+    "decisions": [
+      "250 − 215 = 35 gross and 247 − 210 = 37 clear. A 3 top leaves 32 under it for the front section.",
+      "Remove the B.03 extra 16 height. Do not extend the driver wells above 250."
+    ],
+    "open": [
+      "Define actual lap, gasket compression if used and fastener engagement. Test splash over the four closed wells, heat, lid stiffness, lip fit and rear lift tolerance."
+    ]
+  },
+  "TC-C11": {
+    "function": "Close and ventilate the rear while isolating the two tank lines from mains entry.",
+    "interfaces": [
+      "OD-C01 at x ±81 and ±95, z −282. TC-C10 rear columns on two sockets. TC-C14 and TC-W27 occupy separate holes.",
+      "C11 §4, REQ-08 and KO_DRIVER_C11. TC-C19 returns at both ends."
+    ],
+    "params": {
+      "wall_x": [
+        -116,
+        116
+      ],
+      "wall_y": [
+        0,
+        215
+      ],
+      "wall_z": [
+        -302,
+        -299
+      ],
+      "flange_x_abs": [
+        72,
+        104
+      ],
+      "flange_y": [
+        0,
+        4
+      ],
+      "flange_z": [
+        -299,
+        -277
+      ],
+      "flange_axis_x": [
+        -95,
+        -81,
+        81,
+        95
+      ],
+      "flange_axis_z": -282,
+      "flange_d": 3.4,
+      "ledge_x": [
+        -114,
+        114
+      ],
+      "ledge_y": [
+        211,
+        215
+      ],
+      "ledge_z": [
+        -299,
+        -287
+      ],
+      "lid_socket_abs_x": 90,
+      "lid_socket_z": -293,
+      "socket_d": 4,
+      "socket_depth": 6,
+      "entry_x": [
+        -100,
+        -84,
+        95
+      ],
+      "entry_y": 30,
+      "entry_d": 12,
+      "vent_x": [
+        78,
+        86,
+        94,
+        102,
+        110
+      ],
+      "vent_y": [
+        100,
+        180
+      ],
+      "vent_width": 4,
+      "vent_end_r": 2,
+      "driver_d": 6
+    },
+    "features": [
+      "Extrude 3 PETG dry shell from rear outer plane. Form paired 4 flanges with 4 gussets, 16 deep and heights 30 inner and 18 outer.",
+      "Add top ledge and two underside blocks x ±(84…96), y 203…211. Drill Ø4 down 6 from y 215. Drill four flange clearances through Y.",
+      "Cut three round ports and pattern five round-ended electric slots along Z. Reserve dry label rectangles and closure seams."
+    ],
+    "checks": [
+      "Measure 232 × 215 × 25 along XYZ. Four Ø6 driver cylinders y 4…260 clear after roof removal, flange axes within 0.10 of plate in XZ.",
+      "Slots 4 × 80 through wall, nearest edge x 76. Tube centre pitch 16 and cord axis (95,30). Rear vessel remains ≥5 behind z −302 nominal. No wet vents.",
+      "Check socket length 6 along −Y and rear lid alignment within 0.1 in XZ."
+    ],
+    "overlaps": [
+      "OD-F01 cylindrical pre-installation allowance only, assuming the C02 spec Ø4.6 × 5.7 blank in Ø4 bores. π(4.6² − 4²) × 5.7 / 4 = 23.1001 mm³ per insert, 46.2003 for two. Confirm knurl, lead and post-set displacement with actual hardware before authorising overlap. Mask no other volume. TC-C14 and TC-W27 compression at passages remains unspecified."
+    ],
+    "orientation": "Kobra Max 3 PETG candidate. Rear face flat down, build +Z, 232 × 215 footprint. Verify bore crowns and live-parts fire rating.",
+    "decisions": [
+      "16 − 12 = 4 web. C11 ports leave 5 axial approach to z −307. Vent starts 76 − 48 = 28 laterally beyond tank.",
+      "Ledge front −287 to rear flange axis −282 gives 5, leaving 2 beside a radius 3 driver."
+    ],
+    "open": [
+      "No hose or protector demonstrated in the 5 approach. Verify disconnection, OD-F01 knurl volume, insulation, rear airflow and ingress."
+    ]
+  },
+  "TC-C14": {
+    "function": "Retain and protect the original cord with a purchased rated entry.",
+    "interfaces": [
+      "TC-C11 Ø12 through 3 at (95,30). OD-E06 cable, vendor strain relief and TC-F21 lower label.",
+      "Use OD-C14 RV01 F2 only as evidence of the legacy wall risk. No legacy split geometry transferred."
+    ],
+    "params": {
+      "axis_xy": [
+        95,
+        30
+      ],
+      "entry_d": 12,
+      "wall_z": [
+        -302,
+        -299
+      ],
+      "legacy_cord_d": 7,
+      "legacy_min_wall": 1.575,
+      "legacy_target": 1.6,
+      "rating_start_y": 44,
+      "vent_min_y": 100,
+      "system_rear_z": -350
+    },
+    "features": [
+      "Confirm cord diameter range and actual jacket. Select documented one-piece insulating entry for the unchanged panel.",
+      "Obtain its profile, retention, compression and strain data. Register axis along Z.",
+      "Check seating, cable bend and release envelope with rating label in place."
+    ],
+    "checks": [
+      "Match panel Ø12 and 3 thickness without enlarging it. Keep outer profile below label y 44 where X overlaps and outside all five slots.",
+      "Check rear bend against z ≥−350. Verify documented cord clamp range covers measured OD-E06 limits."
+    ],
+    "overlaps": [
+      "No arbitrary interference assigned. Supplier cord compression and panel barb retention unknown. Calculate each undeformed common volume from actual profiles before approval. All unrelated pairs 0 mm³."
+    ],
+    "orientation": "Purchased insulating elastomer. No printing. Register along rear Z axis per confirmed supplier installation direction.",
+    "decisions": [
+      "Legacy combined corner 1.575 falls 0.025 below 1.6. A centred flange must stay below radius 14 toward label y 44. Neither sets a supplier qualification."
+    ],
+    "open": [
+      "Measure cable, jacket tolerance, wall finish and bend radius. No evidence for strain, flammability, clamp volume, ingress or approved part number."
+    ]
+  },
+  "TC-C15": {
+    "function": "Support the raised chassis on four unextended TPU feet under the rigid insulating standoffs.",
+    "interfaces": [
+      "TC-C38 seats at y −23 on each TPU top, coaxial with OD-C01 Ø3.4 holes. TC-F22 M3×30 screws terminate through four captive OD-F12 nuts. OD-F10 is reserved for the bulkhead.",
+      "Retain OD-C15 §4 local puck geometry and A-09 head keep-out. The new fastener stack supersedes A-02 for the foot. Keep TC-W19 and rear support structurally independent."
+    ],
+    "params": {
+      "qty": 4,
+      "x_abs": 110,
+      "z": [
+        -295,
+        90
+      ],
+      "top_y": -23,
+      "contact_y": -33,
+      "diameter": 18,
+      "height": 10,
+      "bore_d": 3.4,
+      "seat_depth": 2.5,
+      "pocket_af": 5.6,
+      "nut_af_nominal": 5.5,
+      "nut_height": 2.4,
+      "screw_length": 30,
+      "head_gauge_d": 8,
+      "head_gauge_h": 2,
+      "load_budget_kg": 8,
+      "standoff_height": 17,
+      "plate_thickness": 6,
+      "tip_y": -30,
+      "tip_clearance": 3,
+      "thread_beyond_nut": 2.1,
+      "foot_penetration": 7
+    },
+    "features": [
+      "Revolve Ø18 puck with standoff-side edge chamfer 0.50 axial × 0.29 radial and contact edge chamfer 1 × 45°.",
+      "Bore through lid. Cut open hex pocket with flats parallel to X from 2.5 down to 10 and entry chamfer 0.5 × 45°.",
+      "Replicate four service occurrences from one dry TPU 95A candidate.",
+      "Translate the occurrences down by 17 relative to the reference without scaling. Match the original XZ pattern, then verify the independent drawer sweep."
+    ],
+    "checks": [
+      "Contact planes y −33 and −23 before compression. Keep each Ø8 head zone y 0…2 open above plate, measure coaxiality ≤0.10 in XZ.",
+      "Verify positive insertion clearance across hex flats, nominal tip clearance 3 along Y and 2.1 beyond the nut along −Y. Recheck minimum values with nut, screw, preload and support tolerances.",
+      "At left support centres x −110, maintain nominal 2 X clearance to drawer x −99 throughout +401 travel and under the full load. Confirm no rocking, slip or contact with the receiver."
+    ],
+    "overlaps": [
+      "No interference fit specified. Seated contacts and all other pairs target 0 mm³. Hex pocket has nominal 0.10 across-flat clearance. No designed printed thread or pocket press. TPU preload deformation and actual mating thread forms need confirmation."
+    ],
+    "orientation": "K1C, standoff face down, pocket opening up. Build toward machine −Y, Ø18 × 10, TPU 95A subject to grip and exposure evidence.",
+    "decisions": [
+      "30 − 6 − 17 = 7 penetration. Tip y −30 is 3 above y −33. With 2.5 seat depth and 2.4 nut height, projection beyond nut = 7 − 2.5 − 2.4 = 2.1. Pocket clearance across flats is 5.60 − 5.50 = 0.10.",
+      "At 8 kg shared equally by four supports the comparison load is 19.62 N each. Measure actual reactions under the separate machine load, including handle force."
+    ],
+    "open": [
+      "Validate nut dimensions, creep, dry protection, friction, ageing and locking stability. Unloaded height does not determine loaded y.",
+      "The rigid extension increases overturning moment and lateral leverage. Confirm the compressed minimum screw-tip gap, foot bulge and eccentricity at the left drawer edge. No approved load or preload value."
+    ]
+  },
+  "TC-C12": {
+    "function": "Support the roof lip on the removable valve-service side.",
+    "interfaces": [
+      "OD-C01 y 0, OD-C16 brackets at three axes and TC-C31 lip. Use side panel §4, U-03, REQ-07.",
+      "OD-C07 mount and OD-H22 left withdrawal. TC-C17 and TC-C19 returns."
+    ],
+    "params": {
+      "sign_x": -1,
+      "wall_abs_x": [
+        117,
+        120
+      ],
+      "outer_limit_abs_x": 128,
+      "y": [
+        0,
+        215
+      ],
+      "z": [
+        -295,
+        86
+      ],
+      "rail_abs_x": [
+        110,
+        117
+      ],
+      "rail_y": [
+        205,
+        215
+      ],
+      "rail_z": [
+        -280,
+        80
+      ],
+      "lip_tip_abs_x": 116.6,
+      "lip_peak_y": 218.810512,
+      "lip_angle_deg": 60,
+      "lip_gap": 0.4,
+      "axis_z": [
+        -262,
+        -15,
+        62
+      ],
+      "axis_y": 10,
+      "axis_d": 3.4,
+      "service_length": 20,
+      "service_d": 8,
+      "relief_depth": 0.9,
+      "relief_y": [
+        0,
+        55
+      ],
+      "relief_z": [
+        -160,
+        -29
+      ],
+      "legacy_end_z": 90,
+      "shoulder_min_gap_z": 1.071797,
+      "release_travel_x": 20
+    },
+    "features": [
+      "Extrude 3 wall at inherited bracket seats. Add top rail and wedge between |x| 110 and 116.6 over the 360 rail span.",
+      "Drill Ø3.4 X holes at y 10, retain straight access from outside. Separate outboard returns from service seats.",
+      "Relieve 0.9 from inner wall x −117 toward −X over C07. Verify seated valve and service sweep.",
+      "End the dry side at z 86, retaining the original C16 bearing planes and fastener seats at |x| 120. Provide removable backed edging within the 8 outer allowance."
+    ],
+    "checks": [
+      "Maintain 0.40 ±0.05 lip gap along X to inner lid face |x| 117. Bracket offsets in YZ ≤0.20. Verify seated contacts y 0 and 215.",
+      "Clear Ø8 drivers for 20 outward from |x| 120. Verify outward travel 20 in ≤2 steps after roof, disconnected fittings and removable returns are clear.",
+      "Residual wall ≥2.0 through X at C07 relief. Require ≥0.5 true clearance to C07 and unobstructed −X withdrawal of H22.",
+      "Clear both front members along +Z before lateral wall withdrawal. No collision in the full 20 outward sweep. Preserve access to original side fasteners."
+    ],
+    "overlaps": [
+      "No interference fit specified. Seated contacts and all other pairs target 0 mm³. Bearing at plate, bracket and lid faces only."
+    ],
+    "orientation": "Kobra Max 3 PETG candidate, outer face down, build +X. 385 × 218.811 planning footprint. Separate projected trim or recheck support on the visible face.",
+    "decisions": [
+      "117 − 116.6 = 0.4 gap. At 8 outward growth, a continuous return blocks 8 of the original 20 driver length.",
+      "3 − 0.9 = 2.1 nominal residual. Left service access remains mandatory with rear tank detached.",
+      "Shorten the front edge from 90 to 86. Front bracket ends at z 70. The rail ends at 80. Both remain supported. The side seats cannot move flush to |x| 128 with M3×8 hardware.",
+      "The nominal service panel is now 86 − (−295) = 381 in Z. The older 385 length stays as a conservative bed allowance. Remove the matching front member first. Lateral travel with it attached would exhaust the shoulder gap after only 0.619."
+    ],
+    "open": [
+      "Confirm C07 and valve pose, flatness, closure retention, thermals and all three driver windows."
+    ]
+  },
+  "TC-C13": {
+    "function": "Provide a removable dry right side with a recessed control interface.",
+    "interfaces": [
+      "OD-C01 y 0, OD-C16 brackets at three axes and TC-C31 lip. Use side panel §4, U-03, REQ-07.",
+      "TC-C34, TC-C35 and TC-F19 around OD-E02, TC-C18 and TC-C19 returns."
+    ],
+    "params": {
+      "sign_x": 1,
+      "wall_abs_x": [
+        117,
+        120
+      ],
+      "outer_limit_abs_x": 128,
+      "y": [
+        0,
+        215
+      ],
+      "z": [
+        -295,
+        86
+      ],
+      "rail_abs_x": [
+        110,
+        117
+      ],
+      "rail_y": [
+        205,
+        215
+      ],
+      "rail_z": [
+        -280,
+        80
+      ],
+      "lip_tip_abs_x": 116.6,
+      "lip_peak_y": 218.810512,
+      "lip_angle_deg": 60,
+      "lip_gap": 0.4,
+      "axis_z": [
+        -262,
+        -15,
+        62
+      ],
+      "axis_y": 10,
+      "axis_d": 3.4,
+      "service_length": 20,
+      "service_d": 8,
+      "control_y": [
+        110,
+        195
+      ],
+      "control_z": [
+        -99,
+        -35
+      ],
+      "switch_y": [
+        155,
+        205
+      ],
+      "switch_z": [
+        -185,
+        -105
+      ],
+      "local_wall_x": [
+        123.435264,
+        126.435264
+      ],
+      "legacy_end_z": 90,
+      "shoulder_min_gap_z": 1.071797,
+      "release_travel_x": 20
+    },
+    "features": [
+      "Extrude 3 wall at inherited bracket seats. Add top rail and wedge between |x| 110 and 116.6 over the 360 rail span.",
+      "Drill Ø3.4 X holes at y 10, retain straight access from outside. Separate outboard returns from service seats.",
+      "Remove old wall locally where it intersects the board. Locate a removable cartridge within the study band and define the sealed interface after confirming actual connector and switch geometry. No speculative switch holes.",
+      "End the dry side at z 86, retaining the original C16 bearing planes and fastener seats at |x| 120. Provide removable backed edging within the 8 outer allowance."
+    ],
+    "checks": [
+      "Maintain 0.40 ±0.05 lip gap along X to inner lid face |x| 117. Bracket offsets in YZ ≤0.20. Verify seated contacts y 0 and 215.",
+      "Clear Ø8 drivers for 20 outward from |x| 120. Verify outward travel 20 in ≤2 steps after roof, disconnected fittings and removable returns are clear.",
+      "No residual intersection with E02 across y 114.106…190.894 and z −93.823…−40.177. Protect dry region x ≥70 and keep x ≤128 including caps.",
+      "Clear both front members along +Z before lateral wall withdrawal. No collision in the full 20 outward sweep. Preserve access to original side fasteners."
+    ],
+    "overlaps": [
+      "No interference fit specified. Seated contacts and all other pairs target 0 mm³. TC-F19 seal compression volume is unresolved and requires supplier profile."
+    ],
+    "orientation": "Kobra Max 3 PETG candidate, outer face down, build −X. 385 × 218.811 planning footprint. Separate projected trim or recheck support on the visible face.",
+    "decisions": [
+      "117 − 116.6 = 0.4 gap. At 8 outward growth, a continuous return blocks 8 of the original 20 driver length.",
+      "Old wall x 117…120 intersects the shifted board and its bosses. The 64 × 85 study area only reserves space.",
+      "Shorten the front edge from 90 to 86. Front bracket ends at z 70. The rail ends at 80. Both remain supported. The side seats cannot move flush to |x| 128 with M3×8 hardware.",
+      "The nominal service panel is now 86 − (−295) = 381 in Z. The older 385 length stays as a conservative bed allowance. Remove the matching front member first. Lateral travel with it attached would exhaust the shoulder gap after only 0.619."
+    ],
+    "open": [
+      "Inherited OD-C13 has zero board distance. Confirm cartridge cutout, insertion and disconnect paths, seam compression, contact insulation and flame rating."
+    ]
+  },
+  "TC-C17": {
+    "function": "Form the sealed left front pier and stepped tray reveal without OEM control openings.",
+    "interfaces": [
+      "TC-C09 opening edge, TC-C33 butt seam, TC-C32 seat, OD-C01 anchors and TC-C12 return. Reference C09 §4 and REQ-06/07."
+    ],
+    "params": {
+      "pier_x": [
+        -128,
+        -57.5
+      ],
+      "y": [
+        0,
+        215
+      ],
+      "skin_z": [
+        94,
+        97
+      ],
+      "outer_limit_z": 100,
+      "shoulder_deg": 60,
+      "shoulder_run_x": 12,
+      "flange_abs_x": [
+        76,
+        104
+      ],
+      "flange_y": [
+        0,
+        4
+      ],
+      "flange_z": [
+        72,
+        94
+      ],
+      "holes_x": [
+        -85,
+        -95
+      ],
+      "holes_z": 77,
+      "d": 3.4,
+      "rib_z": [
+        84,
+        94
+      ],
+      "rib_t": 3,
+      "driver_d": 6,
+      "step_x": -75,
+      "step_y": 50,
+      "shoulder_start_abs_x": 116,
+      "shoulder_front_z": 100,
+      "shoulder_normal_t": 3,
+      "shoulder_projected_t": 6,
+      "side_end_z": 86
+    },
+    "features": [
+      "Extrude the original 3 local front web to seat y 215. Shape the outer dry shoulder from |x| 116 to 128 with a 60° direction change in plan.",
+      "Form Y step at 50 and return ribs at x −78…−75 below and −60.5…−57.5 above. Bridge step with rib at y 50…53. Delete all original button bores and bosses.",
+      "Add 4 flange and two 4 gussets at |x| 76…80 and 100…104 with 16 run and 30 rise. Drill two M3 clearances from above.",
+      "Register header end, round exposed dry edges after preserving aperture and anchor lands. Keep detachable side closure clear of driver sweep.",
+      "Beyond the local 94…97 interface web, transition to a shoulder starting at |x| 116 and z 100. Offset inward by 3 perpendicular to the sloped face. Close the side seam with a removable dry return and preserve tool access."
+    ],
+    "checks": [
+      "Measure |x| ≤128, z ≤100, flat web 3 through Z and shoulder 3 normal, no flange below y 0. Retain original bore axes within 0.1 in XZ.",
+      "Keep Ø6 driver access from y 4 to 260 above flange and y 2…260 at foot (x -110, z 90). No intrusion in slide gauge x ±74.8.",
+      "Aperture begins at −75 below 50 and −57.5 above. Verify edges within ±0.1 in front section, no remaining control penetration.",
+      "Check the shoulder rear plane z = 94 − (|x| − 116) tan 60° against side front z 86 over |x| 117…120. Detach the front in +Z before removing the side."
+    ],
+    "overlaps": [
+      "No interference fit specified. Seated contacts and all other pairs target 0 mm³. OD-C01 contains both inserts. Ø3.4 through M3 gives 0.2 nominal radial clearance. No insert in this flange."
+    ],
+    "orientation": "K1C enclosed ASA. Stand on foot flange, +Y build, 70.5 × 28 × 215 allowance. Qualify tall stability and local horizontal returns before accepting this orientation.",
+    "decisions": [
+      "12 tan(60°) = 20.785 depth. The 28 allowance leaves 7.215 before wall thickness and 1.215 after subtracting the 6 projected wall. The extension beyond |x| 120 has no direct plate support.",
+      "Upper width 128 − 57.5 = 70.5. Lower width 128 − 75 = 53.",
+      "A 3 normal thickness projects 6 along Z. At |x| 120 the inner face reaches 87.0718, leaving 1.0718 ahead of the revised end. At |x| 128 the projection reaches 73.2154 within the 72…100 allowance. Confirm fillets, seal, gaps and withdrawal by actual surfaces.",
+      "At the side corner the shortest normal clearance to the sloped shoulder is 1.071797 × cos 60° = 0.535898. Remove front members before lateral service."
+    ],
+    "open": [
+      "Establish the actual corner joint and stiffness across the 4.123 inherited gap. Prove gasket or flush closure, tool paths, warpage, thermal map, wet isolation and removal.",
+      "At |x| 110 the front foot head gauge centred z 90 with radius 4 is tangent to web z 94. The radius 3 driver has 1 spare. Check Y overlap, installation sequence and adverse tolerances."
+    ]
+  },
+  "TC-C18": {
+    "function": "Form the right brew pier and protect the future steam reservation.",
+    "interfaces": [
+      "TC-C09 opening edge, TC-C33 butt seam, TC-C32 seat, OD-C01 anchors and TC-C13 return. Reference C09 §4 and REQ-06/07."
+    ],
+    "params": {
+      "pier_x": [
+        75,
+        128
+      ],
+      "y": [
+        0,
+        215
+      ],
+      "skin_z": [
+        94,
+        97
+      ],
+      "outer_limit_z": 100,
+      "shoulder_deg": 60,
+      "shoulder_run_x": 12,
+      "flange_abs_x": [
+        76,
+        104
+      ],
+      "flange_y": [
+        0,
+        4
+      ],
+      "flange_z": [
+        72,
+        94
+      ],
+      "holes_x": [
+        85,
+        95
+      ],
+      "holes_z": 77,
+      "d": 3.4,
+      "rib_z": [
+        84,
+        94
+      ],
+      "rib_t": 3,
+      "driver_d": 6,
+      "steam_xy": [
+        95.5,
+        140
+      ],
+      "steam_d": 32,
+      "steam_z": [
+        60,
+        93.8
+      ],
+      "shoulder_start_abs_x": 116,
+      "shoulder_front_z": 100,
+      "shoulder_normal_t": 3,
+      "shoulder_projected_t": 6,
+      "side_end_z": 86
+    },
+    "features": [
+      "Extrude the original 3 local front web to seat y 215. Shape the outer dry shoulder from |x| 116 to 128 with a 60° direction change in plan.",
+      "Form right reveal rib x 75…78 up to y 191. Leave the 32 steam area uncut. Keep shoulder supports outside the reserve.",
+      "Add 4 flange and two 4 gussets at |x| 76…80 and 100…104 with 16 run and 30 rise. Drill two M3 clearances from above.",
+      "Register header end, round exposed dry edges after preserving aperture and anchor lands. Keep detachable side closure clear of driver sweep.",
+      "Beyond the local 94…97 interface web, transition to a shoulder starting at |x| 116 and z 100. Offset inward by 3 perpendicular to the sloped face. Close the side seam with a removable dry return and preserve tool access."
+    ],
+    "checks": [
+      "Measure |x| ≤128, z ≤100, flat web 3 through Z and shoulder 3 normal, no flange below y 0. Retain original bore axes within 0.1 in XZ.",
+      "Keep Ø6 driver access from y 4 to 260 above flange and y 2…260 at foot (x 110, z 90). No intrusion in slide gauge x ±74.8.",
+      "Keep steam Ø32 clear of all material from z 60 to 93.8. Preserve x 75 edge within ±0.1 and ≥2 handle sweep clearance by true surface distance.",
+      "Check the shoulder rear plane z = 94 − (|x| − 116) tan 60° against side front z 86 over |x| 117…120. Detach the front in +Z before removing the side."
+    ],
+    "overlaps": [
+      "No interference fit specified. Seated contacts and all other pairs target 0 mm³. OD-C01 contains both inserts. Ø3.4 through M3 gives 0.2 nominal radial clearance. No insert in this flange."
+    ],
+    "orientation": "K1C enclosed ASA. Stand on foot flange, +Y build, 53 × 28 × 215 allowance. Qualify tall stability and local horizontal returns before accepting this orientation.",
+    "decisions": [
+      "12 tan(60°) = 20.785 depth. The 28 allowance leaves 7.215 before wall thickness and 1.215 after subtracting the 6 projected wall. The extension beyond |x| 120 has no direct plate support.",
+      "Steam left tangent 95.5 − 16 = 79.5, leaving 1.5 laterally to rib ending at 78.",
+      "A 3 normal thickness projects 6 along Z. At |x| 120 the inner face reaches 87.0718, leaving 1.0718 ahead of the revised end. At |x| 128 the projection reaches 73.2154 within the 72…100 allowance. Confirm fillets, seal, gaps and withdrawal by actual surfaces.",
+      "At the side corner the shortest normal clearance to the sloped shoulder is 1.071797 × cos 60° = 0.535898. Remove front members before lateral service."
+    ],
+    "open": [
+      "Establish the actual corner joint and stiffness across the 4.123 inherited gap. Prove gasket or flush closure, tool paths, warpage, thermal map, wet isolation and removal.",
+      "At |x| 110 the front foot head gauge centred z 90 with radius 4 is tangent to web z 94. The radius 3 driver has 1 spare. Check Y overlap, installation sequence and adverse tolerances."
+    ]
+  },
+  "TC-C19": {
+    "function": "Close two rear corner gaps with one reversible dry return profile.",
+    "interfaces": [
+      "TC-C11 at z −302…−299 and x ±116. TC-C12/13 begin z −295 at inner |x| 117.",
+      "TC-C31 seats at y 215, TC-W01 nearest face z −307."
+    ],
+    "params": {
+      "qty": 2,
+      "gap_z": 4,
+      "adjacent_gap_min": 3,
+      "side_start_z": -295,
+      "rear_shell_limit_z": -305,
+      "outer_abs_x": 128,
+      "y": [
+        0,
+        215
+      ],
+      "allowance": [
+        20,
+        20,
+        215
+      ]
+    },
+    "features": [
+      "Derive the opposed corner sections from upright panel profiles. Define one reversible overlap inside the dry limits.",
+      "Extrude to the panel seat. Relieve tool and foot keep-outs. Return the seam over closed backing with no through vents.",
+      "Check handed installation and remove the strip before panel movement."
+    ],
+    "checks": [
+      "Keep z ≥−305 and |x| ≤128, y 0…215. Maintain ≥2 nominal Z clearance to the rear module and zero encroachment on vent and cord gauges.",
+      "Check both mirrored sites against actual profiles. Preserve 20 outward X travel of side panels after strip removal."
+    ],
+    "overlaps": [
+      "No interference fit specified. Seated contacts and all other pairs target 0 mm³. No snap, crush rib or press fit approved. Attachment definition and any retention overlap require a new calculation."
+    ],
+    "orientation": "K1C enclosed ASA. Upright +Y in 20 × 20 × 215 planning allowance. Coupon and support review required.",
+    "decisions": [
+      "Rear wall inside plane −299 to side end −295 spans 4 axially. Closest OD side to rear pair is 3 elsewhere. Neither value proves a 3-wide constant channel.",
+      "A 20 × 20 box is a print reservation. No solid block fits the corner."
+    ],
+    "open": [
+      "Resolve mechanical retention and reverse-hand access, seam overlap, hot alignment, moisture and fire evidence. Prove both sites independently."
+    ]
+  },
+  "TC-C28": {
+    "function": "Carry the removable KARDAG optical symbol over a closed dry wall.",
+    "interfaces": [
+      "TC-C32 recessed dry seat, two TC-F17 retainers. Use concept/kardag/symbol-emboss-14mm.svg and REVISIONS.md."
+    ],
+    "params": {
+      "body_w": 108,
+      "body_h": 28,
+      "body_t": 2,
+      "centre_xy": [
+        0,
+        232.5
+      ],
+      "body_z": [
+        97,
+        99
+      ],
+      "symbol_w": 23,
+      "source_viewbox": [
+        14,
+        12.124
+      ],
+      "relief": 0.8,
+      "tip_z": 99.8,
+      "roof_under_y": 247,
+      "min_line_trial": 1.2,
+      "layer_trial": 0.2
+    },
+    "features": [
+      "Sketch centred removable blank. Extrude body in +Z from backing at 97.",
+      "Register two lateral retention regions without breaching backing. Import all three owner optical-cut islands preserving arcs and horizontal base.",
+      "Scale uniformly by 23/14 on original viewBox. Raise same-colour relief by 0.8, maintaining original negative spaces."
+    ],
+    "checks": [
+      "Body extents x ±54, y 218.5…246.5, tip z ≤99.8 nominal. Verify gap ≥0.5 to roof in +Y and ≥0.2 to front limit along +Z.",
+      "Measure actual symbol outlines against owner master after scaling. Test minimum printable stroke and separation against 1.2 trial, including arcs and tapered ends. No automatic simplification."
+    ],
+    "overlaps": [
+      "No interference fit specified. Seated contacts and all other pairs target 0 mm³. Back face seats at z 97. TC-F17 retention volumes unknown. Require geometry before permitting compression or press."
+    ],
+    "orientation": "K1C single-colour Snow ASA. Dry back down, relief up, +Z build. 108 × 28 × 2.8 trial.",
+    "decisions": [
+      "23 × 12.124 / 14 = 19.918 viewBox height. Nominal vertical blank margin (28 − 19.918)/2 = 4.041. At 0.2 layers the 0.8 relief takes four.",
+      "Studio tip 100.8 fails depth by 0.8. Recessed trial 97 + 2 + 0.8 = 99.8."
+    ],
+    "open": [
+      "Verify artwork reproduction and actual local feature limits, wear, heat and retention. Clearance for edge hardware and installation remains undefined. Keep owner artwork separate from hardware licence."
+    ]
+  },
+  "TC-C31": {
+    "function": "Provide the continuous lower white roof, retained columns and side locating lands.",
+    "interfaces": [
+      "TC-C10, TC-C32 and side lips. OD-C02 rail and TC-C11 ledge receive the four screws. Preserve C10 §4 pads and KO_LOOP."
+    ],
+    "params": {
+      "outer_x": [
+        -128,
+        128
+      ],
+      "outer_z": [
+        -305,
+        100
+      ],
+      "skin_y": [
+        247,
+        250
+      ],
+      "seat_y": 215,
+      "inner_skirt_abs_x": 117,
+      "skirt_t": 3,
+      "axes_x": [
+        65,
+        65,
+        -90,
+        90
+      ],
+      "axes_z": [
+        -60,
+        -210,
+        -293,
+        -293
+      ],
+      "column_d": 12,
+      "hole_d": 3.4,
+      "well_d": 6.5,
+      "well_floor_y": 218,
+      "pad_x_abs": 48,
+      "pad_z": 30,
+      "pad_d": 10,
+      "pad_low_y": 210.5,
+      "rib_t": 3
+    },
+    "features": [
+      "Extrude continuous 3 skin down from y 250. Preserve original side seating skirt at |x| 117…120 under exterior extensions.",
+      "Return skirt from rear to lintel split at z 75. Form two supported pads and four columns to y 215 with paired 3 ribs at each column.",
+      "Drill Ø3.4 through lands with Ø6.5 wells from above to y 218. Protect the wells and seam from ingress without blocking drivers."
+    ],
+    "checks": [
+      "Pad bottoms y 210.5 leave 0.5 above C05. Nothing below 247 above the loop footprint within x ±42 and z ±70.",
+      "Measure 0.40 ±0.05 X gap to both lip edges. Align Ø3.4 axes within 0.1 in XZ. Clear Ø6 driver from top to each seat.",
+      "Kobra flat 256 × 405 × 39.5 must remain inside 410 × 410 × 495 including allowances for brim and supports."
+    ],
+    "overlaps": [
+      "No interference fit specified. Seated contacts and all other pairs target 0 mm³. Columns seat at 215. Plate-to-lintel contact only. Screw sockets are in C02 and TC-C11."
+    ],
+    "orientation": "Kobra Max 3, PETG candidate, top face down. Build −Y. Validate counterbore bridges, flatness, heat and ignition performance.",
+    "decisions": [
+      "250 − 210.5 = 39.5 gross. 410 − 405 = 5 total extra length. Pad inner X is 48 − 5 = 43, one outside loop limit.",
+      "218 − 215 = 3 land. Nominal M3×8 projection below seat is 5 before head details."
+    ],
+    "open": [
+      "Resolve backed seam and tool wells without liquid ingress. Confirm brim, bridge, creep, dry isolation and flammability. No open-bed ASA substitution."
+    ]
+  },
+  "TC-C32": {
+    "function": "Bridge front piers below the roof and provide unbroken symbol backing.",
+    "interfaces": [
+      "TC-C31 above. TC-C17, TC-C18 and TC-C33 seat at y 215. TC-C28 and TC-F17 in front."
+    ],
+    "params": {
+      "x": [
+        -128,
+        128
+      ],
+      "y_gross": [
+        215,
+        250
+      ],
+      "z": [
+        75,
+        100
+      ],
+      "skin_under_y": 247,
+      "backing_z": [
+        94,
+        97
+      ],
+      "badge_x": [
+        -54,
+        54
+      ],
+      "badge_y": [
+        218.5,
+        246.5
+      ],
+      "bed_yaw_deg": 45,
+      "lip_clear_abs_x": [
+        110,
+        117
+      ],
+      "lip_clear_y": [
+        215,
+        219.31
+      ],
+      "lip_clear_z": [
+        75,
+        80.5
+      ]
+    },
+    "features": [
+      "Develop beam profile across the two side shoulders. Remove the space occupied by the continuous roof skin.",
+      "Form protected lap at z 75 and a 3 continuous backing behind the central field.",
+      "Recess the badge seat to z 97 with lateral retention access. Maintain clear edges and no cuts through to the chamber.",
+      "Continue the inner skirt limit at |x| 117. Reserve the side wedge to z 80.5 beneath the lintel at both ends, without opening the outer shell."
+    ],
+    "checks": [
+      "Check 256 across X, gross 25 along Z and ≤32 under skin along Y. No common volume with roof. No vertical seam across x ±54 identity area.",
+      "Measure backing ≥3 normal to front in badge zone and clear 0.5 above badge to underside. Test diagonal bed bound ≤210 each direction.",
+      "Preserve a free band |x| 110…117, y 215…219.31, z 75…80.5. Check inward edge at |x| 117 to lip 116.6 along X for 0.40 ±0.05 and recheck roof removal in +Y."
+    ],
+    "overlaps": [
+      "No interference fit specified. Seated contacts and all other pairs target 0 mm³. Lap and badge contacts require clearance at all other surfaces. TC-F17 interface and any seam compression remain unknown."
+    ],
+    "orientation": "K1C enclosed ASA. Upright with +Y build, rotate 45° on bed. Gross 198.697 square by 35 before roof deduction.",
+    "decisions": [
+      "(256 + 25)/√2 = 198.697 leaving 11.303 total XY spare. 247 − 215 = 32 under skin.",
+      "Original taller design reaches 266 and would exceed new top by 16.",
+      "The lip extends 5 past the z 75 skirt split. A 5.5 relief gives 0.5 forward clearance and 219.31 − 218.810512 = 0.499488 above the wedge."
+    ],
+    "open": [
+      "Size registration, release access and retention without breaking backing. Verify bridging, joint load, separation, heat and gasket compression if added."
+    ]
+  },
+  "TC-C33": {
+    "function": "Bridge the brew opening below the lintel and carry the hot-surface warning.",
+    "interfaces": [
+      "TC-C17 at x −57.5, TC-C18 at x 75, TC-C32 above. Match OD-C09 R1 along reveal between piers."
+    ],
+    "params": {
+      "x": [
+        -57.5,
+        75
+      ],
+      "y": [
+        188,
+        215
+      ],
+      "skin_z": [
+        94,
+        97
+      ],
+      "rib_z": [
+        84,
+        94
+      ],
+      "rib_y": [
+        188,
+        191
+      ],
+      "warning_centre_xy": [
+        0,
+        201.5
+      ],
+      "warning_wh": [
+        18,
+        17
+      ],
+      "heat_gap_min": 10
+    },
+    "features": [
+      "Sketch 132.5 × 27 bridge and extrude 3 web. Return the lower 3 rim toward z 84.",
+      "Register ends on the two dry pier shoulders without extending into their ribs. Blend the wipe surface outside the aperture.",
+      "Reserve a flush warning field with no relief or hole."
+    ],
+    "checks": [
+      "Measure bottom y 188 ±0.1, seat y 215. Keep z ≥84 near C05, verify ≥2 true gap to its front at 82. Keep ≥10 true distance to H11.",
+      "Check y 193…210 for the provisional warning. Maintain unobstructed handle gap ≥2 over −55…+10 around +Y."
+    ],
+    "overlaps": [
+      "No interference fit specified. Seated contacts and all other pairs target 0 mm³. R1 ends butt to the pier ribs. Do not count the inherited full-width rib twice."
+    ],
+    "orientation": "K1C ASA, front face down, build −Z. 132.5 × 27 × 25 gross allowance.",
+    "decisions": [
+      "75 − (−57.5) = 132.5 and 215 − 188 = 27. A 17 warning leaves 5 per Y edge when centred.",
+      "OD-C09 to G01 8.7757 is a warm-zone reference, separate from H11 exclusion."
+    ],
+    "open": [
+      "Verify pier fastening, opening deflection, temperature, warning meaning and required colour contrast. Remove any underside pocket that traps liquid."
+    ]
+  },
+  "TC-C34": {
+    "function": "Locate the intact donor board and three caps in a removable right-side fascia.",
+    "interfaces": [
+      "TC-C13 and TC-F19 support this dry ASA carrier. TC-C35 protects OD-E02 with two OD-F13 fasteners.",
+      "Use concept/kardag/REVISIONS.md and VERIFICATION.md, C09 RV01 F07–F10 and REQ-04. Preserve the stepped cap relationship."
+    ],
+    "params": {
+      "y": [
+        110,
+        195
+      ],
+      "z": [
+        -99,
+        -35
+      ],
+      "wall_x": [
+        123.435264,
+        126.435264
+      ],
+      "button_d": 15,
+      "button_y": [
+        178.77925,
+        152.16715,
+        125.69205
+      ],
+      "button_z": [
+        -61.10185,
+        -56.35885,
+        -61.58445
+      ],
+      "cap_peak_x": [
+        124.76785,
+        128,
+        124.780181
+      ],
+      "boss_d": 11,
+      "boss_y": [
+        165.50065,
+        139.51725
+      ],
+      "boss_z": [
+        -64.29415,
+        -64.35095
+      ],
+      "boss_x": [
+        114.920264,
+        123.435264
+      ],
+      "socket_d": 4,
+      "socket_depth": 6,
+      "relief_y": [
+        178.77885,
+        125.80895
+      ],
+      "relief_z": [
+        -61.17765,
+        -61.61875
+      ],
+      "relief_r": [
+        8.5898,
+        8.6907
+      ],
+      "relief_end_x": 118.392164
+    },
+    "features": [
+      "Establish the C13 carrier rim in the 64 × 85 YZ zone. Extrude the 3 local wall with closed perimeter land.",
+      "Drill 3 apertures normal to +X. Form the two Ø11 interior bosses to the board seat x 114.920264.",
+      "Cut collar reliefs on their own axes from boss ends to x 118.392164. Drill Ø4 × 6 blind sockets toward +X. Retain access along +X from inside.",
+      "Register nonprinted seal and guard without blocking screws, cap travel or OEM light."
+    ],
+    "checks": [
+      "Check cap axis to aperture axis in YZ at x 124.935264 within 0.25. Minimum true cap-to-hole and collar clearance 0.5. Ensure top and bottom recess ≤2, centre projection ≥0.5 relative to x 126.435264.",
+      "Align both boss axes to measured fixing bores within 0.10 in YZ. Check minimum material ≥3 around insert bores including relieved faces. Socket ends at x 120.920264.",
+      "Verify no cap past x 128, zero obstruction of light paths and measured service extraction before approving the C13 split."
+    ],
+    "overlaps": [
+      "OD-F01 cylindrical pre-installation allowance only, assuming the C02 spec Ø4.6 × 5.7 blank in Ø4 bores. π(4.6² − 4²) × 5.7 / 4 = 23.1001 mm³ per insert, 46.2003 for two. Confirm knurl, lead and post-set displacement with actual hardware before authorising overlap. Mask no other volume. Board seats against bosses. Mounting screws through donor clearance holes target 0 mm³ intrusion into board material. TC-F19 compression unknown."
+    ],
+    "orientation": "K1C enclosed ASA. Visible wall face down and build −X toward inner bosses. Reserve 85 × 64 × 52. Verify mask texture, aperture roundness and bed support of the chosen peripheral lip.",
+    "decisions": [
+      "123.435264 − 114.920264 = 8.515 boss length. Bore floor leaves 2.515 to wall. Nominal annulus before relief (11 − 4)/2 = 3.5.",
+      "Signed projections are −1.667414, +1.564736, −1.655083. Upper cap has 0.332586 recess margin. Finger access is untested."
+    ],
+    "open": [
+      "Original C13 intersects both boss envelopes. Confirm local seam size, actual connectors, bore and knob travel, insertion volume, sealing, insulation, fire evidence and cap visibility. The 52 allowance is a print budget only."
+    ]
+  },
+  "TC-C35": {
+    "function": "Keep the right control region isolated behind a serviceable insulating guard.",
+    "interfaces": [
+      "TC-C13, TC-C34 and TC-F19 around OD-E02 plus OD-E03, OD-E04 and OD-E05 reserve. OD-C02 extends only over z −240…−30.",
+      "Reference system/SAFETY.md S02–04 and concept/kardag/VERIFICATION.md."
+    ],
+    "params": {
+      "electric_x_min": 70,
+      "outer_x": 128,
+      "board_min_x": 79.834187,
+      "board_y": [
+        114.10575,
+        190.89425
+      ],
+      "board_z": [
+        -93.82325,
+        -40.17675
+      ],
+      "switch_y": [
+        155,
+        205
+      ],
+      "switch_z": [
+        -185,
+        -105
+      ],
+      "ceiling_y": 215
+    },
+    "features": [
+      "Capture actual donor bodies, terminals and disconnect envelopes before specifying guard surfaces.",
+      "Obtain vendor section for a removable insulating shroud. Locate its top return below the rail without an overhead opening.",
+      "Check installation and removal on a de-energised assembly model. Verify that splash paths terminate outside the dry bay."
+    ],
+    "checks": [
+      "Entire control and mains path remains x ≥70. Available X from dry boundary to board is 9.834187 before connectors, guard and clearance.",
+      "No opening from above into the dry bay. In Y the switch limit 205 reaches the top rail start at 205. Confirm positive clearance in 3D at every installed and removal position."
+    ],
+    "overlaps": [
+      "No interference assigned. Target 0 mm³ to all conductive parts and passages. Any guard clips or seal compression require vendor profiles and individual volumes before acceptance."
+    ],
+    "orientation": "Purchased insulating enclosure component, grade open. Fit on inner side of right panel. No print assignment.",
+    "decisions": [
+      "79.834187 − 70 = 9.834187 packaging space only. The gap between study bands along Z is −99 − (−105) = 6.",
+      "The nominal band to y 215 has 10 above 205 but the rail already occupies part of this space."
+    ],
+    "open": [
+      "Obtain actual required insulation and creepage values, shroud thickness, flame rating, conductor sweep, restraint, splash height and IP evidence. No electrical clearance is inferred from the packaging band."
+    ]
+  },
+  "TC-E00": {
+    "function": "Integrate intact OEM controls and power boards with the new dry-side placement. No wiring design.",
+    "interfaces": [
+      "Retain OD-E01 on OD-C08. Move only the candidate OD-E02 pose into TC-C13 and TC-C34. Guard with TC-C35 and TC-F19.",
+      "OD-E03 through OD-E09 donor identification and region-specific data required. Reference concept/kardag/VERIFICATION.md."
+    ],
+    "params": {
+      "rotation_y_deg": 90,
+      "translation_xyz": [
+        29.435264,
+        12.26575,
+        -155.34965
+      ],
+      "board_x": [
+        79.834187,
+        128
+      ],
+      "board_y": [
+        114.10575,
+        190.89425
+      ],
+      "board_z": [
+        -93.82325,
+        -40.17675
+      ],
+      "electric_min_x": 70,
+      "switch_y": [
+        155,
+        205
+      ],
+      "switch_z": [
+        -185,
+        -105
+      ],
+      "thermal_cutoff_C": 192
+    },
+    "features": [
+      "Fix the original machine-coordinate transform of OD-E01. Rotate the placed donor E02 about machine +Y then apply the specified XYZ shift.",
+      "Register three button axes and two fixing axes against TC-C34. Capture original indicator behaviour before finalising legends.",
+      "Map measured switch and connector envelopes to the reserve. Assess access from right and lid service positions without routing new conductors."
+    ],
+    "checks": [
+      "Check E02 remeasured bounds against the listed XYZ values within 0.10 for reference transfer, with hard x ≥70 and x ≤128 maintained.",
+      "Minimum distance to retained C02 was 12.834 in the placement screen. Repeat after design changes. Preserve ≥2 from moving G10, no cap interference and no opening exposing a board from above.",
+      "Retain one mandatory 192 °C thermal cutoff. Require zero unprotected conductive or liquid paths between zones."
+    ],
+    "overlaps": [
+      "No intentional overlap between boards, guards, plate or moving parts. Target 0 mm³. Two TC-C34 sockets belong to that package. Connector and seal press volumes remain open to vendor evidence."
+    ],
+    "orientation": "Assembly only. Machine +Y up and +Z toward operator. No print orientation.",
+    "decisions": [
+      "Original E02 at x −115.173…−61.526 fails zoning. Right placement gives 79.834187 − 70 = 9.834187 inward margin and zero outward margin.",
+      "E02 to original OD-C13 distance 0 is a conflict. The switch region is 11.177 away in Z from the board envelope, without connector allowances."
+    ],
+    "open": [
+      "Confirm donor wiring envelope and switch body dimensions, clamp release, touch safety, splash height and light visibility. No release until electrical professional review. E02 scan volume is unreliable."
+    ]
+  },
+  "TC-F17": {
+    "function": "Retain the dry symbol carrier with two hidden serviceable edge elements.",
+    "interfaces": [
+      "TC-C28, TC-C32 and closed backing. Refer to concept/kardag/REVISIONS.md badge correction."
+    ],
+    "params": {
+      "qty": 2,
+      "carrier_x": [
+        -54,
+        54
+      ],
+      "carrier_y": [
+        218.5,
+        246.5
+      ],
+      "carrier_z": [
+        97,
+        99
+      ],
+      "backing_z": [
+        94,
+        97
+      ],
+      "tip_max_z": 99.8,
+      "roof_y": 247
+    },
+    "features": [
+      "Select a documented insulating retainer family with a reversible release and no through-fastening into the chamber.",
+      "Study opposed lateral access at carrier ends, then prove insertion and tool withdrawal after lintel removal.",
+      "Measure supplier retention profile and define matched seats before drilling or cutting."
+    ],
+    "checks": [
+      "Two retained edges and zero penetrations through the 3 backing. Keep all hardware behind z 100 and clear of the relief.",
+      "Measure 0.5 nominal vertical separation from carrier top to roof underside. Check positive access clearance along the chosen extraction path."
+    ],
+    "overlaps": [
+      "No approved press, hook or rib volume. Non-contact pairs 0 mm³. For any proposed two equal clips calculate 2 × individual seated solid intersection and peak insertion interference separately. Supplier geometry pending."
+    ],
+    "orientation": "Purchased insulating polymer pair. Orient at lateral dry edges only after vendor detail. No print assignment.",
+    "decisions": [
+      "247 − 246.5 = 0.5 above carrier. Retention from the top could consume that reserve. Side approach is provisional.",
+      "Original badge tip at 100.8 fails. Keep all retention under the revised limit."
+    ],
+    "open": [
+      "Select actual part and define seats, retention force, cycle count, tolerance, thermal performance and volume. No approved clipping geometry."
+    ]
+  },
+  "TC-F19": {
+    "function": "Seal the dry right-side control perimeter without exposing live parts.",
+    "interfaces": [
+      "TC-C13, TC-C34 and TC-C35. Three original cap openings remain distinct from the perimeter seal.",
+      "Use control study rectangle y 110…195 and z −99…−35 only as a planning envelope."
+    ],
+    "params": {
+      "set_count": 1,
+      "band_y": [
+        110,
+        195
+      ],
+      "band_z": [
+        -99,
+        -35
+      ],
+      "outer_x_max": 128,
+      "face_x": 126.435264,
+      "button_d": 15,
+      "qty_buttons": 3
+    },
+    "features": [
+      "Obtain supplier grade, cross-section and permitted compression range. Define a continuous removable seal land around the actual opening.",
+      "Check opposing faces normal to X with the board installed. Keep control apertures outside the seal path.",
+      "Assess contact continuity, corner compression, service withdrawal and spill migration."
+    ],
+    "checks": [
+      "Keep 3 × Ø15 clear bores and x ≤128 including all seals. No new top entry. Verify a continuous closed perimeter and zero liquid at board under a defined spill test.",
+      "Check positive room along X for the installed seal without changing cap depth. Verify compression across the entire tolerance stack against measured supplier limits."
+    ],
+    "overlaps": [
+      "Seal compression is a potential designed overlap. Undeformed intrusion estimate for uniform section equals compressed intrusion area in mm² × actual path length in mm. Integrate corners separately. Both inputs unknown, no approved volume. Other pairs target 0 mm³."
+    ],
+    "orientation": "Purchased nonprinted insulating seal set. Interface normal X, perimeter in YZ. No print assignment.",
+    "decisions": [
+      "85 × 64 rectangle would have 2 × (85 + 64) = 298 perimeter. This is a study outline only. Face-to-limit budget is 128 − 126.435264 = 1.564736, already used by B2."
+    ],
+    "open": [
+      "Determine groove, gasket compression limits, chemical and thermal compatibility, ingress test, service cycles and actual nonprinted material. A perimeter seal alone does not close the three apertures."
+    ]
+  },
+  "TC-F21": {
+    "function": "Carry permanent appliance identification, attribution and disclaimer on the dry rear exterior.",
+    "interfaces": [
+      "TC-C11 rear face at z −302. TC-C14 cord, vent and ledge keep-outs. Follow brand/interface/README.md placement only, update the archived identity.",
+      "Use project LICENSE.md, pinned source credit, KARDAG owner mark restrictions and confirmed ratings only."
+    ],
+    "params": {
+      "set_count": 1,
+      "z_face": -302,
+      "label_x": [
+        73,
+        113
+      ],
+      "rating_y": [
+        44,
+        92
+      ],
+      "credit_y": [
+        182,
+        208
+      ],
+      "vent_y": [
+        100,
+        180
+      ],
+      "cord_xy": [
+        95,
+        30
+      ],
+      "legacy_flange_d": 20,
+      "panel_abs_x": 116,
+      "seat_y": 215
+    },
+    "features": [
+      "Confirm actual rear panel and cord flange. Define two dielectric film fields bounded by the dry lands.",
+      "Prepare readable KARDAG artwork with approved ratings and attribution. Keep origin, compliance and electrical assertions blank until verified.",
+      "Apply flush to qualified dry substrate after panel finishing. Confirm legibility from rear and access with tank installed."
+    ],
+    "checks": [
+      "Locate both fields within x 73…113, width 40. Heights 48 and 26 along +Y. Check zero overlap with vents and entry.",
+      "Allow nominal vertical gaps 8 from lower label to vent bottom and 2 from vent top to credit. Verify positive flange clearance against selected TC-C14 and label left edge ≥25 right of rear tank."
+    ],
+    "overlaps": [
+      "No interference fit specified. Seated contacts and all other pairs target 0 mm³. Film and adhesive are surface layers. Obtain actual film and adhesive thickness, avoid embedding or filling any vent or gap."
+    ],
+    "orientation": "Purchased temperature-rated dielectric film set. Apply on z −302 facing −Z, artwork upright +Y. No print-bed assignment.",
+    "decisions": [
+      "73 − 48 = 25 X to tank. Legacy flange y 30 + 10 = 40 gives 4 nominal to lower field. Right edge clearance 116 − 113 = 3 before closure details."
+    ],
+    "open": [
+      "Verify TC-C19 masking, TC-C14 outside diameter, permanent adhesion, wear, legibility, actual content, licensed attribution and applicable labelling requirements. No fictitious ratings or marks."
+    ]
+  },
+  "TC-C38": {
+    "function": "Space the unchanged feet below the plate using four purchased rigid insulating standoffs without moving any plate axis.",
+    "interfaces": [
+      "Between OD-C01 underside y −6 and TC-C15 top y −23 on HP_BASE_C15_1…4. Through-bolt TC-F22 to OD-F12. Keep dry with no loading of TC-W19.",
+      "Raised concept per record/OWNER_FORK.md. No existing supplier part or demonstrated rating is assumed."
+    ],
+    "params": {
+      "qty": 4,
+      "x_abs": 110,
+      "z": [
+        -295,
+        90
+      ],
+      "diameter": 18,
+      "height": 17,
+      "bore_d": 3.4,
+      "top_y": -6,
+      "bottom_y": -23,
+      "foot_height": 10,
+      "counter_y": -33,
+      "drawer_x": [
+        -99,
+        55
+      ],
+      "drawer_travel_z": 401,
+      "reference_load_kg": 8
+    },
+    "features": [
+      "Specify a purchased rigid insulating sleeve with two flat parallel bearing faces and a concentric through bore. Obtain actual tolerances, environmental rating and load data.",
+      "Register one sleeve to each unmodified plate foot axis, then seat the TPU puck, captive nut and screw. Model actual edge breaks and bearing area after selection.",
+      "Check installed alignment, static compression, side loading, support stiffness, tipping and hard contact against the full drawer path."
+    ],
+    "checks": [
+      "Require four nominal Ø18 outside, Ø3.4 through along Y and 17 between faces. Confirm offsets ≤0.10 radially in XZ to the plate holes. Recheck positive radial screw clearance at worst stack.",
+      "Confirm top and bottom face contact at y −6 and −23 with zero common volume before preload. Verify positive screw-tip gap to counter after compression.",
+      "Nominal clearance to left drawer wall is 2 along X and to rear module front is 3 along Z at the rear supports. Check motion over +401 with both loaded and empty modules."
+    ],
+    "overlaps": [
+      "No intentional interference. Contacts TC-C38 to OD-C01 and TC-C15 target 0 mm³. A nominal Ø3 shank in Ø3.4 leaves 0.2 radial clearance, hence 0 mm³ intentional shank overlap. Any compliant face compression requires a measured deformation model."
+    ],
+    "orientation": "Purchased rigid insulating component. No printing. Face normal along Y, upper bearing against plate. Use same nominal size at all four positions.",
+    "decisions": [
+      "17 + 10 = 27 between plate underside and counter. The 17 replaces none of the TPU. The ideal annular area π(18² − 3.4²)/4 = 245.390 mm² before edge breaks or foot chamfers.",
+      "At a comparison 19.62 N per location, nominal full-annulus pressure is 0.080 MPa. This excludes fastener preload and eccentric loading. Rear support tangent z −304 is 3 ahead of z −307."
+    ],
+    "open": [
+      "Select actual product. Confirm rigid dielectric material, flame and heat performance where applicable, moisture exposure, bearing strength, creep, parallelism, edge geometry and locking side loads.",
+      "Verify effective loaded height, tolerance stack, preload, contact area and stability. The 1 mm receiver-to-plate allowance and 2 mm left gap may disappear under deflection."
+    ]
+  },
+  "TC-F22": {
+    "function": "Clamp each raised foot stack with a purchased M3×30 machine screw while retaining the original plate holes and captive nuts.",
+    "interfaces": [
+      "Four OD-C01 foot axes through TC-C38 and TC-C15 into OD-F12 M3 plain nuts. Head seats on plate top y 0. OD-F10 remains only at OD-C02, four occurrences.",
+      "HP_BASE_C15 and KO_FOOT gauges. Keep both front foot drivers clear of TC-C17 and TC-C18 before fascia attachment."
+    ],
+    "params": {
+      "qty": 4,
+      "x_abs": 110,
+      "z": [
+        -295,
+        90
+      ],
+      "diameter": 3,
+      "screw_length": 30,
+      "head_seat_y": 0,
+      "head_gauge_d": 8,
+      "head_gauge_h": 2,
+      "front_driver_d": 6,
+      "front_driver_y": [
+        2,
+        260
+      ],
+      "bore_d": 3.4,
+      "plate_thickness": 6,
+      "standoff_height": 17,
+      "foot_height": 10,
+      "seat_depth": 2.5,
+      "nut_height": 2.4,
+      "foot_penetration": 7,
+      "tip_y": -30,
+      "tip_clearance": 3,
+      "thread_beyond_nut": 2.1
+    },
+    "features": [
+      "Obtain actual screw and matching nut drawings. Check under-head length, head and tool form, grade, thread extent, runout and end chamfer.",
+      "Locate four fasteners along −Y from y 0 in the unaltered holes. Confirm mating threads at y −25.5…−27.9 in the nominal clamped geometry before setting preload.",
+      "Verify installation sequence, clearance to dry enclosure and worst-case thread engagement and counter clearance throughout loaded conditions."
+    ],
+    "checks": [
+      "Four Ø3 nominal shanks through Ø3.4 holes. Require positive radial clearance at adverse tolerances. Keep heads entirely within Ø8 by 2 from y 0 toward +Y.",
+      "Preserve Ø6 straight front tool access y 2…260 from above. Head keep-out is tangent to z 94 at front, verify actual profiles. Fit rear screws before panel closure.",
+      "Nominal tip y −30 must leave 3 to counter measured along Y and extend 2.1 past nominal nut end along −Y. Require positive counter clearance and sufficient engaged threads under actual compression."
+    ],
+    "overlaps": [
+      "Clearance holes, head seat, nut seat and nonmating bodies target 0 mm³. Use matching manufactured metal threads with zero intentional solid interference, no thread forming. No numerical cylinder overlap waiver for the mating threads. Verify supplier thread profiles and installed position."
+    ],
+    "orientation": "Purchased M3×30, installation along −Y from plate top. No print. Require a low head within the retained gauge. Actual head and material remain unselected.",
+    "decisions": [
+      "From y 0, subtract 6 plate and 17 sleeve to reach TPU at −23. 30 − 23 = 7 inside foot. Nut occupies depth 2.5…4.9. 7 − 4.9 = 2.1 beyond nut and 10 − 7 = 3 to counter.",
+      "The former 12 length cannot reach a nut beginning at 25.5 under the head. The +18 length change exceeds the +17 rise by 1, reducing nominal tip clearance by 1."
+    ],
+    "open": [
+      "Confirm actual under-head length, full thread engagement in the 2.4 nominal nut, assembly torque, retention, corrosion and touchable metal protection. Check the raised stack for buckling and preload loss.",
+      "Measure adverse TPU compression and local counter unevenness against 3 tip allowance. Verify head selection and driver access. Do not assume OD-F10 characteristics transfer to TC-F22."
+    ]
+  }
+}

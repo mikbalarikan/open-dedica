@@ -1,0 +1,220 @@
+{
+  "id": "TC-C11",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "flange_d",
+      "from": 3.4,
+      "to": 3.525,
+      "observed": {
+        "box": [
+          -116.0,
+          0.0,
+          -302.0,
+          116.0,
+          215.0,
+          -277.0
+        ],
+        "volume": 165518.6869648,
+        "centre": [
+          -2.5142877,
+          110.0561969,
+          -299.3718353
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 112136.1151283,
+        "faces": {
+          "Plane": 46,
+          "Cylinder": 19
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 10.8777645,
+        "centre_mm": 0.0071009,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C11.step": "97d56f8f7f5c0ab427e7e577d2035429fe7fa9a58446ac1864805226749b1111",
+    "TC-C11.stl": "803e8977c72800478136366a019effb79cb3c11656696a44cfc4d4782fc530d2",
+    "features.json": "dd461fab270b1b57d873ec15cfd6e08a560019baaaec498245d07ebbe89d3c3a",
+    "params.json": "673dd0290a828a87ff7bfbe44eb8a0756f60ff1708c57d1db1430978f1fc21e1",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rear 3 mm web, flanges, four triangular gussets and top ledge"
+    },
+    {
+      "operation": "hole",
+      "detail": "Two blind insert bores, four flange holes, three rear pass-throughs"
+    },
+    {
+      "operation": "pattern",
+      "detail": "Five rounded slots in rear dry bay only"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Extrude 3 PETG dry shell from rear outer plane. Form paired 4 flanges with 4 gussets, 16 deep and heights 30 inner and 18 outer.",
+      "indicators": [
+        "extrusion",
+        "hollow",
+        "pattern"
+      ],
+      "no_text_evidence": [
+        "hollow"
+      ]
+    },
+    {
+      "step": "Add top ledge and two underside blocks x ±(84…96), y 203…211. Drill Ø4 down 6 from y 215. Drill four flange clearances through Y.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Cut three round ports and pattern five round-ended electric slots along Z. Reserve dry label rectangles and closure seams.",
+      "indicators": [
+        "fillet",
+        "bore",
+        "pattern"
+      ],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -116.0,
+        0.0,
+        -302.0,
+        116.0,
+        215.0,
+        -277.0
+      ],
+      "volume": 165529.5647293,
+      "centre": [
+        -2.5141224,
+        110.049096,
+        -299.3706937
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "bed": {
+    "01": {
+      "mesh": {
+        "vertices": 4228,
+        "facets": 8500,
+        "bounds": [
+          0.0,
+          0.0,
+          0.0,
+          232.0,
+          215.0,
+          25.0
+        ],
+        "bounds_error_mm": 0.0,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "winding_errors": 0,
+        "degenerate": 0,
+        "volume": 165530.0157843,
+        "volume_error_pct": 0.000272
+      },
+      "sha256": "819aa9d352323d0bcbe77f0b7cf722f195d8c0ae0f546b1d9583e13b8f4e72ef",
+      "dimensions": [
+        232.0,
+        215.0,
+        25.0
+      ],
+      "spare": [
+        178.0,
+        195.0,
+        470.0
+      ]
+    }
+  },
+  "nominal": {
+    "box": [
+      -116.0,
+      0.0,
+      -302.0,
+      116.0,
+      215.0,
+      -277.0
+    ],
+    "volume": 165529.5647293,
+    "centre": [
+      -2.5141224,
+      110.049096,
+      -299.3706937
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 112135.2708253,
+    "faces": {
+      "Plane": 46,
+      "Cylinder": 19
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -116.0,
+      0.0,
+      -302.0,
+      116.0,
+      215.0,
+      -277.0
+    ],
+    "volume": 165529.5647293,
+    "centre": [
+      -2.5141224,
+      110.049096,
+      -299.3706937
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 112135.2708253,
+    "faces": {
+      "Plane": 46,
+      "Cylinder": 19
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 4228,
+    "facets": 8500,
+    "bounds": [
+      -116.0,
+      0.0,
+      -302.0,
+      116.0,
+      215.0,
+      -277.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 165530.016086,
+    "volume_error_pct": 0.000273
+  }
+}

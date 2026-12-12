@@ -1,0 +1,49 @@
+{
+  "part": "TC-C06",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "x_mm": [
+      -120,
+      48
+    ],
+    "y_mm": [
+      -33,
+      30
+    ],
+    "z_mm": [
+      -350,
+      -307
+    ],
+    "pad_top_y_trial_mm": -31,
+    "pan_x_trial_mm": [
+      -108,
+      36
+    ],
+    "plate_gap_mm": 2,
+    "usable_K1C_mm": [
+      210,
+      210,
+      245
+    ],
+    "pan_y_mm": [
+      -16,
+      -4
+    ],
+    "duct_x_reserve_trial_mm": [
+      -60.5,
+      -11.5
+    ],
+    "duct_window_x_trial_mm": [
+      -61.5,
+      -10.5
+    ],
+    "duct_window_y_trial_mm": [
+      -11,
+      -5.5
+    ]
+  },
+  "revision": "D12 · dimensional development only"
+}

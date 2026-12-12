@@ -1,0 +1,31 @@
+{
+  "part": "TC-C22",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "axis_xz_trial_mm": [
+      -55,
+      62
+    ],
+    "body_dh_trial_mm": [
+      16,
+      10
+    ],
+    "flag_dh_trial_mm": [
+      6,
+      12
+    ],
+    "floor_y_trial_mm": 3,
+    "travel_trial_mm": 11,
+    "warning_y_trial_mm": 23,
+    "flag_top_y_trial_mm": [
+      25,
+      36
+    ],
+    "draft_trial_mm": 9,
+    "water_density_trial_g_ml": 1
+  },
+  "revision": "D12 · dimensional development only"
+}

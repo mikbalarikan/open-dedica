@@ -1,0 +1,257 @@
+{
+  "id": "TC-C19",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "outer_abs_x",
+      "from": 128,
+      "to": 128.125,
+      "observed": {
+        "box": [
+          -128.125,
+          0.0,
+          -305.0,
+          128.125,
+          215.0,
+          -295.0
+        ],
+        "volume": 37947.5,
+        "centre": [
+          0.0,
+          107.5,
+          -299.5108593
+        ],
+        "solids": 2,
+        "valid": true,
+        "area": 19085.3946546,
+        "faces": {
+          "Plane": 18
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 537.5,
+        "centre_mm": 0.0070279,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C19.step": "6c4d413ac85b855ae87c74efa131262ac6c919b22f6069a1e0db9df048bc91f3",
+    "TC-C19.stl": "22d15e2098fb56c62bb95b7916e005b8b81318e92429ac8db2ab777ed7bf5ee3",
+    "features.json": "ff472635921570b1271f845331822e9e01cdcf75a1bba5d5af22144d040267d1",
+    "params.json": "93f3a12c6c0fe1e532b6c77a84c4f0b0bf7f5f9f4d83c414a7b35989a2ac5046",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Reversible angular corner cap with backed rear lip"
+    },
+    {
+      "operation": "mirror",
+      "detail": "Second rear corner"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Derive the opposed corner sections from upright panel profiles. Define one reversible overlap inside the dry limits.",
+      "indicators": [
+        "hollow"
+      ],
+      "no_text_evidence": [
+        "hollow"
+      ]
+    },
+    {
+      "step": "Extrude to the panel seat. Relieve tool and foot keep-outs. Return the seam over closed backing with no through vents.",
+      "indicators": [
+        "extrusion"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Check handed installation and remove the strip before panel movement.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "L": {
+      "box": [
+        -128.0,
+        0.0,
+        -305.0,
+        -114.0,
+        215.0,
+        -295.0
+      ],
+      "volume": 18705.0,
+      "centre": [
+        -120.7337165,
+        107.5,
+        -299.5038314
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "R": {
+      "box": [
+        114.0,
+        0.0,
+        -305.0,
+        128.0,
+        215.0,
+        -295.0
+      ],
+      "volume": 18705.0,
+      "centre": [
+        120.7337165,
+        107.5,
+        -299.5038314
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "bed": {
+    "L": {
+      "mesh": {
+        "vertices": 14,
+        "facets": 24,
+        "bounds": [
+          0.0,
+          0.0,
+          0.0,
+          14.0,
+          10.0,
+          215.0
+        ],
+        "bounds_error_mm": 0.0,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "winding_errors": 0,
+        "degenerate": 0,
+        "volume": 18705.0,
+        "volume_error_pct": 0.0
+      },
+      "sha256": "cf0fac08e9282da631a54572600786cc5f5663996e794ab1accd9831e288f6e1",
+      "dimensions": [
+        14.0,
+        10.0,
+        215.0
+      ],
+      "spare": [
+        196.0,
+        200.0,
+        30.0
+      ]
+    },
+    "R": {
+      "mesh": {
+        "vertices": 14,
+        "facets": 24,
+        "bounds": [
+          0.0,
+          0.0,
+          0.0,
+          14.0,
+          10.0,
+          215.0
+        ],
+        "bounds_error_mm": 0.0,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "winding_errors": 0,
+        "degenerate": 0,
+        "volume": 18705.0,
+        "volume_error_pct": 0.0
+      },
+      "sha256": "51ad5b5196aec4c173f1a409a6754624af9d1370065314040b3e04929e422bec",
+      "dimensions": [
+        14.0,
+        10.0,
+        215.0
+      ],
+      "spare": [
+        196.0,
+        200.0,
+        30.0
+      ]
+    }
+  },
+  "nominal": {
+    "box": [
+      -128.0,
+      0.0,
+      -305.0,
+      128.0,
+      215.0,
+      -295.0
+    ],
+    "volume": 37410.0,
+    "centre": [
+      -0.0,
+      107.5,
+      -299.5038314
+    ],
+    "solids": 2,
+    "valid": true,
+    "area": 18972.8946546,
+    "faces": {
+      "Plane": 18
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -128.0,
+      0.0,
+      -305.0,
+      128.0,
+      215.0,
+      -295.0
+    ],
+    "volume": 37410.0,
+    "centre": [
+      -0.0,
+      107.5,
+      -299.5038314
+    ],
+    "solids": 2,
+    "valid": true,
+    "area": 18972.8946546,
+    "faces": {
+      "Plane": 18
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 28,
+    "facets": 48,
+    "bounds": [
+      -128.0,
+      0.0,
+      -305.0,
+      128.0,
+      215.0,
+      -295.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 37410.0,
+    "volume_error_pct": 0.0
+  }
+}

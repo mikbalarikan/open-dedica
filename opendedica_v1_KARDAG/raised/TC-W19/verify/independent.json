@@ -1,0 +1,240 @@
+{
+  "id": "TC-W19",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "internal_floor_fillet_mm",
+      "from": 3,
+      "to": 3.125,
+      "observed": {
+        "box": [
+          -99.0,
+          -33.0,
+          -300.0,
+          55.0,
+          -7.0,
+          98.0
+        ],
+        "volume": 180540.3839529,
+        "centre": [
+          -21.9851114,
+          -27.7099208,
+          -97.1703496
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 174172.2586581,
+        "faces": {
+          "Plane": 25,
+          "Cylinder": 20,
+          "Torus": 4
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 171.4108767,
+        "centre_mm": 0.0102917,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W19.step": "f1f9a082132e4aa6c7e7e704b2137bd63a8f5d59911577e0ec1b7e584cd6ddc4",
+    "TC-W19.stl": "1d7941c2edc8e2184d566489b9c9a35289afe66733c112d06a2960bf441be8ef",
+    "features.json": "5d99ba0fb586ffcda383f3bbb194efff1883c7486d4b9c850f4055a7345b3ce2",
+    "params.json": "ab06b3eee72ba80e3adf89ce5ea908f9af43b24d7874cd6520b34c44b6f40de6",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X[-99, 55] Y[-33, -7] Z[-300, 84] mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R8 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-97, 53) Y(-31, -6) Z(-298, 82) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R6 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Continuous cavity floor R3 on 8 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Level undivided receiver, both drain landings integral"
+    },
+    {
+      "operation": "extrude",
+      "detail": "YZ local section [(-9.75, -301), (-10.083333333333334, -297), (-8.083333333333334, -297), (-7.75, -301)], normal interval (-60, -12)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Option A inlet passage requiring sealed butt joint"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X[-62, 18] Y[-29, -11] Z[84, 98] mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R4 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "union",
+      "detail": "Integral pull ahead of front liquid wall"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-58, 14) Y(-26, -14) Z(86, 99) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R3 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "External finger recess"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Verify a smooth purchased PP receiver and a flat independent counter sliding plane. Set the liquid floor to y −31 and rim to y −7.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Specify an internal 150 X × 380 Z rounded rectangle, R6 plan corners and continuous R3 internal bottom fillet. Preserve 2 mm floor and walls and no slope.",
+      "indicators": [
+        "fillet",
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Keep both drain landing zones open from above. Form the TC-W18 sealed rear inlet only after proving closure restores the full 4 mm freeboard.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Study an integral recessed front pull inside the 80 × 18 × 14 allowance, wholly ahead of the liquid wall. Verify wet isolation and release in the open front.",
+      "indicators": [
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Measure net capacity after all intrusions. Check the full +Z sweep under load and empty, including safe isolation before release.",
+      "indicators": [
+        "extrusion"
+      ],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -99.0,
+        -33.0,
+        -300.0,
+        55.0,
+        -7.0,
+        98.0
+      ],
+      "volume": 180368.9730762,
+      "centre": [
+        -21.9850972,
+        -27.7077723,
+        -97.1600579
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -99.0,
+      -33.0,
+      -300.0,
+      55.0,
+      -7.0,
+      98.0
+    ],
+    "volume": 180368.9730762,
+    "centre": [
+      -21.9850972,
+      -27.7077723,
+      -97.1600579
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 174228.9160677,
+    "faces": {
+      "Plane": 25,
+      "Cylinder": 20,
+      "Torus": 4
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -99.0,
+      -33.0,
+      -300.0,
+      55.0,
+      -7.0,
+      98.0
+    ],
+    "volume": 180368.9730762,
+    "centre": [
+      -21.9850972,
+      -27.7077723,
+      -97.1600579
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 174228.9160677,
+    "faces": {
+      "Plane": 25,
+      "Cylinder": 20,
+      "Torus": 4
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 6848,
+    "facets": 13696,
+    "bounds": [
+      -99.0,
+      -33.0,
+      -300.0,
+      55.0,
+      -7.0,
+      98.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 180370.303186,
+    "volume_error_pct": 0.000737
+  }
+}

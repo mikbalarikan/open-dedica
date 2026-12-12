@@ -1,0 +1,83 @@
+{
+  "part": "TC-C00",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "plate_wdh": [
+      240,
+      405,
+      6
+    ],
+    "plate_top_y": 0,
+    "plate_bottom_y": -6,
+    "base_counts": [
+      38,
+      4,
+      2
+    ],
+    "base_d": [
+      4,
+      3.4,
+      8
+    ],
+    "insert_count": 34,
+    "drain_x": -80,
+    "drain_z": [
+      -120,
+      -230
+    ],
+    "bulkhead_x": [
+      59,
+      71
+    ],
+    "bulkhead_z": [
+      -240,
+      -30
+    ],
+    "electric_x_min": 70,
+    "side_allowance": 8,
+    "seat_y": 215,
+    "thermal_gap_min": 10,
+    "rise": 17,
+    "counter_y": -33,
+    "standoff_y": [
+      -23,
+      -6
+    ],
+    "foot_y": [
+      -33,
+      -23
+    ],
+    "support_x_abs": 110,
+    "support_z": [
+      -295,
+      90
+    ],
+    "support_d": 18,
+    "standoff_bore_d": 3.4,
+    "F22_qty": 4,
+    "F22_length": 30,
+    "F10_qty": 4,
+    "F10_length": 12,
+    "receiver_x": [
+      -99,
+      55
+    ],
+    "receiver_y": [
+      -33,
+      -7
+    ],
+    "receiver_z": [
+      -300,
+      84
+    ],
+    "pull_z": [
+      84,
+      98
+    ],
+    "stroke_z": 401
+  },
+  "revision": "D12 · dimensional development only"
+}

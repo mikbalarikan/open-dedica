@@ -1,0 +1,181 @@
+{
+  "id": "TC-F21",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "label_x[1]",
+      "from": 113,
+      "to": 113.125,
+      "observed": {
+        "box": [
+          73.0,
+          44.0,
+          -302.15,
+          113.125,
+          208.0,
+          -302.0
+        ],
+        "volume": 445.3875,
+        "centre": [
+          93.0625,
+          112.6216216,
+          -302.075
+        ],
+        "solids": 2,
+        "valid": true,
+        "area": 5984.775,
+        "faces": {
+          "Plane": 12
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 1.3875,
+        "centre_mm": 0.0625,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-F21.step": "38f218b1f7fcfea27101c085234043b6610b2a21cd7698b2ccc402adeaa9f321",
+    "TC-F21.stl": "6bff607ce5c1e3e3a4aad89dc842c7f1889230ef4f897fbd5931a45cb1a11350",
+    "features.json": "bfa5e4d41d10debb3cc7b28e1b9f2976af0678ee4b42f0ce6f735df5e240f3b2",
+    "params.json": "b675b4775f018d3dd3e80fbfbb8f690cf45ae77a7b422063f2c1aa95bf82b17b",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Two 0.15 dielectric films, areas only"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Confirm actual rear panel and cord flange. Define two dielectric film fields bounded by the dry lands.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Prepare readable KARDAG artwork with approved ratings and attribution. Keep origin, compliance and electrical assertions blank until verified.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Apply flush to qualified dry substrate after panel finishing. Confirm legibility from rear and access with tank installed.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "Rating": {
+      "box": [
+        73.0,
+        44.0,
+        -302.15,
+        113.0,
+        92.0,
+        -302.0
+      ],
+      "volume": 288.0,
+      "centre": [
+        93.0,
+        68.0,
+        -302.075
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "Credit": {
+      "box": [
+        73.0,
+        182.0,
+        -302.15,
+        113.0,
+        208.0,
+        -302.0
+      ],
+      "volume": 156.0,
+      "centre": [
+        93.0,
+        195.0,
+        -302.075
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      73.0,
+      44.0,
+      -302.15,
+      113.0,
+      208.0,
+      -302.0
+    ],
+    "volume": 444.0,
+    "centre": [
+      93.0,
+      112.6216216,
+      -302.075
+    ],
+    "solids": 2,
+    "valid": true,
+    "area": 5966.2,
+    "faces": {
+      "Plane": 12
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      73.0,
+      44.0,
+      -302.15,
+      113.0,
+      208.0,
+      -302.0
+    ],
+    "volume": 444.0,
+    "centre": [
+      93.0,
+      112.6216216,
+      -302.075
+    ],
+    "solids": 2,
+    "valid": true,
+    "area": 5966.2,
+    "faces": {
+      "Plane": 12
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 16,
+    "facets": 24,
+    "bounds": [
+      73.0,
+      44.0,
+      -302.1499939,
+      113.0,
+      208.0,
+      -302.0
+    ],
+    "bounds_error_mm": 6.1e-06,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 443.9819336,
+    "volume_error_pct": 0.004069
+  }
+}

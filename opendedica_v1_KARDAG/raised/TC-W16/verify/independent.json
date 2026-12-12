@@ -1,0 +1,174 @@
+{
+  "id": "TC-W16",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "panel_outer_z_mm",
+      "from": -302,
+      "to": -301.875,
+      "observed": {
+        "box": [
+          -104.0,
+          26.0,
+          -305.875,
+          -96.0,
+          34.0,
+          -271.875
+        ],
+        "volume": 1041.4379647,
+        "centre": [
+          -100.0,
+          30.0,
+          -288.875
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 1449.8450096,
+        "faces": {
+          "Cylinder": 2,
+          "Plane": 2
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 0.0,
+        "centre_mm": 0.125,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W16.step": "d7483fdf75dc4617dfd56c6894eaf14cc9880e77795add66f689535a20757d08",
+    "TC-W16.stl": "0b08943f476d319df40346f877abff7f9e91dadc11f936890eebc2d747ff2adf",
+    "features.json": "26dc98aef45f4753414649b0c4eff6ceff61209063a30f9f3b7b56c7ffea1c7f",
+    "params.json": "6b0305c0a4069e7b892fcc784990b93f4de91aa0b542f796def106f542da2118",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Round D8 at X-100, transverse 30, Z(-306, -272)"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D5 at X-100, transverse 30, Z(-307, -271)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Axial passage gauge only, not hose OD or routing"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Trace and label the donor return separately from the inlet.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Verify connector orientations, route to the remaining passage and reserve uncoupling and strain-relief space.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Check simultaneous fit of both hoses, return flow and cleaning access without an unintended shutoff.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -104.0,
+        26.0,
+        -306.0,
+        -96.0,
+        34.0,
+        -272.0
+      ],
+      "volume": 1041.4379647,
+      "centre": [
+        -100.0,
+        30.0,
+        -289.0
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -104.0,
+      26.0,
+      -306.0,
+      -96.0,
+      34.0,
+      -272.0
+    ],
+    "volume": 1041.4379647,
+    "centre": [
+      -100.0,
+      30.0,
+      -289.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1449.8450096,
+    "faces": {
+      "Cylinder": 2,
+      "Plane": 2
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -104.0,
+      26.0,
+      -306.0,
+      -96.0,
+      34.0,
+      -272.0
+    ],
+    "volume": 1041.4379647,
+    "centre": [
+      -100.0,
+      30.0,
+      -289.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1449.8450096,
+    "faces": {
+      "Cylinder": 2,
+      "Plane": 2
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 592,
+    "facets": 1184,
+    "bounds": [
+      -104.0,
+      26.0,
+      -306.0,
+      -96.0,
+      34.0,
+      -272.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 1041.1248154,
+    "volume_error_pct": 0.030069
+  }
+}

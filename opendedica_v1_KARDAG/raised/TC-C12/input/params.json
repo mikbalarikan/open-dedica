@@ -1,0 +1,60 @@
+{
+  "part": "TC-C12",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "sign_x": -1,
+    "wall_abs_x": [
+      117,
+      120
+    ],
+    "outer_limit_abs_x": 128,
+    "y": [
+      0,
+      215
+    ],
+    "z": [
+      -295,
+      86
+    ],
+    "rail_abs_x": [
+      110,
+      117
+    ],
+    "rail_y": [
+      205,
+      215
+    ],
+    "rail_z": [
+      -280,
+      80
+    ],
+    "lip_tip_abs_x": 116.6,
+    "lip_peak_y": 218.810512,
+    "lip_angle_deg": 60,
+    "lip_gap": 0.4,
+    "axis_z": [
+      -262,
+      -15,
+      62
+    ],
+    "axis_y": 10,
+    "axis_d": 3.4,
+    "service_length": 20,
+    "service_d": 8,
+    "relief_depth": 0.9,
+    "relief_y": [
+      0,
+      55
+    ],
+    "relief_z": [
+      -160,
+      -29
+    ],
+    "legacy_end_z": 90,
+    "shoulder_min_gap_z": 1.071797,
+    "release_travel_x": 20
+  }
+}

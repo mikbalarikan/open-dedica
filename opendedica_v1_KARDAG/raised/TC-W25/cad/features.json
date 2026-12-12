@@ -1,0 +1,26 @@
+[
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-30, 30) Y(19.0, 33.0) Z(-59.0, -33.0) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R3 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-28.5, 28.5) Y(20.5, 34.0) Z(-57.5, -34.5) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Continuous cavity floor R1 on 8 geometrically selected edges"
+  },
+  {
+    "operation": "cut",
+    "detail": "Local lift-out intercept only, no carrier cuts"
+  }
+]

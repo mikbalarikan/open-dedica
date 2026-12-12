@@ -1,0 +1,34 @@
+[
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X[-108, 36] Y[-16, -4] Z[-347, -310] mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R4 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-106, 34) Y(-14, -3) Z(-345, -312) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R2 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Continuous cavity floor R1 on 8 geometrically selected edges"
+  },
+  {
+    "operation": "cut",
+    "detail": "Washable local collector"
+  },
+  {
+    "operation": "extrude",
+    "detail": "YZ local section [(-8.75, -313), (-9.083333333333334, -309), (-7.083333333333334, -309), (-6.75, -313)], normal interval (-60, -12)"
+  },
+  {
+    "operation": "cut",
+    "detail": "Extend 1 in 12 fall back through collector"
+  }
+]

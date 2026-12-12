@@ -1,0 +1,208 @@
+{
+  "id": "TC-C27",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "face_bottom_width_trial_mm",
+      "from": 42,
+      "to": 42.125,
+      "observed": {
+        "box": [
+          -20.3304492,
+          12.0,
+          77.2,
+          20.3304492,
+          20.0,
+          83.0
+        ],
+        "volume": 1731.719765,
+        "centre": [
+          -0.0,
+          15.8502513,
+          80.1
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 1122.2372213,
+        "faces": {
+          "Plane": 6,
+          "Cylinder": 4
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0625,
+        "volume_mm3": 5.8,
+        "centre_mm": 0.0005032,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C27.step": "c2249f101ace9398a59916b23b14e15f1f497a0e09da33a91d17f1370392d872",
+    "TC-C27.stl": "3fcc3f274f2f77170d7d199475310041b2d2829888923598599db0e8e046de10",
+    "features.json": "0858a04747e41c1ca3d5fb9fed94a10935d1c8631d39f38a5be2063fff7e3a66",
+    "params.json": "9ceb64366b6ff1aae88c4316d8f8e21bd66b9afb4cd84768c3736522d2d6b3d5",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "XY local section [(-21.0, 12), (21.0, 12), (16.38119784648299, 20), (-16.38119784648299, 20)], normal interval [77.2, 83]"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Taper corners R1 on 4 geometrically selected edges"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Sketch an isosceles taper on the dry face with 60° sides to horizontal.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Project the section 5.8 along +Z, ease the corners, and recess the rear bearing under the external drip break.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Develop positive dry retention without through holes after the pull load is known.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": [
+        "bore"
+      ]
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -20.2679492,
+        12.0,
+        77.2,
+        20.2679492,
+        20.0,
+        83.0
+      ],
+      "volume": 1725.919765,
+      "centre": [
+        0.0,
+        15.8497481,
+        80.1
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "bed": {
+    "01": {
+      "mesh": {
+        "vertices": 308,
+        "facets": 612,
+        "bounds": [
+          0.0002191,
+          0.0,
+          0.0,
+          40.5356789,
+          8.0,
+          5.8000002
+        ],
+        "bounds_error_mm": 0.0002195,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "winding_errors": 0,
+        "degenerate": 0,
+        "volume": 1725.914468,
+        "volume_error_pct": 0.000307
+      },
+      "sha256": "655d753a64edb62cccf5ec3a64320b33d9d8f0227c1733b7156a52dcb3e3a389",
+      "dimensions": [
+        40.5358984,
+        8.0,
+        5.8
+      ],
+      "spare": [
+        169.4641016,
+        202.0,
+        239.2
+      ]
+    }
+  },
+  "nominal": {
+    "box": [
+      -20.2679492,
+      12.0,
+      77.2,
+      20.2679492,
+      20.0,
+      83.0
+    ],
+    "volume": 1725.919765,
+    "centre": [
+      0.0,
+      15.8497481,
+      80.1
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1118.7872213,
+    "faces": {
+      "Plane": 6,
+      "Cylinder": 4
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -20.2679492,
+      12.0,
+      77.2,
+      20.2679492,
+      20.0,
+      83.0
+    ],
+    "volume": 1725.919765,
+    "centre": [
+      0.0,
+      15.8497481,
+      80.1
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1118.7872213,
+    "faces": {
+      "Plane": 6,
+      "Cylinder": 4
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 308,
+    "facets": 612,
+    "bounds": [
+      -20.2677307,
+      12.0,
+      77.1999969,
+      20.2677307,
+      20.0,
+      83.0
+    ],
+    "bounds_error_mm": 0.0002185,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 1725.9152988,
+    "volume_error_pct": 0.000259
+  }
+}

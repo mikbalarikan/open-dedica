@@ -1,0 +1,58 @@
+[
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X[-99, 55] Y[-33, -7] Z[-300, 84] mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R8 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-97, 53) Y(-31, -6) Z(-298, 82) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R6 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Continuous cavity floor R3 on 8 geometrically selected edges"
+  },
+  {
+    "operation": "cut",
+    "detail": "Level undivided receiver, both drain landings integral"
+  },
+  {
+    "operation": "extrude",
+    "detail": "YZ local section [(-9.75, -301), (-10.083333333333334, -297), (-8.083333333333334, -297), (-7.75, -301)], normal interval (-60, -12)"
+  },
+  {
+    "operation": "cut",
+    "detail": "Option A inlet passage requiring sealed butt joint"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X[-62, 18] Y[-29, -11] Z[84, 98] mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R4 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "union",
+    "detail": "Integral pull ahead of front liquid wall"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-58, 14) Y(-26, -14) Z(86, 99) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R3 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "cut",
+    "detail": "External finger recess"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "part": "TC-C24",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "outside_x_mm": [
+      -73,
+      73
+    ],
+    "outside_z_mm": [
+      -13,
+      83
+    ],
+    "grid_land_y_trial_mm": 28,
+    "top_y_mm": 34,
+    "return_x_trial_mm": [
+      51,
+      53
+    ],
+    "dry_x_trial_mm": [
+      53,
+      73
+    ],
+    "return_drop_trial_mm": 1
+  },
+  "revision": "D12 · dimensional development only"
+}

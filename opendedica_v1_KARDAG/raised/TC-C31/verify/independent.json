@@ -1,0 +1,226 @@
+{
+  "id": "TC-C31",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "well_d",
+      "from": 6.5,
+      "to": 6.625,
+      "observed": {
+        "box": [
+          -128.0,
+          210.5,
+          -305.0,
+          128.0,
+          250.0,
+          100.0
+        ],
+        "volume": 497314.5100164,
+        "centre": [
+          0.8065284,
+          241.9143638,
+          -117.0373811
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 334557.6288732,
+        "faces": {
+          "Plane": 74,
+          "Cylinder": 17
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 164.9336143,
+        "centre_mm": 0.0321468,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C31.step": "67e2dbcaf0892636b4315478e978f39078553de2ad049822f68bdab1144b588a",
+    "TC-C31.stl": "885bb2e2d758507cd80508edd79c9beb44287efe4b49cbf433d88f0a38077730",
+    "features.json": "35f401deccea1d048f215a755239cebe4eca976a24c8a6773cc5e290ddc2a1c2",
+    "params.json": "4083e55ef463cbc78f7b8d80364641473a26ab3f473dd61509fd0d503b903e8f",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Continuous top with clipped rear corners and matching portal shoulders"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rear skirt, side location lips and dry outer returns to front split"
+    },
+    {
+      "operation": "pattern",
+      "detail": "Four columns with paired shear webs and two carrier rest pads"
+    },
+    {
+      "operation": "hole",
+      "detail": "Ø3.4 mounting holes and counterbores from above to seat floors"
+    },
+    {
+      "operation": "cut",
+      "detail": "Closed pilot seats under skin, left reference and right longitudinal float"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Extrude continuous 3 skin down from y 250. Preserve original side seating skirt at |x| 117…120 under exterior extensions.",
+      "indicators": [
+        "extrusion"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Return skirt from rear to lintel split at z 75. Form two supported pads and four columns to y 215 with paired 3 ribs at each column.",
+      "indicators": [
+        "bore",
+        "pattern"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Drill Ø3.4 through lands with Ø6.5 wells from above to y 218. Protect the wells and seam from ingress without blocking drivers.",
+      "indicators": [
+        "bore",
+        "hollow"
+      ],
+      "no_text_evidence": [
+        "hollow"
+      ]
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -128.0,
+        210.5,
+        -305.0,
+        128.0,
+        250.0,
+        100.0
+      ],
+      "volume": 497479.4436307,
+      "centre": [
+        0.817036,
+        241.9117399,
+        -117.0695279
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "bed": {
+    "01": {
+      "mesh": {
+        "vertices": 4808,
+        "facets": 9628,
+        "bounds": [
+          0.0,
+          0.0,
+          0.0,
+          256.0,
+          405.0,
+          39.5
+        ],
+        "bounds_error_mm": 0.0,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "winding_errors": 0,
+        "degenerate": 0,
+        "volume": 497475.7735262,
+        "volume_error_pct": 0.000738
+      },
+      "sha256": "614764414b5f695bb7a172f63bf2703de3879a56a988efe3e6618c42914c028e",
+      "dimensions": [
+        256.0,
+        405.0,
+        39.5
+      ],
+      "spare": [
+        154.0,
+        5.0,
+        455.5
+      ]
+    }
+  },
+  "nominal": {
+    "box": [
+      -128.0,
+      210.5,
+      -305.0,
+      128.0,
+      250.0,
+      100.0
+    ],
+    "volume": 497479.4436307,
+    "centre": [
+      0.817036,
+      241.9117399,
+      -117.0695279
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 334507.3633907,
+    "faces": {
+      "Plane": 74,
+      "Cylinder": 17
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -128.0,
+      210.5,
+      -305.0,
+      128.0,
+      250.0,
+      100.0
+    ],
+    "volume": 497479.4436307,
+    "centre": [
+      0.817036,
+      241.9117399,
+      -117.0695279
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 334507.3633907,
+    "faces": {
+      "Plane": 74,
+      "Cylinder": 17
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 4808,
+    "facets": 9628,
+    "bounds": [
+      -128.0,
+      210.5,
+      -305.0,
+      128.0,
+      250.0,
+      100.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 497475.7707113,
+    "volume_error_pct": 0.000738
+  }
+}

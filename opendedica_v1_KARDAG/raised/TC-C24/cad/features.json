@@ -1,0 +1,30 @@
+[
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X[-73, 73] Y(28, 34) Z[-13, 83] mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R4 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-69.25, 51) Y(27, 35) Z(-9.25, 73.25) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R4.25 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "cut",
+    "detail": "Lift-out rest opening"
+  },
+  {
+    "operation": "extrude",
+    "detail": "XY local section [(51, 33), (53, 34), (53, 35), (51, 35)], normal interval (-5, 69)"
+  },
+  {
+    "operation": "cut",
+    "detail": "Wet return ramp toward left over well"
+  }
+]

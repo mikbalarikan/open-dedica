@@ -1,0 +1,182 @@
+{
+  "id": "TC-W05",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "liner_floor_y_mm",
+      "from": 30,
+      "to": 30.125,
+      "observed": {
+        "box": [
+          -64.485,
+          3.0,
+          -337.5,
+          -46.485,
+          30.125,
+          -319.5
+        ],
+        "volume": 2419.0263433,
+        "centre": [
+          -55.485,
+          17.8443182,
+          -328.5
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 1966.6370011,
+        "faces": {
+          "Cylinder": 4,
+          "Plane": 4
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 6.2831853,
+        "centre_mm": 0.0318182,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W05.step": "ce64b97427acb6b1283d459f6c795b1587cd496598d0f8fc149163dc4a89efa1",
+    "TC-W05.stl": "d5c429a6413f153b886cb9c80da666dbd339e1fb400d7df93deaa19706279e2b",
+    "features.json": "920d8f664ca19525879526040084b4b523990dcca882db02b33574cfd8508288",
+    "params.json": "fcb280a221e76526606ad7d5d3f16e26cbabd654ab6fe842a90832b4598686c6",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Round D10 at X-55.485, transverse -328.5, Y(3, 30)"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D18 at X-55.485, transverse -328.5, Y(16.5, 22.5)"
+    },
+    {
+      "operation": "union",
+      "detail": "Trial shoulder, no valve internals"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D6 at X-55.485, transverse -328.5, Y(-2, 31)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Gauge bore, isolation unverified"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Identify the actual outlet by tracing the donor path.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Check the closed moving valve, mating seat and contact seal through the complete Y stroke.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Confirm isolation of both sides before the leak boundary opens. Route residual drips into TC-W08 and TC-W17.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -64.485,
+        3.0,
+        -337.5,
+        -46.485,
+        30.0,
+        -319.5
+      ],
+      "volume": 2412.743158,
+      "centre": [
+        -55.485,
+        17.8125,
+        -328.5
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -64.485,
+      3.0,
+      -337.5,
+      -46.485,
+      30.0,
+      -319.5
+    ],
+    "volume": 2412.743158,
+    "centre": [
+      -55.485,
+      17.8125,
+      -328.5
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1960.3538158,
+    "faces": {
+      "Cylinder": 4,
+      "Plane": 4
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -64.485,
+      3.0,
+      -337.5,
+      -46.485,
+      30.0,
+      -319.5
+    ],
+    "volume": 2412.743158,
+    "centre": [
+      -55.485,
+      17.8125,
+      -328.5
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1960.3538158,
+    "faces": {
+      "Cylinder": 4,
+      "Plane": 4
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 1184,
+    "facets": 2368,
+    "bounds": [
+      -64.4850006,
+      3.0,
+      -337.5,
+      -46.4850006,
+      30.0,
+      -319.5
+    ],
+    "bounds_error_mm": 6e-07,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 2412.0179925,
+    "volume_error_pct": 0.030056
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "scope": "local packaging sensitivity only",
+  "badge": {
+    "proposed_face_z": 99,
+    "backing_z": [
+      94,
+      97
+    ],
+    "carrier_z": [
+      97,
+      99
+    ],
+    "relief_tip_z": 99.8,
+    "max_z": 100,
+    "y": [
+      218.5,
+      246.5
+    ],
+    "roof_gap": 0.5,
+    "depth_with_rear": 450
+  },
+  "controls": {
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        29.435264
+      ],
+      [
+        0,
+        1,
+        0,
+        12.26575
+      ],
+      [
+        -1,
+        0,
+        0,
+        -155.34965
+      ]
+    ],
+    "bounds": [
+      79.834187,
+      114.10575,
+      -93.82325,
+      128.0,
+      190.89425,
+      -40.17675
+    ],
+    "wall": [
+      123.435264,
+      110,
+      -99,
+      126.435264,
+      195,
+      -35
+    ],
+    "faces": {
+      "B1": 124.76785,
+      "B2": 128.0,
+      "B3": 124.780181
+    }
+  },
+  "dry_frame": {
+    "TC-C06": {
+      "y_band": [
+        -16,
+        30
+      ],
+      "outer_limit": [
+        168,
+        43,
+        46
+      ],
+      "spare_on_210_210_245": [
+        42,
+        167,
+        199
+      ]
+    },
+    "TC-C29": {
+      "y_band": [
+        30,
+        230
+      ],
+      "outer_limit": [
+        168,
+        43,
+        200
+      ],
+      "spare_on_210_210_245": [
+        42,
+        167,
+        45
+      ]
+    }
+  },
+  "capacity_R4_at_previous_mark_ml": 997.427,
+  "one_litre_R4": [
+    {
+      "intrusion_ml": 0,
+      "required_max_y": 219.026,
+      "freeboard_under_10_lid": 10.974
+    },
+    {
+      "intrusion_ml": 5,
+      "required_max_y": 219.972,
+      "freeboard_under_10_lid": 10.028
+    },
+    {
+      "intrusion_ml": 10,
+      "required_max_y": 220.917,
+      "freeboard_under_10_lid": 9.083
+    },
+    {
+      "intrusion_ml": 15,
+      "required_max_y": 221.862,
+      "freeboard_under_10_lid": 8.138
+    }
+  ]
+}

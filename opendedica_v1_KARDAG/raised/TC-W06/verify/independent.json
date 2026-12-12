@@ -1,0 +1,186 @@
+{
+  "id": "TC-W06",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "liner_floor_y_mm",
+      "from": 30,
+      "to": 30.125,
+      "observed": {
+        "box": [
+          -25.515,
+          3.0,
+          -337.5,
+          -7.515,
+          30.125,
+          -319.5
+        ],
+        "volume": 2419.0263433,
+        "centre": [
+          -16.515,
+          17.8443182,
+          -328.5
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 1966.6370011,
+        "faces": {
+          "Cylinder": 4,
+          "Plane": 4
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 6.2831853,
+        "centre_mm": 0.0318182,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W06.step": "918214995e49f4188eba6905223320d9abbd5e67c6f0a45970fe87d9ac932948",
+    "TC-W06.stl": "532c0c7ba43ce5dc63d1004a94687428061a1bd7bffc1abaa13a0b9f0e504e3f",
+    "features.json": "b924e7946252fede2f535cb33a2903515bbb29916eb21503533f88b7dd6c65de",
+    "params.json": "f222198b8a6a8566c277d9379f5dedb264b2b86a6bcac7eab297c5b66e8e84ef",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Round D10 at X-16.515, transverse -328.5, Y(3, 30)"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D18 at X-16.515, transverse -328.5, Y(16.5, 22.5)"
+    },
+    {
+      "operation": "union",
+      "detail": "Trial shoulder, no valve internals"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D6 at X-16.515, transverse -328.5, Y(-2, 31)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Gauge bore, isolation unverified"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Trace the donor bypass independently of the feed.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Select a paired return interface and establish unrestricted operating travel and release sequence.",
+      "indicators": [
+        "pattern"
+      ],
+      "no_text_evidence": [
+        "pattern"
+      ]
+    },
+    {
+      "step": "Review fault, partial engagement and undocked states before procuring a valve.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -25.515,
+        3.0,
+        -337.5,
+        -7.515,
+        30.0,
+        -319.5
+      ],
+      "volume": 2412.743158,
+      "centre": [
+        -16.515,
+        17.8125,
+        -328.5
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -25.515,
+      3.0,
+      -337.5,
+      -7.515,
+      30.0,
+      -319.5
+    ],
+    "volume": 2412.743158,
+    "centre": [
+      -16.515,
+      17.8125,
+      -328.5
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1960.3538158,
+    "faces": {
+      "Cylinder": 4,
+      "Plane": 4
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -25.515,
+      3.0,
+      -337.5,
+      -7.515,
+      30.0,
+      -319.5
+    ],
+    "volume": 2412.743158,
+    "centre": [
+      -16.515,
+      17.8125,
+      -328.5
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1960.3538158,
+    "faces": {
+      "Cylinder": 4,
+      "Plane": 4
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 1184,
+    "facets": 2368,
+    "bounds": [
+      -25.5149994,
+      3.0,
+      -337.5,
+      -7.5149999,
+      30.0,
+      -319.5
+    ],
+    "bounds_error_mm": 6e-07,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 2412.0180239,
+    "volume_error_pct": 0.030054
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "id": "TC-W27",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "bore_d_mm",
+      "from": 12,
+      "to": 12.125,
+      "observed": {
+        "box": [
+          -107.2,
+          22.8,
+          -303.0,
+          -76.8,
+          37.2,
+          -299.0
+        ],
+        "volume": 519.9522374,
+        "centre": [
+          -92.0,
+          30.0,
+          -301.3060134
+        ],
+        "solids": 2,
+        "valid": true,
+        "area": 948.6039018,
+        "faces": {
+          "Cylinder": 6,
+          "Plane": 6
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 13.8573689,
+        "centre_mm": 0.0220694,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W27.step": "23e2118bb701b3bd312f369389c683d64ac33893c5f2da2e4559d40239c08360",
+    "TC-W27.stl": "648794d24e7181f8e0f98e2153852bc1f0d50a7fabe6ba1dc81429e4fb1f1a3a",
+    "features.json": "21e644a572b711b88b42f25c6fd444accf64c594197be8e519e1f3e33f9e3d52",
+    "params.json": "33fae34fee4a84917d6721ad091228f53263dfc9ce4dc8efe7ef6631ab833878",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Round D11.7 at X-100, transverse 30, Z[-302, -299]"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D14.4 at X-100, transverse 30, Z(-303, -302)"
+    },
+    {
+      "operation": "union",
+      "detail": "Rear insulating flange"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D8.6 at X-100, transverse 30, Z(-304, -298)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Passage, no strain relief assumed"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D11.7 at X-84, transverse 30, Z[-302, -299]"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D14.4 at X-84, transverse 30, Z(-303, -302)"
+    },
+    {
+      "operation": "union",
+      "detail": "Rear insulating flange"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D8.6 at X-84, transverse 30, Z(-304, -298)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Passage, no strain relief assumed"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Measure hose outside diameter and actual panel bore limits.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Select cleanable flanged protection for the 3 mm wall, mapping axial engagement and line motion.",
+      "indicators": [
+        "hollow"
+      ],
+      "no_text_evidence": [
+        "hollow"
+      ]
+    },
+    {
+      "step": "Check both fittings together with the stationary dock and verify independent service access.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -107.2,
+        22.8,
+        -303.0,
+        -92.8,
+        37.2,
+        -299.0
+      ],
+      "volume": 253.0474343,
+      "centre": [
+        -100.0,
+        30.0,
+        -301.3280828
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "02": {
+      "box": [
+        -91.2,
+        22.8,
+        -303.0,
+        -76.8,
+        37.2,
+        -299.0
+      ],
+      "volume": 253.0474343,
+      "centre": [
+        -84.0,
+        30.0,
+        -301.3280828
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -107.2,
+      22.8,
+      -303.0,
+      -76.8,
+      37.2,
+      -299.0
+    ],
+    "volume": 506.0948685,
+    "centre": [
+      -92.0,
+      30.0,
+      -301.3280828
+    ],
+    "solids": 2,
+    "valid": true,
+    "area": 946.2477073,
+    "faces": {
+      "Cylinder": 6,
+      "Plane": 6
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -107.2,
+      22.8,
+      -303.0,
+      -76.8,
+      37.2,
+      -299.0
+    ],
+    "volume": 506.0948685,
+    "centre": [
+      -92.0,
+      30.0,
+      -301.3280828
+    ],
+    "solids": 2,
+    "valid": true,
+    "area": 946.2477073,
+    "faces": {
+      "Cylinder": 6,
+      "Plane": 6
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 1776,
+    "facets": 3552,
+    "bounds": [
+      -107.1999969,
+      22.7999992,
+      -303.0,
+      -76.8000031,
+      37.2000008,
+      -299.0
+    ],
+    "bounds_error_mm": 3.1e-06,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 505.9428397,
+    "volume_error_pct": 0.03004
+  }
+}

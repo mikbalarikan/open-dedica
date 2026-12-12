@@ -1,0 +1,264 @@
+{
+  "id": "TC-C06",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "pad_top_y_trial_mm",
+      "from": -31,
+      "to": -30.875,
+      "observed": {
+        "box": [
+          -120.0,
+          -30.875,
+          -350.0,
+          48.0,
+          30.0,
+          -307.0
+        ],
+        "volume": 93689.2653506,
+        "centre": [
+          -36.0,
+          -6.3853834,
+          -328.6796364
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 35002.2892743,
+        "faces": {
+          "Plane": 30,
+          "Cylinder": 8
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 122.6592917,
+        "centre_mm": 0.0321019,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C06.step": "d707a6ac5d16bcdf14db6c5e26b17833ff5f96d6eb8e0b2ac0a2fa9cfb6ad52e",
+    "TC-C06.stl": "56d74e97e31384bd76fa7a40f7e9b765067ac10395091fd4eb5bade12dbaabb1",
+    "features.json": "fb8643fc8b00b2ea43579d0fe08b77f1a5fd8f18b7d9fa73a114a08f9daa1278",
+    "params.json": "031eba52996ad56e034d2c650e4e3b029a9d784122a8ffafc9289810f218004f",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X[-120, 48] Y(-31, 30) Z[-350, -307] mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R3 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-108.5, 36.5) Y(-16, 31) Z(-351, -306) mm"
+    },
+    {
+      "operation": "cut",
+      "detail": "Dry uprights beside removable pan"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-108.5, 36.5) Y(-32, -20) Z(-351, -306) mm"
+    },
+    {
+      "operation": "cut",
+      "detail": "Leave 4 mm pan bridge"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-108.5, 36.5) Y(-16, -3.7) Z(-310, -307) mm"
+    },
+    {
+      "operation": "union",
+      "detail": "Front sill with collar land"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-108.5, 36.5) Y(-16, -3.7) Z(-350, -347) mm"
+    },
+    {
+      "operation": "union",
+      "detail": "Rear sill with collar land"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X[-61.5, -10.5] Y[-11, -5.5] Z(-311, -306) mm"
+    },
+    {
+      "operation": "cut",
+      "detail": "Clear window for nonprinted overflow"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-116, 44) Y(28.5, 31) Z(-348, -309) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Inset liner bearing"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Reference the raised counter at y −33 and keep four pad landings to y −31. Maintain the existing seat and liner levels.",
+      "indicators": [
+        "bore",
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Reserve side rails around the pan, a dry lift-out pan seat and a non-contact opening around TC-W18 toward +Z. Keep the full duct and its fittings off the printed supports.",
+      "indicators": [
+        "fillet",
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Key to the carrier, provide a dry lift release and leave the collar continuous over the support.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -120.0,
+        -31.0,
+        -350.0,
+        48.0,
+        30.0,
+        -307.0
+      ],
+      "volume": 93811.9246423,
+      "centre": [
+        -36.0,
+        -6.4174853,
+        -328.6794015
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "bed": {
+    "01": {
+      "mesh": {
+        "vertices": 648,
+        "facets": 1296,
+        "bounds": [
+          0.0,
+          0.0,
+          0.0,
+          168.0,
+          43.0,
+          61.0
+        ],
+        "bounds_error_mm": 0.0,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "winding_errors": 0,
+        "degenerate": 0,
+        "volume": 93811.4414454,
+        "volume_error_pct": 0.000515
+      },
+      "sha256": "d0fcf3fa377441851414c66fd78b945c5b35412960b99063e87628354d06fb31",
+      "dimensions": [
+        168.0,
+        43.0,
+        61.0
+      ],
+      "spare": [
+        42.0,
+        167.0,
+        184.0
+      ]
+    }
+  },
+  "nominal": {
+    "box": [
+      -120.0,
+      -31.0,
+      -350.0,
+      48.0,
+      30.0,
+      -307.0
+    ],
+    "volume": 93811.9246423,
+    "centre": [
+      -36.0,
+      -6.4174853,
+      -328.6794015
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 35028.8954688,
+    "faces": {
+      "Plane": 30,
+      "Cylinder": 8
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -120.0,
+      -31.0,
+      -350.0,
+      48.0,
+      30.0,
+      -307.0
+    ],
+    "volume": 93811.9246423,
+    "centre": [
+      -36.0,
+      -6.4174853,
+      -328.6794015
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 35028.8954688,
+    "faces": {
+      "Plane": 30,
+      "Cylinder": 8
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 648,
+    "facets": 1296,
+    "bounds": [
+      -120.0,
+      -31.0,
+      -350.0,
+      48.0,
+      30.0,
+      -307.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 93811.4424785,
+    "volume_error_pct": 0.000514
+  }
+}

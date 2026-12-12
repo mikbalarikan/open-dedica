@@ -1,0 +1,42 @@
+{
+  "part": "TC-C10",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "roof_y": [
+      247,
+      250
+    ],
+    "seat_y": 215,
+    "loop_x": [
+      -42,
+      42
+    ],
+    "loop_z": [
+      -70,
+      70
+    ],
+    "loop_y": [
+      210,
+      247
+    ],
+    "lid_x": [
+      -90,
+      90,
+      65,
+      65
+    ],
+    "lid_z": [
+      -293,
+      -293,
+      -60,
+      -210
+    ],
+    "well_d": 6.5,
+    "driver_d": 6,
+    "lift": 40,
+    "lip_gap": 0.4
+  }
+}

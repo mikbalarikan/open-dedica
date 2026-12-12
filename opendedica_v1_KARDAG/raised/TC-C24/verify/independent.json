@@ -1,0 +1,194 @@
+{
+  "id": "TC-C24",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "return_drop_trial_mm",
+      "from": 1,
+      "to": 1.125,
+      "observed": {
+        "box": [
+          -73.0,
+          28.0,
+          -13.0,
+          73.0,
+          34.0,
+          83.0
+        ],
+        "volume": 24499.6227909,
+        "centre": [
+          21.9596879,
+          30.9910802,
+          42.2875371
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 13387.1160307,
+        "faces": {
+          "Plane": 13,
+          "Cylinder": 8
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 9.25,
+        "centre_mm": 0.0112119,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C24.step": "fd650727f012be93f12d7977c7a857319765db4fcb7e99a1b444ba0a207ee109",
+    "TC-C24.stl": "3314be71e5aef1aeacf452a3ec6821d04c68ead71fdc761f6e86626b8c3d5b2e",
+    "features.json": "c9d32815ef4624acbfc70c553660e847292900740fc88cd925105e6a8edfeb6d",
+    "params.json": "279268de2bb3ef9b9d374bc5fa8c96f784bb53f27515815b117cca24ea409aab",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X[-73, 73] Y(28, 34) Z[-13, 83] mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R4 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-69.25, 51) Y(27, 35) Z(-9.25, 73.25) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R4.25 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Lift-out rest opening"
+    },
+    {
+      "operation": "extrude",
+      "detail": "XY local section [(51, 33), (53, 34), (53, 35), (51, 35)], normal interval (-5, 69)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Wet return ramp toward left over well"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Form a perimeter carrier with an open underside and support ledge for the rest.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Place a 2 mm return wholly inside the well boundary. Direct water left, keep the remaining 20 mm land closed.",
+      "indicators": [
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Provide an accessible wipe edge and tool-free lift after removing the rest.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -73.0,
+        28.0,
+        -13.0,
+        73.0,
+        34.0,
+        83.0
+      ],
+      "volume": 24508.8727909,
+      "centre": [
+        21.9708998,
+        30.9919485,
+        42.2836544
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -73.0,
+      28.0,
+      -13.0,
+      73.0,
+      34.0,
+      83.0
+    ],
+    "volume": 24508.8727909,
+    "centre": [
+      21.9708998,
+      30.9919485,
+      42.2836544
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 13391.7776333,
+    "faces": {
+      "Plane": 13,
+      "Cylinder": 8
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -73.0,
+      28.0,
+      -13.0,
+      73.0,
+      34.0,
+      83.0
+    ],
+    "volume": 24508.8727909,
+    "centre": [
+      21.9708998,
+      30.9919485,
+      42.2836544
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 13391.7776333,
+    "faces": {
+      "Plane": 13,
+      "Cylinder": 8
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 612,
+    "facets": 1224,
+    "bounds": [
+      -73.0,
+      28.0,
+      -13.0,
+      73.0,
+      34.0,
+      83.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 24508.8844822,
+    "volume_error_pct": 4.8e-05
+  }
+}

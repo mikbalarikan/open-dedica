@@ -1,0 +1,163 @@
+{
+  "id": "TC-C35",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "board_min_x",
+      "from": 79.834187,
+      "to": 79.959187,
+      "observed": {
+        "box": [
+          74.959187,
+          110.10575,
+          -187.0,
+          117.0,
+          204.0,
+          -36.17675
+        ],
+        "volume": 66236.9694959,
+        "centre": [
+          87.9621015,
+          157.4968289,
+          -111.4394636
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 67359.8394959,
+        "faces": {
+          "Plane": 15
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 120.35875,
+        "centre_mm": 0.0734233,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C35.step": "c11f5e45ce158163ccd4dd0d258e9261925013a7ab62da1b89ede8466dd15af7",
+    "TC-C35.stl": "efb9fb93419dbcec0dae0c135a3d451b0bc4abaeb47f333a50262770d04b6057",
+    "features.json": "63331b19cadda2c1b28f6d38f4f2b38fc04ad09d1f9af1bd9d430cab715caaa0",
+    "params.json": "505886e0b957640306b312cfd972f1e4b3d1e37d58060f97d5f438f95dc068ab",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "shell",
+      "detail": "Insulating guard purchasing proxy, open to carrier and connector throat"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Capture actual donor bodies, terminals and disconnect envelopes before specifying guard surfaces.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Obtain vendor section for a removable insulating shroud. Locate its top return below the rail without an overhead opening.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Check installation and removal on a de-energised assembly model. Verify that splash paths terminate outside the dry bay.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        74.834187,
+        110.10575,
+        -187.0,
+        117.0,
+        204.0,
+        -36.17675
+      ],
+      "volume": 66357.3282459,
+      "centre": [
+        87.8886782,
+        157.4960236,
+        -111.4397337
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      74.834187,
+      110.10575,
+      -187.0,
+      117.0,
+      204.0,
+      -36.17675
+    ],
+    "volume": 66357.3282459,
+    "centre": [
+      87.8886782,
+      157.4960236,
+      -111.4397337
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 67480.1982459,
+    "faces": {
+      "Plane": 15
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      74.834187,
+      110.10575,
+      -187.0,
+      117.0,
+      204.0,
+      -36.17675
+    ],
+    "volume": 66357.3282459,
+    "centre": [
+      87.8886782,
+      157.4960236,
+      -111.4397337
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 67480.1982459,
+    "faces": {
+      "Plane": 15
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 24,
+    "facets": 48,
+    "bounds": [
+      74.8341904,
+      110.105751,
+      -187.0,
+      117.0,
+      204.0,
+      -36.1767502
+    ],
+    "bounds_error_mm": 3.4e-06,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 66357.3244589,
+    "volume_error_pct": 6e-06
+  }
+}

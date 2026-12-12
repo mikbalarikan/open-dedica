@@ -1,0 +1,46 @@
+[
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-106.0, 34.0) Y(-3.7, -2) Z(-347.2, -309.8) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R2 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "extrude",
+    "detail": "XY local section [(-103, -2.3), (-36, -3.2), (31, -2.3), (31, -1), (-103, -1)], normal interval (-345.5, -311.5)"
+  },
+  {
+    "operation": "cut",
+    "detail": "Bilateral fall to open drain"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-41.0, -31.0) Y(-5, -1) Z(-345.5, -311.5) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R2 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "cut",
+    "detail": "Continuous collar outlet"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Round D8 at X-72, transverse -328.5, Y(-3.3, -2)"
+  },
+  {
+    "operation": "union",
+    "detail": "Trial seat bearing"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Round D8 at X0, transverse -328.5, Y(-3.3, -2)"
+  },
+  {
+    "operation": "union",
+    "detail": "Trial seat bearing"
+  }
+]

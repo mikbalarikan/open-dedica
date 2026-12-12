@@ -1,0 +1,190 @@
+{
+  "id": "TC-W04",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "lid_y_mm",
+      "from": 240,
+      "to": 240.125,
+      "observed": {
+        "box": [
+          -120.0,
+          230.0,
+          -350.0,
+          48.0,
+          240.125,
+          -307.0
+        ],
+        "volume": 51924.2346868,
+        "centre": [
+          -35.9424669,
+          233.8403532,
+          -326.1184248
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 18344.8727306,
+        "faces": {
+          "Plane": 12,
+          "Cylinder": 9
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 896.8586821,
+        "centre_mm": 0.0586004,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W04.step": "d4da36afce6b56a04ce368ec2dfa3774280424d04ebe54de80bb1dea715b004a",
+    "TC-W04.stl": "982a1fb5548900b85afce73767f4258c4682fc68e581446d9dc2ad1ae4c5963a",
+    "features.json": "9e0aa3c38d30cf6f0094b295c62af59174fa10f76c13fa2fa0664628f54b1a86",
+    "params.json": "a94b96f603c02e74e2e3e4b7a0d308b1325e04e9f10c21454788fdd63e134373",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X[-120, 48] Y(230, 236) Z[-350, -307] mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R7 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X[-120, 48] Y(236, 240) Z(-319, -307) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "union",
+      "detail": "Raised lip beside stowed bail"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D3 at X-105, transverse -328.5, Y(229, 241)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Vessel vent location study"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Profile a smooth cap with a lift-off rim and open wash access.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Protect a vessel-only pressure equalisation path wholly within the wet perimeter. Separate it from machine ventilation.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Nest the dry carrying feature with no liquid traps. Remove the entire cap for brush cleaning.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -120.0,
+        230.0,
+        -350.0,
+        48.0,
+        240.0,
+        -307.0
+      ],
+      "volume": 51027.3760047,
+      "centre": [
+        -35.9426505,
+        233.7817528,
+        -326.0765662
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -120.0,
+      230.0,
+      -350.0,
+      48.0,
+      240.0,
+      -307.0
+    ],
+    "volume": 51027.3760047,
+    "centre": [
+      -35.9426505,
+      233.7817528,
+      -326.0765662
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 18292.4468462,
+    "faces": {
+      "Plane": 12,
+      "Cylinder": 9
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -120.0,
+      230.0,
+      -350.0,
+      48.0,
+      240.0,
+      -307.0
+    ],
+    "volume": 51027.3760047,
+    "centre": [
+      -35.9426505,
+      233.7817528,
+      -326.0765662
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 18292.4468462,
+    "faces": {
+      "Plane": 12,
+      "Cylinder": 9
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 902,
+    "facets": 1804,
+    "bounds": [
+      -120.0,
+      230.0,
+      -350.0,
+      48.0,
+      240.0,
+      -307.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 51027.0171638,
+    "volume_error_pct": 0.000703
+  }
+}

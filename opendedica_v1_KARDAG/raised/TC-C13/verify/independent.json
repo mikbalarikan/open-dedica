@@ -1,0 +1,238 @@
+{
+  "id": "TC-C13",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "axis_d",
+      "from": 3.4,
+      "to": 3.525,
+      "observed": {
+        "box": [
+          110.0,
+          0.0,
+          -295.0,
+          128.0,
+          218.810512,
+          86.0
+        ],
+        "volume": 543961.467912,
+        "centre": [
+          121.9196273,
+          110.9250416,
+          -107.9427832
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 368438.5798615,
+        "faces": {
+          "Plane": 188,
+          "Cylinder": 12
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 6.1187426,
+        "centre_mm": 0.0011352,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C13.step": "470d59801ed70c0e0f58f4d611285afbf104b1ce6fe75d74d77ffdb14eb31b30",
+    "TC-C13.stl": "6167e9624aa4713f590ba47ee45cb1509c0a92023e1a5b0f34825bf8de22e6bb",
+    "features.json": "1df3fdc25bc5cac5504ecc87a69000c3d7914869e9852d8c9d8a0f3f565522f1",
+    "params.json": "25a62376840b8bbd0b4b8c2edf3eb04e70d5f19c4a9afa25ecaed4b1a2eb087a",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {
+    "bridge_pitch_y": [
+      null,
+      12
+    ],
+    "bridge_width_y": [
+      null,
+      1.2
+    ]
+  },
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Service wall, front return following 60 degree bevel, rear end and skin"
+    },
+    {
+      "operation": "pattern",
+      "detail": "Longitudinal internal webs, Y pitch 12, width 1.2"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Upper rail and sloping lid locator lip"
+    },
+    {
+      "operation": "hole",
+      "detail": "Three retained side holes and cylindrical recessed driver throats"
+    },
+    {
+      "operation": "cut",
+      "detail": "Right cartridge aperture and stepped gasket shoulder"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Extrude 3 wall at inherited bracket seats. Add top rail and wedge between |x| 110 and 116.6 over the 360 rail span.",
+      "indicators": [
+        "extrusion",
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Drill Ø3.4 X holes at y 10, retain straight access from outside. Separate outboard returns from service seats.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Remove old wall locally where it intersects the board. Locate a removable cartridge within the study band and define the sealed interface after confirming actual connector and switch geometry. No speculative switch holes.",
+      "indicators": [
+        "bore",
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "End the dry side at z 86, retaining the original C16 bearing planes and fastener seats at |x| 120. Provide removable backed edging within the 8 outer allowance.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        110.0,
+        0.0,
+        -295.0,
+        128.0,
+        218.810512,
+        86.0
+      ],
+      "volume": 543967.5866546,
+      "centre": [
+        121.9195888,
+        110.9239064,
+        -107.9423751
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "bed": {
+    "01": {
+      "mesh": {
+        "vertices": 2862,
+        "facets": 5636,
+        "bounds": [
+          0.0,
+          0.0,
+          0.0,
+          381.0,
+          218.8105164,
+          18.0
+        ],
+        "bounds_error_mm": 4.4e-06,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "winding_errors": 0,
+        "degenerate": 0,
+        "volume": 543967.4215217,
+        "volume_error_pct": 3e-05
+      },
+      "sha256": "4bbbf069f763bca22b87372a59938772b3290fe2d7a4dac82edaab74bacc8bde",
+      "dimensions": [
+        381.0,
+        218.810512,
+        18.0
+      ],
+      "spare": [
+        29.0,
+        191.189488,
+        477.0
+      ]
+    }
+  },
+  "nominal": {
+    "box": [
+      110.0,
+      0.0,
+      -295.0,
+      128.0,
+      218.810512,
+      86.0
+    ],
+    "volume": 543967.5866546,
+    "centre": [
+      121.9195888,
+      110.9239064,
+      -107.9423751
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 368439.1247314,
+    "faces": {
+      "Plane": 188,
+      "Cylinder": 12
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      110.0,
+      0.0,
+      -295.0,
+      128.0,
+      218.810512,
+      86.0
+    ],
+    "volume": 543967.5866547,
+    "centre": [
+      121.9195888,
+      110.9239064,
+      -107.9423751
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 368439.1247314,
+    "faces": {
+      "Plane": 188,
+      "Cylinder": 12
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 1e-07,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 2862,
+    "facets": 5636,
+    "bounds": [
+      110.0,
+      0.0,
+      -295.0,
+      128.0,
+      218.8105164,
+      86.0
+    ],
+    "bounds_error_mm": 4.4e-06,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 543967.4228187,
+    "volume_error_pct": 3e-05
+  }
+}

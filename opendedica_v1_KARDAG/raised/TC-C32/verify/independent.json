@@ -1,0 +1,223 @@
+{
+  "id": "TC-C32",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "x[1]",
+      "from": 128,
+      "to": 128.125,
+      "observed": {
+        "box": [
+          -128.125,
+          215.0,
+          75.0,
+          128.125,
+          248.0,
+          100.0
+        ],
+        "volume": 44569.3545058,
+        "centre": [
+          -0.0,
+          230.9030836,
+          93.8339351
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 23711.9528375,
+        "faces": {
+          "Plane": 43,
+          "Cylinder": 4
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 200.0,
+        "centre_mm": 0.028551,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C32.step": "4d323b4b1946b08a8fcf5da2b645311ec709047f7f699487b9009352138c916e",
+    "TC-C32.stl": "e6201016c5508413ca5a7520faddbdf3c481427fab7b3e4506fbb51290806d81",
+    "features.json": "6d3a9a52e119767d7b98d7fc8eea4e9fe8114fa08e2b4bff100e23dc7459fb52",
+    "params.json": "8c106ae43721ab11ce7c9b0cc0ae2060f105dca1f6d17aec4d2a7ff85f537f6e",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Folded lintel section with angled outer returns and internal skirt clearances"
+    },
+    {
+      "operation": "cut",
+      "detail": "Relieve lip bands to avoid intrusion above the side wedges"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rear-facing locator ledges with alignment pegs under intact roof"
+    },
+    {
+      "operation": "cut",
+      "detail": "Set badge into continuous 3 mm backing and relieve dry edge fasteners"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Develop beam profile across the two side shoulders. Remove the space occupied by the continuous roof skin.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Form protected lap at z 75 and a 3 continuous backing behind the central field.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Recess the badge seat to z 97 with lateral retention access. Maintain clear edges and no cuts through to the chamber.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Continue the inner skirt limit at |x| 117. Reserve the side wedge to z 80.5 beneath the lintel at both ends, without opening the outer shell.",
+      "indicators": [
+        "hollow"
+      ],
+      "no_text_evidence": [
+        "hollow"
+      ]
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -128.0,
+        215.0,
+        75.0,
+        128.0,
+        248.0,
+        100.0
+      ],
+      "volume": 44369.3545058,
+      "centre": [
+        -0.0,
+        230.9026467,
+        93.8624861
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "bed": {
+    "01": {
+      "mesh": {
+        "vertices": 1256,
+        "facets": 2508,
+        "bounds": [
+          -4e-07,
+          3e-07,
+          0.0,
+          190.211731,
+          190.211731,
+          33.0
+        ],
+        "bounds_error_mm": 6.8e-06,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "winding_errors": 0,
+        "degenerate": 0,
+        "volume": 44369.3531926,
+        "volume_error_pct": 3e-06
+      },
+      "sha256": "00898df350cf9316a6771336fc22ab9a89ac4aba8e06fa73460cf20147823a97",
+      "dimensions": [
+        190.2117241,
+        190.2117241,
+        33.0
+      ],
+      "spare": [
+        19.7882759,
+        19.7882759,
+        212.0
+      ]
+    }
+  },
+  "nominal": {
+    "box": [
+      -128.0,
+      215.0,
+      75.0,
+      128.0,
+      248.0,
+      100.0
+    ],
+    "volume": 44369.3545058,
+    "centre": [
+      -0.0,
+      230.9026467,
+      93.8624861
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 23683.4528375,
+    "faces": {
+      "Plane": 43,
+      "Cylinder": 4
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -128.0,
+      215.0,
+      75.0,
+      128.0,
+      248.0,
+      100.0
+    ],
+    "volume": 44369.3545058,
+    "centre": [
+      -0.0,
+      230.9026467,
+      93.8624861
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 23683.4528375,
+    "faces": {
+      "Plane": 43,
+      "Cylinder": 4
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 1256,
+    "facets": 2508,
+    "bounds": [
+      -128.0,
+      215.0,
+      75.0,
+      128.0,
+      248.0,
+      100.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 44369.3532862,
+    "volume_error_pct": 3e-06
+  }
+}

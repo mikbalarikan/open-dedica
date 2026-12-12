@@ -1,0 +1,79 @@
+{
+  "part": "TC-C15",
+  "body": [
+    {
+      "label": "TC-C15_LR",
+      "bbox": [
+        -119.0,
+        -33.0,
+        -304.0,
+        -101.0,
+        -23.0,
+        -286.0
+      ],
+      "volume": 2284.450779,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "label": "TC-C15_LF",
+      "bbox": [
+        -119.0,
+        -33.0,
+        81.0,
+        -101.0,
+        -23.0,
+        99.0
+      ],
+      "volume": 2284.450779,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "label": "TC-C15_RR",
+      "bbox": [
+        101.0,
+        -33.0,
+        -304.0,
+        119.0,
+        -23.0,
+        -286.0
+      ],
+      "volume": 2284.450779,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "label": "TC-C15_RF",
+      "bbox": [
+        101.0,
+        -33.0,
+        81.0,
+        119.0,
+        -23.0,
+        99.0
+      ],
+      "volume": 2284.450779,
+      "valid": true,
+      "solids": 1
+    }
+  ],
+  "bed": [
+    {
+      "up": "-Y",
+      "dimensions": [
+        18.0,
+        18.0,
+        10.0
+      ],
+      "spare": [
+        192.0,
+        192.0,
+        235.0
+      ],
+      "file": "TC-C15_LR_bed.stl"
+    }
+  ],
+  "source_hash": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "parameters_sha256": "8a51923d96575b74f6cb9811ac9b168a920db95af4f2ff495ce38e201b49b2fc"
+}

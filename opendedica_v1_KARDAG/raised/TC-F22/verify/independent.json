@@ -1,0 +1,259 @@
+{
+  "id": "TC-F22",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "diameter",
+      "from": 3,
+      "to": 3.125,
+      "observed": {
+        "box": [
+          -112.85,
+          -30.0,
+          -297.85,
+          112.85,
+          1.65,
+          92.85
+        ],
+        "volume": 1041.7861385,
+        "centre": [
+          -0.0,
+          -13.1398763,
+          -102.5
+        ],
+        "solids": 4,
+        "valid": true,
+        "area": 1472.2450343,
+        "faces": {
+          "Plane": 40,
+          "Cone": 12,
+          "Cylinder": 8
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 72.1093689,
+        "centre_mm": 0.1375718,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-F22.step": "f44679569c7bb9b23e5709710e0a4d63e3af33d99dd507bc37519b0e6d1041c3",
+    "TC-F22.stl": "40689d969e2bdfe9d190087f878c024dc412b65d2d98a5812c50bad7cdaaf142",
+    "features.json": "c860c62666d998144c6dda8e6dc784673f93091d896cee82aab7ed070ed81c92",
+    "params.json": "2e67ab6f9ec2ca74f182014b492a5bd94a22a4706660757da6d09e7f864a966c",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "revolve",
+      "detail": "LR M3 clearance model with tapered tip and low button head"
+    },
+    {
+      "operation": "cut",
+      "detail": "LR nominal 2 mm AF hex key pocket"
+    },
+    {
+      "operation": "revolve",
+      "detail": "LF M3 clearance model with tapered tip and low button head"
+    },
+    {
+      "operation": "cut",
+      "detail": "LF nominal 2 mm AF hex key pocket"
+    },
+    {
+      "operation": "revolve",
+      "detail": "RR M3 clearance model with tapered tip and low button head"
+    },
+    {
+      "operation": "cut",
+      "detail": "RR nominal 2 mm AF hex key pocket"
+    },
+    {
+      "operation": "revolve",
+      "detail": "RF M3 clearance model with tapered tip and low button head"
+    },
+    {
+      "operation": "cut",
+      "detail": "RF nominal 2 mm AF hex key pocket"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Obtain actual screw and matching nut drawings. Check under-head length, head and tool form, grade, thread extent, runout and end chamfer.",
+      "indicators": [
+        "chamfer"
+      ],
+      "no_text_evidence": [
+        "chamfer"
+      ]
+    },
+    {
+      "step": "Locate four fasteners along −Y from y 0 in the unaltered holes. Confirm mating threads at y −25.5…−27.9 in the nominal clamped geometry before setting preload.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Verify installation sequence, clearance to dry enclosure and worst-case thread engagement and counter clearance throughout loaded conditions.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "LR": {
+      "box": [
+        -112.85,
+        -30.0,
+        -297.85,
+        -107.15,
+        1.65,
+        -292.15
+      ],
+      "volume": 242.4191924,
+      "centre": [
+        -110.0,
+        -13.0023045,
+        -295.0
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "LF": {
+      "box": [
+        -112.85,
+        -30.0,
+        87.15,
+        -107.15,
+        1.65,
+        92.85
+      ],
+      "volume": 242.4191924,
+      "centre": [
+        -110.0,
+        -13.0023045,
+        90.0
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "RR": {
+      "box": [
+        107.15,
+        -30.0,
+        -297.85,
+        112.85,
+        1.65,
+        -292.15
+      ],
+      "volume": 242.4191924,
+      "centre": [
+        110.0,
+        -13.0023045,
+        -295.0
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "RF": {
+      "box": [
+        107.15,
+        -30.0,
+        87.15,
+        112.85,
+        1.65,
+        92.85
+      ],
+      "volume": 242.4191924,
+      "centre": [
+        110.0,
+        -13.0023045,
+        90.0
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -112.85,
+      -30.0,
+      -297.85,
+      112.85,
+      1.65,
+      92.85
+    ],
+    "volume": 969.6767696,
+    "centre": [
+      -0.0,
+      -13.0023045,
+      -102.5
+    ],
+    "solids": 4,
+    "valid": true,
+    "area": 1425.3511823,
+    "faces": {
+      "Plane": 40,
+      "Cone": 12,
+      "Cylinder": 8
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -112.85,
+      -30.0,
+      -297.85,
+      112.85,
+      1.65,
+      92.85
+    ],
+    "volume": 969.6767696,
+    "centre": [
+      -0.0,
+      -13.0023045,
+      -102.5
+    ],
+    "solids": 4,
+    "valid": true,
+    "area": 1425.3511823,
+    "faces": {
+      "Plane": 40,
+      "Cone": 12,
+      "Cylinder": 8
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 5968,
+    "facets": 11920,
+    "bounds": [
+      -112.8499985,
+      -30.0,
+      -297.8500061,
+      112.8499985,
+      1.65,
+      92.8499985
+    ],
+    "bounds_error_mm": 6.1e-06,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 969.3334998,
+    "volume_error_pct": 0.0354
+  }
+}

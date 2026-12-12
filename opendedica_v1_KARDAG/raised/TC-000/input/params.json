@@ -1,0 +1,68 @@
+{
+  "part": "TC-000",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "shell_x": [
+      -128,
+      128
+    ],
+    "system_y": [
+      -33,
+      250
+    ],
+    "system_z": [
+      -350,
+      100
+    ],
+    "owner_limits_wdh": [
+      360,
+      450,
+      285
+    ],
+    "module_x": [
+      -120,
+      48
+    ],
+    "module_z": [
+      -350,
+      -307
+    ],
+    "module_y": [
+      -33,
+      240
+    ],
+    "motion_front_z": [
+      182.0834,
+      198.264323,
+      341.446138
+    ],
+    "mass_limit_kg": 8,
+    "max_water_ml": 1000,
+    "thermal_cutoff_C": 192,
+    "hot_gap_min": 10,
+    "rise": 17,
+    "counter_y": -33,
+    "receiver_x": [
+      -99,
+      55
+    ],
+    "receiver_y": [
+      -33,
+      -7
+    ],
+    "receiver_z": [
+      -300,
+      84
+    ],
+    "pull_z": [
+      84,
+      98
+    ],
+    "receiver_travel_z": 401,
+    "receiver_full_y": -11,
+    "receiver_ideal_ml": 1140
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "part": "TC-W09",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "gross_box_XZY_mm": [
+      168,
+      43,
+      12
+    ],
+    "y_mm": [
+      -16,
+      -4
+    ],
+    "trial_x_mm": [
+      -108,
+      36
+    ],
+    "trial_z_mm": [
+      -347,
+      -310
+    ],
+    "trial_wall_mm": 2,
+    "trial_base_mm": 2,
+    "trial_freeboard_mm": 2,
+    "loss_ml": 1000,
+    "trial_floor_y_mm": -14,
+    "trial_high_y_mm": -6,
+    "trial_outlet_invert_y_mm": -9,
+    "trial_outlet_x_mm": [
+      -60,
+      -12
+    ]
+  }
+}

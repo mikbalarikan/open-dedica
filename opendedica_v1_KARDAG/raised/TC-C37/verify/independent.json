@@ -1,0 +1,202 @@
+{
+  "id": "TC-C37",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "lid_y_mm",
+      "from": 240,
+      "to": 240.125,
+      "observed": {
+        "box": [
+          -92.0,
+          236.125,
+          -343.5,
+          20.0,
+          240.125,
+          -325.5
+        ],
+        "volume": 3759.4159265,
+        "centre": [
+          -36.0,
+          238.125,
+          -338.5256143
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 3055.6371519,
+        "faces": {
+          "Plane": 10,
+          "Cylinder": 8
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 0.0,
+        "centre_mm": 0.125,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C37.step": "9b1978dd15ec01f0f1f98d683efba0837ff7faa5cc46a279575accb21521fbb7",
+    "TC-C37.stl": "a5884014e6ff239f9bffbd6da510a51e0d1e35a2d7c7aba105765edf8a77afc3",
+    "features.json": "0b2a76eafdb1f14827e614122d5701eb512af976b105b80fed6302299f6eb15f",
+    "params.json": "27c205522dff0c510818d81b2dd23bdbd12e24c35df3bf85fa9816c77ed58ee9",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-92.0, 20.0) Y(236, 240) Z(-343.5, -325.5) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R3 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-84.0, 12.0) Y(235, 241) Z(-336.5, -322.5) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R2 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Stowed bail finger opening"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D3 at X-88, transverse -328.5, Y(235, 241)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Pivot datum only, no retention assumed"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D3 at X16, transverse -328.5, Y(235, 241)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Pivot datum only, no retention assumed"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Locate paired dry pivots about the projected water centre.",
+      "indicators": [
+        "pattern"
+      ],
+      "no_text_evidence": [
+        "pattern"
+      ]
+    },
+    {
+      "step": "Fit a fold-flat bail outside the wet mouth and nest into an open, washable lid profile.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Raise the bail above the lid for lift, disengage the dock vertically, then carry left.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -92.0,
+        236.0,
+        -343.5,
+        20.0,
+        240.0,
+        -325.5
+      ],
+      "volume": 3759.4159265,
+      "centre": [
+        -36.0,
+        238.0,
+        -338.5256143
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -92.0,
+      236.0,
+      -343.5,
+      20.0,
+      240.0,
+      -325.5
+    ],
+    "volume": 3759.4159265,
+    "centre": [
+      -36.0,
+      238.0,
+      -338.5256143
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 3055.6371519,
+    "faces": {
+      "Plane": 10,
+      "Cylinder": 8
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -92.0,
+      236.0,
+      -343.5,
+      20.0,
+      240.0,
+      -325.5
+    ],
+    "volume": 3759.4159265,
+    "centre": [
+      -36.0,
+      238.0,
+      -338.5256143
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 3055.6371519,
+    "faces": {
+      "Plane": 10,
+      "Cylinder": 8
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 1052,
+    "facets": 2108,
+    "bounds": [
+      -92.0,
+      236.0,
+      -343.5,
+      20.0,
+      240.0,
+      -325.5
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 3759.4065329,
+    "volume_error_pct": 0.00025
+  }
+}

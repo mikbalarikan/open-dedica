@@ -1,0 +1,33 @@
+{
+  "part": "TC-W11",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "hole_x_mm": [
+      -100,
+      -84
+    ],
+    "hole_y_mm": 30,
+    "panel_outer_z_mm": -302,
+    "hole_d_mm": 12,
+    "tank_near_z_mm": -307,
+    "port_x_trial_mm": [
+      -55.485,
+      -16.515
+    ],
+    "port_y_trial_mm": -2,
+    "port_z_trial_mm": -328.5,
+    "legacy_length_mm": 270,
+    "assumed_port_pitch_mm": 38.97,
+    "hole_to_H24_surface_mm": 221.773338,
+    "surface_lower_bounds_mm": [
+      282.665,
+      272.165,
+      315.026,
+      301.023
+    ]
+  },
+  "revision": "D12 · dimensional development only"
+}

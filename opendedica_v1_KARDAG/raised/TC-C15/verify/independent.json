@@ -1,0 +1,310 @@
+{
+  "id": "TC-C15",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "bore_d",
+      "from": 3.4,
+      "to": 3.525,
+      "observed": {
+        "box": [
+          -119.0,
+          -33.0000001,
+          -304.0,
+          119.0,
+          -23.0,
+          99.0
+        ],
+        "volume": 9131.0045121,
+        "centre": [
+          -0.0,
+          -27.8760636,
+          -102.5
+        ],
+        "solids": 4,
+        "valid": true,
+        "area": 4704.337365,
+        "faces": {
+          "Plane": 36,
+          "Cone": 8,
+          "BSplineSurface": 24,
+          "Cylinder": 8
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 6.7986028,
+        "centre_mm": 0.0026978,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C15.step": "4876b7dd218fda186670acaadd74348da09f3ad534115eb3601f86653ab792bd",
+    "TC-C15.stl": "4c1eb4a983cb030b9cf6e342170809830caf9e2c124aa2c8e0891f2f572fc64e",
+    "features.json": "a05dfbbfae03d576ffc2640f317384f2fd21395e21146b6e5d853caf92f1cc12",
+    "params.json": "8a51923d96575b74f6cb9811ac9b168a920db95af4f2ff495ce38e201b49b2fc",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "revolve",
+      "detail": "LR TPU puck, two rim chamfers, coaxial M3 clearance"
+    },
+    {
+      "operation": "loft",
+      "detail": "LR hex nut pocket with 0.5 × 45 deg entry"
+    },
+    {
+      "operation": "revolve",
+      "detail": "LF TPU puck, two rim chamfers, coaxial M3 clearance"
+    },
+    {
+      "operation": "loft",
+      "detail": "LF hex nut pocket with 0.5 × 45 deg entry"
+    },
+    {
+      "operation": "revolve",
+      "detail": "RR TPU puck, two rim chamfers, coaxial M3 clearance"
+    },
+    {
+      "operation": "loft",
+      "detail": "RR hex nut pocket with 0.5 × 45 deg entry"
+    },
+    {
+      "operation": "revolve",
+      "detail": "RF TPU puck, two rim chamfers, coaxial M3 clearance"
+    },
+    {
+      "operation": "loft",
+      "detail": "RF hex nut pocket with 0.5 × 45 deg entry"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Revolve Ø18 puck with standoff-side edge chamfer 0.50 axial × 0.29 radial and contact edge chamfer 1 × 45°.",
+      "indicators": [
+        "revolution",
+        "chamfer"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Bore through lid. Cut open hex pocket with flats parallel to X from 2.5 down to 10 and entry chamfer 0.5 × 45°.",
+      "indicators": [
+        "chamfer",
+        "bore",
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Replicate four service occurrences from one dry TPU 95A candidate.",
+      "indicators": [
+        "pattern"
+      ],
+      "no_text_evidence": [
+        "pattern"
+      ]
+    },
+    {
+      "step": "Translate the occurrences down by 17 relative to the reference without scaling. Match the original XZ pattern, then verify the independent drawer sweep.",
+      "indicators": [
+        "extrusion",
+        "pattern"
+      ],
+      "no_text_evidence": [
+        "extrusion",
+        "pattern"
+      ]
+    }
+  ],
+  "occurrences": {
+    "LR": {
+      "box": [
+        -119.0,
+        -33.0000001,
+        -304.0,
+        -101.0,
+        -23.0,
+        -286.0
+      ],
+      "volume": 2284.4507787,
+      "centre": [
+        -110.0,
+        -27.8733658,
+        -295.0
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "LF": {
+      "box": [
+        -119.0,
+        -33.0000001,
+        81.0,
+        -101.0,
+        -23.0,
+        99.0
+      ],
+      "volume": 2284.4507787,
+      "centre": [
+        -110.0,
+        -27.8733658,
+        90.0
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "RR": {
+      "box": [
+        101.0,
+        -33.0000001,
+        -304.0,
+        119.0,
+        -23.0,
+        -286.0
+      ],
+      "volume": 2284.4507787,
+      "centre": [
+        110.0,
+        -27.8733658,
+        -295.0
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "RF": {
+      "box": [
+        101.0,
+        -33.0000001,
+        81.0,
+        119.0,
+        -23.0,
+        99.0
+      ],
+      "volume": 2284.4507787,
+      "centre": [
+        110.0,
+        -27.8733658,
+        90.0
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "bed": {
+    "LR": {
+      "mesh": {
+        "vertices": 980,
+        "facets": 1960,
+        "bounds": [
+          0.0,
+          0.0,
+          0.0,
+          18.0,
+          18.0,
+          10.0
+        ],
+        "bounds_error_mm": 1e-07,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "winding_errors": 0,
+        "degenerate": 0,
+        "volume": 2283.6344351,
+        "volume_error_pct": 0.035735
+      },
+      "sha256": "6368c914d14ac54a23cd8565351e98da97c240edd47f43b4539760d269002859",
+      "dimensions": [
+        18.0,
+        18.0,
+        10.0000001
+      ],
+      "spare": [
+        192.0,
+        192.0,
+        234.9999999
+      ]
+    }
+  },
+  "nominal": {
+    "box": [
+      -119.0,
+      -33.0000001,
+      -304.0,
+      119.0,
+      -23.0,
+      99.0
+    ],
+    "volume": 9137.8031149,
+    "centre": [
+      -0.0,
+      -27.8733658,
+      -102.5
+    ],
+    "solids": 4,
+    "valid": true,
+    "area": 4705.8492565,
+    "faces": {
+      "Plane": 36,
+      "Cone": 8,
+      "BSplineSurface": 24,
+      "Cylinder": 8
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -119.0,
+      -33.0000001,
+      -304.0,
+      119.0,
+      -23.0,
+      99.0
+    ],
+    "volume": 9137.8031149,
+    "centre": [
+      -0.0,
+      -27.8733658,
+      -102.5
+    ],
+    "solids": 4,
+    "valid": true,
+    "area": 4705.8492565,
+    "faces": {
+      "Plane": 36,
+      "Cone": 8,
+      "BSplineSurface": 24,
+      "Cylinder": 8
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 3920,
+    "facets": 7840,
+    "bounds": [
+      -119.0,
+      -33.0,
+      -304.0,
+      119.0,
+      -23.0,
+      99.0
+    ],
+    "bounds_error_mm": 1e-07,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 9134.5377131,
+    "volume_error_pct": 0.035735
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "TC-C36",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "id_trial_mm",
+      "from": 18,
+      "to": 18.125,
+      "observed": {
+        "box": [
+          -65.0,
+          3.0,
+          52.0,
+          -45.0,
+          25.0,
+          72.0
+        ],
+        "volume": 854.6409773,
+        "centre": [
+          -55.0,
+          17.5848756,
+          62.0
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 2032.824234,
+        "faces": {
+          "Cylinder": 3,
+          "Plane": 18
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 35.11095,
+        "centre_mm": 0.1169506,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C36.step": "bdf2ddb7b0baf67a93bd98d926fb1517e4a0abe21177bbab8154243b8c634047",
+    "TC-C36.stl": "2073748167a28d585c1f022dea27938192b66047ffb3850842f5983e9cd71259",
+    "features.json": "f64804e4c33892309213c2925de1ce4524f5837eb8b93356c85767925162646a",
+    "params.json": "8f05f2bdf684556c01d612147f269f2159d6c9b158344bfdcac6f35b4afe7115",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Round D20 at X-55, transverse 62, Y(3, 25)"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D18 at X-55, transverse 62, Y(2, 24)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Open bottom and annular travel stop"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D8 at X-55, transverse 62, Y(23, 26)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Stem guide"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-59.0, -51.0) Y(2, 22) Z(50.0, 74.0) mm"
+    },
+    {
+      "operation": "cut",
+      "detail": "Wash-through lower cage"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-67.0, -43.0) Y(2, 22) Z(58.0, 66.0) mm"
+    },
+    {
+      "operation": "cut",
+      "detail": "Wash-through lower cage"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Develop open-ended ribs around the float axis and lateral wash-through gaps.",
+      "indicators": [
+        "fillet"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Place an upper annular guide above the moving body. Retain by the removable tray stack with an open underside.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Lift off and separate the float for hand washing.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -65.0,
+        3.0,
+        52.0,
+        -45.0,
+        25.0,
+        72.0
+      ],
+      "volume": 889.7519273,
+      "centre": [
+        -55.0,
+        17.467925,
+        62.0
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -65.0,
+      3.0,
+      52.0,
+      -45.0,
+      25.0,
+      72.0
+    ],
+    "volume": 889.7519273,
+    "centre": [
+      -55.0,
+      17.467925,
+      62.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 2034.8394646,
+    "faces": {
+      "Cylinder": 3,
+      "Plane": 18
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -65.0,
+      3.0,
+      52.0,
+      -45.0,
+      25.0,
+      72.0
+    ],
+    "volume": 889.7519273,
+    "centre": [
+      -55.0,
+      17.467925,
+      62.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 2034.8394646,
+    "faces": {
+      "Cylinder": 3,
+      "Plane": 18
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 912,
+    "facets": 1824,
+    "bounds": [
+      -65.0,
+      3.0,
+      52.0,
+      -45.0,
+      25.0,
+      72.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 889.451131,
+    "volume_error_pct": 0.033807
+  }
+}

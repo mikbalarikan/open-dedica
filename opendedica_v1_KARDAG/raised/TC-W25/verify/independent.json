@@ -1,0 +1,194 @@
+{
+  "id": "TC-W25",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "foot_screw_x_mm",
+      "from": 35,
+      "to": 35.125,
+      "observed": {
+        "box": [
+          -30.0,
+          19.0,
+          -59.0,
+          30.125,
+          33.0,
+          -33.0
+        ],
+        "volume": 5411.5819924,
+        "centre": [
+          0.0625,
+          23.6945003,
+          -46.0
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 7353.2577549,
+        "faces": {
+          "Plane": 11,
+          "Cylinder": 12,
+          "Torus": 4
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 9.6161505,
+        "centre_mm": 0.0625,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W25.step": "49a52e22363c2291db962f2d139ea2c8ac393559cefc00c651b06e6cd624e583",
+    "TC-W25.stl": "f0a3e302238657ce27a3df10df1a816463361c153a5929636ac000f9828091e2",
+    "features.json": "c3d92a833e85c06de3e880f5449c545c444ffd83744f4005c8e69d86ea3b368a",
+    "params.json": "829a1a9d2a2be3096f05aef09c48f295bd09ba5aa864de1ef0cbdff5f3495530",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-30, 30) Y(19.0, 33.0) Z(-59.0, -33.0) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R3 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-28.5, 28.5) Y(20.5, 34.0) Z(-57.5, -34.5) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Continuous cavity floor R1 on 8 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Local lift-out intercept only, no carrier cuts"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Survey hatch, water path, ridge, counterbores and tool access in the carrier frame.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Study a removable smooth nonprinted liner above the recesses. Leave room for disassembly without drilling the carrier.",
+      "indicators": [
+        "bore",
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Verify any gravity outlet and independently removable, cleanable receiver under all orientations.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -30.0,
+        19.0,
+        -59.0,
+        30.0,
+        33.0,
+        -33.0
+      ],
+      "volume": 5401.9658419,
+      "centre": [
+        -0.0,
+        23.6954381,
+        -46.0
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -30.0,
+      19.0,
+      -59.0,
+      30.0,
+      33.0,
+      -33.0
+    ],
+    "volume": 5401.9658419,
+    "centre": [
+      -0.0,
+      23.6954381,
+      -46.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 7340.2400558,
+    "faces": {
+      "Plane": 11,
+      "Cylinder": 12,
+      "Torus": 4
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -30.0,
+      19.0,
+      -59.0,
+      30.0,
+      33.0,
+      -33.0
+    ],
+    "volume": 5401.9658311,
+    "centre": [
+      -0.0,
+      23.6954381,
+      -46.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 7340.2400579,
+    "faces": {
+      "Plane": 11,
+      "Cylinder": 12,
+      "SurfaceOfRevolution": 4
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 1.08e-05,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 4792,
+    "facets": 9580,
+    "bounds": [
+      -30.0,
+      19.0,
+      -59.0,
+      30.0,
+      33.0,
+      -33.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 5401.9109224,
+    "volume_error_pct": 0.001017
+  }
+}

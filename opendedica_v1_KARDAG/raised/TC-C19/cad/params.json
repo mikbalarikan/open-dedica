@@ -1,0 +1,25 @@
+{
+  "part": "TC-C19",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "qty": 2,
+    "gap_z": 4,
+    "adjacent_gap_min": 3,
+    "side_start_z": -295,
+    "rear_shell_limit_z": -305,
+    "outer_abs_x": 128,
+    "y": [
+      0,
+      215
+    ],
+    "allowance": [
+      20,
+      20,
+      215
+    ]
+  },
+  "revision": "D12 · dimensional development only"
+}

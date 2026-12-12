@@ -1,0 +1,198 @@
+{
+  "id": "TC-W03",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "scan_bounds_local_mm[0]",
+      "from": 84.796,
+      "to": 84.921,
+      "observed": {
+        "box": [
+          -78.4605,
+          -2.0,
+          -343.216,
+          6.4605,
+          15.0,
+          -313.784
+        ],
+        "volume": 38267.4696811,
+        "centre": [
+          -36.7567114,
+          6.5,
+          -328.7287429
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 9477.4553597,
+        "faces": {
+          "Plane": 8,
+          "Cylinder": 5
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0625,
+        "volume_mm3": 62.543,
+        "centre_mm": 0.0003744,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W03.step": "424d5fe0841337138850f8003379e862855f822b14751bc8e93a4dbe08122f2d",
+    "TC-W03.stl": "3422e105443e0f25a7d98645cf7c3bec59061c1bdfe2f444819bc8b813a99c04",
+    "features.json": "21e610674455ec7ff0839df15a54c5e2a360124e8b3095456ffaac575381f7e1",
+    "params.json": "8dc21e88fb2979cd1ab51d09305d8ac1e32e36f6e5f2256aff5472f7079564c5",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-78.398, 6.398000000000003) Y(-2, 15) Z(-343.216, -313.784) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R4 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-1.6019999999999968, 7.398000000000003) Y(-3, 16) Z(-319.784, -312.784) mm"
+    },
+    {
+      "operation": "cut",
+      "detail": "Asymmetric service key study"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D11 at X-55.485, transverse -328.5, Y(-3, 16)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Paired pilot allowance"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D11 at X-16.515, transverse -328.5, Y(-3, 16)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Paired pilot allowance"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Measure both donor cups, double gasket, hole pitch, barb axes and heights with calipers. Identify both flows before keying.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Develop the stationary seat section and a unique reversible-service key that prevents crossed lines.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Verify full seating, release and an uninterrupted nonprinted collar around both cups.",
+      "indicators": [
+        "fillet"
+      ],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -78.398,
+        -2.0,
+        -343.216,
+        6.398,
+        15.0,
+        -313.784
+      ],
+      "volume": 38204.9266811,
+      "centre": [
+        -36.7567107,
+        6.5,
+        -328.7291173
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -78.398,
+      -2.0,
+      -343.216,
+      6.398,
+      15.0,
+      -313.784
+    ],
+    "volume": 38204.9266811,
+    "centre": [
+      -36.7567107,
+      6.5,
+      -328.7291173
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 9465.8473597,
+    "faces": {
+      "Plane": 8,
+      "Cylinder": 5
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -78.398,
+      -2.0,
+      -343.216,
+      6.398,
+      15.0,
+      -313.784
+    ],
+    "volume": 38204.9266811,
+    "centre": [
+      -36.7567107,
+      6.5,
+      -328.7291173
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 9465.8473597,
+    "faces": {
+      "Plane": 8,
+      "Cylinder": 5
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 826,
+    "facets": 1656,
+    "bounds": [
+      -78.3980026,
+      -2.0,
+      -343.2160034,
+      6.3979998,
+      15.0,
+      -313.7839966
+    ],
+    "bounds_error_mm": 3.4e-06,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 38205.7145234,
+    "volume_error_pct": 0.002062
+  }
+}
