@@ -1,0 +1,26 @@
+{
+  "part": "TC-W02",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "clear_x_mm": [
+      -114,
+      42
+    ],
+    "clear_z_mm": [
+      -345.5,
+      -311.5
+    ],
+    "bottom_y_mm": 30,
+    "MIN_y_trial_mm": 40,
+    "MAX_y_trial_mm": 218.54,
+    "radius_trial_mm": 4,
+    "disp_test_ml": 10,
+    "target_ml": 1000,
+    "brush_d_trial_mm": 25,
+    "required_clear_z_R4_zero_intrusion_mm": 34.087492,
+    "required_clear_z_R4_10ml_intrusion_mm": 34.427487
+  }
+}

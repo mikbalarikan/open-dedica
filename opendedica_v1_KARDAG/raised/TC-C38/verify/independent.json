@@ -1,0 +1,239 @@
+{
+  "id": "TC-C38",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "bore_d",
+      "from": 3.4,
+      "to": 3.525,
+      "observed": {
+        "box": [
+          -119.0,
+          -23.0,
+          -304.0,
+          119.0,
+          -6.0,
+          99.0
+        ],
+        "volume": 16626.269781,
+        "centre": [
+          -0.0,
+          -14.5,
+          -102.5
+        ],
+        "solids": 4,
+        "valid": true,
+        "area": 6489.1271717,
+        "faces": {
+          "Plane": 8,
+          "Cone": 8,
+          "Cylinder": 8
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 46.2304994,
+        "centre_mm": 0.0,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C38.step": "90182f0471cec46718844f1ab8bc068f0f9319e4283ed56df3421b606ba68f76",
+    "TC-C38.stl": "77f6a73e029082d0843f040ee4e5a7a287495eb57ee2b4b0b169f27746b84abf",
+    "features.json": "d2fcccba411411917b0ab0b4169049ce3bb4f555bc157d4f1e943f6ad207892e",
+    "params.json": "8fc43a0f5c4f0260d4a4e490526b9b22a9a0adc8b5e7608f7304001f7c1f0573",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "revolve",
+      "detail": "LR insulating sleeve, plain bore and 0.25 edge breaks"
+    },
+    {
+      "operation": "revolve",
+      "detail": "LF insulating sleeve, plain bore and 0.25 edge breaks"
+    },
+    {
+      "operation": "revolve",
+      "detail": "RR insulating sleeve, plain bore and 0.25 edge breaks"
+    },
+    {
+      "operation": "revolve",
+      "detail": "RF insulating sleeve, plain bore and 0.25 edge breaks"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Specify a purchased rigid insulating sleeve with two flat parallel bearing faces and a concentric through bore. Obtain actual tolerances, environmental rating and load data.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Register one sleeve to each unmodified plate foot axis, then seat the TPU puck, captive nut and screw. Model actual edge breaks and bearing area after selection.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Check installed alignment, static compression, side loading, support stiffness, tipping and hard contact against the full drawer path.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "LR": {
+      "box": [
+        -119.0,
+        -23.0,
+        -304.0,
+        -101.0,
+        -6.0,
+        -286.0
+      ],
+      "volume": 4168.1250701,
+      "centre": [
+        -110.0,
+        -14.5,
+        -295.0
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "LF": {
+      "box": [
+        -119.0,
+        -23.0,
+        81.0,
+        -101.0,
+        -6.0,
+        99.0
+      ],
+      "volume": 4168.1250701,
+      "centre": [
+        -110.0,
+        -14.5,
+        90.0
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "RR": {
+      "box": [
+        101.0,
+        -23.0,
+        -304.0,
+        119.0,
+        -6.0,
+        -286.0
+      ],
+      "volume": 4168.1250701,
+      "centre": [
+        110.0,
+        -14.5,
+        -295.0
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "RF": {
+      "box": [
+        101.0,
+        -23.0,
+        81.0,
+        119.0,
+        -6.0,
+        99.0
+      ],
+      "volume": 4168.1250701,
+      "centre": [
+        110.0,
+        -14.5,
+        90.0
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -119.0,
+      -23.0,
+      -304.0,
+      119.0,
+      -6.0,
+      99.0
+    ],
+    "volume": 16672.5002804,
+    "centre": [
+      -0.0,
+      -14.5,
+      -102.5
+    ],
+    "solids": 4,
+    "valid": true,
+    "area": 6467.8625165,
+    "faces": {
+      "Plane": 8,
+      "Cone": 8,
+      "Cylinder": 8
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -119.0,
+      -23.0,
+      -304.0,
+      119.0,
+      -6.0,
+      99.0
+    ],
+    "volume": 16672.5002804,
+    "centre": [
+      -0.0,
+      -14.5,
+      -102.5
+    ],
+    "solids": 4,
+    "valid": true,
+    "area": 6467.8625165,
+    "faces": {
+      "Plane": 8,
+      "Cone": 8,
+      "Cylinder": 8
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 3552,
+    "facets": 7104,
+    "bounds": [
+      -119.0,
+      -23.0,
+      -304.0,
+      119.0,
+      -6.0,
+      99.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 16667.488442,
+    "volume_error_pct": 0.030061
+  }
+}

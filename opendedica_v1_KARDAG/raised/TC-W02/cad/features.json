@@ -1,0 +1,38 @@
+[
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-115.5, 43.5) Y(28.5, 230) Z(-347.5, -309.5) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R5.5 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X[-114, 42] Y(30, 231) Z[-346, -311] mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R4 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "cut",
+    "detail": "Clear liner section, no mould draft assumed"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Round D11 at X-55.485, transverse -328.5, Y(28, 31)"
+  },
+  {
+    "operation": "cut",
+    "detail": "Trial disconnect pilot only"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Round D11 at X-16.515, transverse -328.5, Y(28, 31)"
+  },
+  {
+    "operation": "cut",
+    "detail": "Trial disconnect pilot only"
+  }
+]

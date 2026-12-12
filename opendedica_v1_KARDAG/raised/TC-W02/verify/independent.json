@@ -1,0 +1,213 @@
+{
+  "id": "TC-W02",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "radius_trial_mm",
+      "from": 4,
+      "to": 4.125,
+      "observed": {
+        "box": [
+          -115.5,
+          28.5,
+          -347.5,
+          43.5,
+          230.0,
+          -309.5
+        ],
+        "volume": 122626.318161,
+        "centre": [
+          -36.0,
+          122.8215342,
+          -328.5
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 164181.9444816,
+        "faces": {
+          "Plane": 11,
+          "Cylinder": 10
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 66.1711351,
+        "centre_mm": 0.0024011,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W02.step": "161cfc8c46a5050e32b20e4fe6de1774bafb5e0c114d7d909464479bad27896b",
+    "TC-W02.stl": "bac6895d937c58735fcb0959e0318dc9be3d6ac01dd66b166c3a6e1ea1635232",
+    "features.json": "c5dca197c73f82783cc292403ba46c89a63072d128ec18846fcbf6f9ed1af525",
+    "params.json": "6c9761f0fa1bd479092ac7b31575c168b591ed57dd65be4a06aa732ef5f8b69e",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {
+    "clear_z_mm": [
+      [
+        -345.5,
+        -311.5
+      ],
+      [
+        -346,
+        -311
+      ]
+    ]
+  },
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-115.5, 43.5) Y(28.5, 230) Z(-347.5, -309.5) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R5.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X[-114, 42] Y(30, 231) Z[-346, -311] mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R4 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Clear liner section, no mould draft assumed"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D11 at X-55.485, transverse -328.5, Y(28, 31)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Trial disconnect pilot only"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D11 at X-16.515, transverse -328.5, Y(28, 31)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Trial disconnect pilot only"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Obtain supplier section, actual bottom transitions and port intrusion volumes.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Verify clear interior and full lid opening without ribs, texture or blind pockets.",
+      "indicators": [
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Apply readable permanent marks to the dry left exterior only after gravimetric calibration.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -115.5,
+        28.5,
+        -347.5,
+        43.5,
+        230.0,
+        -309.5
+      ],
+      "volume": 122692.4892961,
+      "centre": [
+        -36.0,
+        122.8239353,
+        -328.5
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -115.5,
+      28.5,
+      -347.5,
+      43.5,
+      230.0,
+      -309.5
+    ],
+    "volume": 122692.4892961,
+    "centre": [
+      -36.0,
+      122.8239353,
+      -328.5
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 164270.4945645,
+    "faces": {
+      "Plane": 11,
+      "Cylinder": 10
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -115.5,
+      28.5,
+      -347.5,
+      43.5,
+      230.0,
+      -309.5
+    ],
+    "volume": 122692.4892961,
+    "centre": [
+      -36.0,
+      122.8239353,
+      -328.5
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 164270.4945645,
+    "faces": {
+      "Plane": 11,
+      "Cylinder": 10
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 1200,
+    "facets": 2404,
+    "bounds": [
+      -115.5,
+      28.5,
+      -347.5,
+      43.5,
+      230.0,
+      -309.5
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 122689.8402613,
+    "volume_error_pct": 0.002159
+  }
+}

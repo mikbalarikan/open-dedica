@@ -1,0 +1,57 @@
+{
+  "part": "TC-C17",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "pier_x": [
+      -128,
+      -57.5
+    ],
+    "y": [
+      0,
+      215
+    ],
+    "skin_z": [
+      94,
+      97
+    ],
+    "outer_limit_z": 100,
+    "shoulder_deg": 60,
+    "shoulder_run_x": 12,
+    "flange_abs_x": [
+      76,
+      104
+    ],
+    "flange_y": [
+      0,
+      4
+    ],
+    "flange_z": [
+      72,
+      94
+    ],
+    "holes_x": [
+      -85,
+      -95
+    ],
+    "holes_z": 77,
+    "d": 3.4,
+    "rib_z": [
+      84,
+      94
+    ],
+    "rib_t": 3,
+    "driver_d": 6,
+    "step_x": -75,
+    "step_y": 50,
+    "shoulder_start_abs_x": 116,
+    "shoulder_front_z": 100,
+    "shoulder_normal_t": 3,
+    "shoulder_projected_t": 6,
+    "side_end_z": 86,
+    "wipe_radius": 0.8
+  },
+  "revision": "D12 · dimensional development only"
+}

@@ -1,0 +1,178 @@
+{
+  "id": "TC-W11",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "panel_outer_z_mm",
+      "from": -302,
+      "to": -301.875,
+      "observed": {
+        "box": [
+          -88.0,
+          26.0,
+          -305.875,
+          -80.0,
+          34.0,
+          -271.875
+        ],
+        "volume": 1041.4379647,
+        "centre": [
+          -84.0,
+          30.0,
+          -288.875
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 1449.8450096,
+        "faces": {
+          "Cylinder": 2,
+          "Plane": 2
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 0.0,
+        "centre_mm": 0.125,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W11.step": "59be5d7a8e8595b4bb39263d4e873eaf53129159892e1e4f32e3e283968c707e",
+    "TC-W11.stl": "5dfd2b01cbcb14d271c3115459a94013d711234ef4ed50043f489bcfb4ad8c9f",
+    "features.json": "e448f6635aa35df2ef423275ab316ca0f2d7e230a1761acbbba4821f270dbb09",
+    "params.json": "6b06a4f97f8aaff76d481b55b1314925089533403e4e7feae82c802eb76c0fc2",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Round D8 at X-84, transverse 30, Z(-306, -272)"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D5 at X-84, transverse 30, Z(-307, -271)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Axial passage gauge only, not hose OD or routing"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Identify outlet and actual flowmeter connector centre and direction.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Route to a dedicated protected hole, allowing the real fittings, straight insertion, bends and service loop.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Establish hose cut length from the installed centreline and supplier engagement, then check disconnect without stretching.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -88.0,
+        26.0,
+        -306.0,
+        -80.0,
+        34.0,
+        -272.0
+      ],
+      "volume": 1041.4379647,
+      "centre": [
+        -84.0,
+        30.0,
+        -289.0
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -88.0,
+      26.0,
+      -306.0,
+      -80.0,
+      34.0,
+      -272.0
+    ],
+    "volume": 1041.4379647,
+    "centre": [
+      -84.0,
+      30.0,
+      -289.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1449.8450096,
+    "faces": {
+      "Cylinder": 2,
+      "Plane": 2
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -88.0,
+      26.0,
+      -306.0,
+      -80.0,
+      34.0,
+      -272.0
+    ],
+    "volume": 1041.4379647,
+    "centre": [
+      -84.0,
+      30.0,
+      -289.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1449.8450096,
+    "faces": {
+      "Cylinder": 2,
+      "Plane": 2
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 592,
+    "facets": 1184,
+    "bounds": [
+      -88.0,
+      26.0,
+      -306.0,
+      -80.0,
+      34.0,
+      -272.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 1041.1248154,
+    "volume_error_pct": 0.030069
+  }
+}

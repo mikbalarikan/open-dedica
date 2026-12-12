@@ -1,0 +1,120 @@
+part_no,parent,type,name,ref,oem_code,qty,cad,material_spec,source,price_eur,issue,status
+TC-000,,ASM,KARDAG Espresso,,,1,DESIGN,Component-specific,Assembly,,,selection / HOLD
+TC-C00,TC-000,ASM,Chassis and portal,,,1,DESIGN,Component-specific,Assembly,,,selection / HOLD
+OD-C01,TC-C00,PRINT,"Revision B plate, 38 × Ø4, 34 inserts",,,1,DESIGN,PETG,printed (Anycubic Kobra Max 3),,,reference / HOLD
+OD-C02,TC-C00,PRINT,Wet/electric bulkhead with drainage path,,,1,DESIGN,"ASA, fire evidence pending",printed (Creality K1C),,,reference / HOLD
+OD-C03,TC-C00,PRINT,Pump cradle (sleeve + spring suspension),,,1,DESIGN,PETG,printed,,#1,reference / HOLD
+OD-C04,TC-C00,PRINT,Thermoblock mount (≥10 mm air gap to printed walls),,,1,DESIGN,ASA,printed,,#2,reference / HOLD
+OD-C05,TC-C00,PRINT,Group head carrier (ties OD-G00 to frame),,,1,DESIGN,ASA,printed (Creality K1C),,#3,reference / HOLD
+TC-C06,TC-C00,PRINT,Keyed dry dock support,,,1,DESIGN,PETG,K1C,,,trial / HOLD
+OD-C07,TC-C00,PRINT,Valve & flowmeter mount (OPV reachable without disassembly),,,1,DESIGN,PETG,printed,,#6,reference / HOLD
+OD-C08,TC-C00,PRINT,Electronics bay tray (holds the OEM power PCB OD-E01 on edge),,,1,DESIGN,"PETG, fire evidence pending",printed (Creality K1C),,#8,reference / HOLD
+TC-C09,TC-C00,ASM,Closed left front and brew opening,,,1,DESIGN,Component-specific,Assembly,,,selection / HOLD
+TC-C10,TC-C00,ASM,Lift-off roof and structural lintel,,,1,DESIGN,Component-specific,Assembly,,,selection / HOLD
+TC-C11,TC-C00,PRINT,Rear service panel,,,1,DESIGN,"PETG, fire evidence pending",Kobra Max 3,,,trial / HOLD
+TC-C12,TC-C00,PRINT,Left service side,,,1,DESIGN,PETG,Kobra Max 3,,,trial / HOLD
+TC-C13,TC-C00,PRINT,Right dry control side,,,1,DESIGN,"PETG, fire evidence pending",Kobra Max 3,,,trial / HOLD
+TC-C14,TC-C11,STD,Rated cord entry and strain relief,,,1,ENVELOPE,"Insulating elastomer, grade open",Purchased,,,proxy / HOLD
+TC-C15,TC-C00,PRINT,Non-slip support foot,,,4,DESIGN,TPU 95A,K1C,,,trial / HOLD
+OD-C16,TC-C00,PRINT,Side panel corner bracket (3 per side),,,6,DESIGN,ASA,printed (Creality K1C),,,reference / HOLD
+TC-C17,TC-C09,PRINT,Blind left pier and front return,,,1,DESIGN,ASA,K1C,,,trial / HOLD
+TC-C18,TC-C09,PRINT,Right pier and front return,,,1,DESIGN,ASA,K1C,,,trial / HOLD
+TC-C19,TC-C11,PRINT,Rear corner closure strip,,,2,DESIGN,"ASA, fire evidence pending",K1C,,,trial / HOLD
+TC-C21,TC-C00,STD,Lift-out drip well and dry edge,,,1,ENVELOPE,Documented hot-water PP,Purchased,,,proxy / HOLD
+TC-C22,TC-C21,STD,High-contrast level float,,,1,ENVELOPE,Documented low-density PP,Purchased,,,proxy / HOLD
+TC-C23,TC-C24,STD,Cup rest,,,1,ENVELOPE,Documented heat-resistant PPSU,Purchased,,,proxy / HOLD
+TC-C24,TC-C21,STD,Cup rest carrier and right drip return,,,1,ENVELOPE,Documented hot-water PP,Purchased,,,proxy / HOLD
+TC-C27,TC-C21,PRINT,External tray pull,,,1,DESIGN,PETG,K1C,,,trial / HOLD
+TC-C28,TC-C32,PRINT,Removable identity badge,,,1,DESIGN,"Single-colour ASA, coupon required",K1C,,,trial / HOLD
+TC-C29,TC-C06,PRINT,Dry vessel cradle,,,1,DESIGN,PETG,K1C,,,trial / HOLD
+TC-C31,TC-C10,PRINT,Continuous roof shell,,,1,DESIGN,"PETG, fire evidence pending",Kobra Max 3,,,trial / HOLD
+TC-C32,TC-C10,PRINT,Continuous raised front lintel,,,1,DESIGN,ASA,K1C,,,trial / HOLD
+TC-C33,TC-C09,PRINT,Brew window header,,,1,DESIGN,ASA,K1C,,,trial / HOLD
+TC-C34,TC-C13,PRINT,Removable E02 carrier,,,1,DESIGN,"ASA, fire evidence pending",K1C,,,trial / HOLD
+TC-C35,TC-C13,STD,Dry switch guard,,,1,ENVELOPE,"Flame-rated insulating polymer, grade open",Purchased,,,proxy / HOLD
+TC-C36,TC-C21,STD,Removable float guide,,,1,ENVELOPE,Documented hot-water PP,Purchased,,,proxy / HOLD
+TC-C37,TC-W01,STD,Dry tank lifting bail,,,1,ENVELOPE,Documented moulded PP,Purchased,,,proxy / HOLD
+TC-E00,TC-000,ASM,OEM controls and power integration,,,1,DESIGN,Component-specific,Assembly,,,selection / HOLD
+OD-E01,TC-E00,OEM,Power PCB 230 V — Path 1,59,AS00002829,1,SCAN,OEM material unconfirmed,AliExpress 4001101696035 / eBay,,#33,reference / HOLD
+OD-E02,TC-C34,OEM,OEM three-button board at new right-side location,15,7313285189,1,SCAN,OEM material unconfirmed,FixPart / eBay,,#34,reference / HOLD
+OD-E03,TC-E00,OEM,Microswitch,16,5113210421,1,CALIPER,OEM material unconfirmed,FixPart,,#8,unplaced / HOLD
+OD-E04,TC-E00,OEM,On/off push button,28,5913216331,1,CALIPER,OEM material unconfirmed,FixPart,,,unplaced / HOLD
+OD-E05,TC-E00,OEM,Unipolar switch 16 A 250 V,29,5128109300,1,CALIPER,OEM material unconfirmed,FixPart,,,unplaced / HOLD
+OD-E06,TC-E00,OEM,Power supply cord with plug (region-specific; AU code shown),53,5013276449,1,ENVELOPE,OEM material unconfirmed,FixPart / generic,,,unplaced / HOLD
+OD-E07,TC-E00,OEM,6-pole wiring,56,5013211961,1,ENVELOPE,OEM material unconfirmed,FixPart,,,unplaced / HOLD
+OD-E08,TC-E00,OEM,Wiring with connectors,57,5032509200,1,ENVELOPE,OEM material unconfirmed,FixPart,,,unplaced / HOLD
+OD-E09,TC-E00,OEM,Wiring,58,5013276049,1,ENVELOPE,OEM material unconfirmed,FixPart,,,unplaced / HOLD
+OD-F01,TC-000,STD,M3 heat-set insert (Ø4.0 bore × 6; 58 in the chassis: 34 in OD-C01 rev B; BUILD_GUIDE §5),,,~70,VENDOR,brass M3,AliExpress,,,unplaced / HOLD
+OD-F02,TC-000,STD,M3×8 screw,,,~65,VENDOR,ISO 7380 / DIN 912 A2,AliExpress,,,unplaced / HOLD
+OD-F05,TC-000,STD,High-temp epoxy (steam port blank),,,1,—,125 °C / 15 bar,hardware store,,,unplaced / HOLD
+OD-F07,TC-000,STD,Metal spacer Ø7 × 10.10 mm (Ø4 bore; OD-C04 thermoblock stand-off),,,1,—,steel / brass tube cut to length (+0.10/−0),local shop / scrap,,#2,unplaced / HOLD
+OD-F08,TC-000,STD,Metal spacer Ø7 × 37.70 mm (Ø4 bore; OD-C04 thermoblock stand-off),,,1,—,steel / brass tube cut to length (+0.10/−0),local shop / scrap,,#2,unplaced / HOLD
+OD-F09,TC-000,STD,Cable tie 4.8 mm (OD-C03 pump strap; OD-C14 grommet),,,3,VENDOR,PA66 UV-black,hardware store,,#1,unplaced / HOLD
+OD-F10,TC-000,STD,M3×12 retained base rail screw,,,4,VENDOR,ISO 7380 / DIN 912 A2,AliExpress,,,unplaced / HOLD
+OD-F11,TC-000,STD,M3×6 screw (OD-E01 board holes H1/H2 into the OD-C08 standoffs; M3×8 only with a ≥ 0.5 washer),,,2,VENDOR,ISO 7380 / DIN 912 A2,AliExpress,,#8,unplaced / HOLD
+OD-F12,TC-000,STD,M3 hex nut in TC-C15 foot,,,4,VENDOR,ISO 4032 A2,AliExpress,,,unplaced / HOLD
+OD-F13,TC-000,STD,"M3×18 board screw, reassess at right carrier",,,2,VENDOR,ISO 4762 / DIN 912 A2,AliExpress,,#8,unplaced / HOLD
+OD-F15,TC-000,STD,Cable tie 2.5 mm (OD-C08 loom slots 2.0 × 4.0; a 4.8 mm tie does not pass),,,2,VENDOR,PA66,hardware store,,#8,unplaced / HOLD
+OD-F16,TC-000,STD,"Self-tapping screw Ø3.5 (OD-C04 into the thermoblock: S1 ≈ 22, S2 ≈ 50 long; OD-C04 A-04, measure the OEM screws)",,,2,VENDOR,steel A2,from the donor / hardware store,,#2,unplaced / HOLD
+TC-F17,TC-C28,STD,Badge retention inserts,,,2,ENVELOPE,Insulating polymer,Purchased,,,proxy / HOLD
+TC-F18,TC-C06,STD,Module support pads,,,4,ENVELOPE,Non-slip elastomer,Purchased,,,proxy / HOLD
+TC-F19,TC-C13,STD,Dry panel seal set,,,1 set,ENVELOPE,"Insulating elastomer, grade open",Purchased,,,proxy / HOLD
+TC-F21,TC-C11,STD,Rating and attribution labels,,,1 set,ENVELOPE,Temperature-rated dielectric film,Purchased,,,proxy / HOLD
+OD-G00,TC-000,ASM,Group head,,,1,DESIGN,Component-specific,Assembly,,#3,group / HOLD
+OD-G01,OD-G00,PRINT,Group head housing (open-source replacement for the molded OEM housing; strength untested until OD-T01),,,1,DESIGN,ASA,printed (Creality K1C),,#3,reference / HOLD
+OD-G02,OD-G00,OEM,Brewing gasket,46,537177,1 (+1 spare),CALIPER,silicone,4delonghi,,#3,unplaced / HOLD
+OD-G03,OD-G00,OEM,Closure gasket,47,5313221481,1 (+1 spare),CALIPER,OEM material unconfirmed,FixPart,,#3,unplaced / HOLD
+OD-G04,OD-G00,OEM,Brewing gasket support,48,AS00005377,1,SCAN,OEM material unconfirmed,4delonghi,,#3,reference / HOLD
+OD-G05,OD-G00,OEM,Bottom (diffuser) gasket,49,AS00005075,1 (+1 spare),CALIPER,OEM material unconfirmed,4delonghi,,#3,unplaced / HOLD
+OD-G06,OD-G00,OEM,Diffuser (shower screen),52,6013211191,1,SCAN,stainless,4delonghi,,#3,unplaced / HOLD
+OD-G07,OD-G00,OEM,Connectors gasket,54,5313237781,1,CALIPER,OEM material unconfirmed,FixPart,,#3,unplaced / HOLD
+OD-G10,OD-G00,OEM,Portafilter 51 mm (filter holder assembly),06,AS00002706,1,SCAN,OEM material unconfirmed,OEM / AliExpress `51mm bottomless portafilter Dedica`,,#39,reference / HOLD
+OD-G11,OD-G10,OEM,Filter basket 1-cup,03,AS00003137,1,CALIPER,stainless,OEM / aftermarket,,#4,unplaced / HOLD
+OD-G12,OD-G10,OEM,Filter basket 2-cup,04,AS00003138,1,CALIPER,stainless,OEM / aftermarket,,#4,unplaced / HOLD
+OD-H00,TC-000,ASM,Hydraulic core,,,1,DESIGN,Component-specific,Assembly,,,group / HOLD
+OD-H01,OD-H00,OEM,Pump ULKA EP5/EX5 48 W 230 V 15 bar,40,AS00002825,1,SCAN,OEM material unconfirmed,AliExpress `ULKA EP5 48W 230V` / eBay / ulkapumps.com,,#1,reference / HOLD
+OD-H02,OD-H00,OEM,Pump protector (rubber sleeve),41,5213211161,1,SCAN,rubber,AliExpress / FixPart,,#1,unplaced / HOLD
+OD-H03,OD-H00,OEM,Pump suspension spring,42,6113210761,1,CALIPER,steel,FixPart / 4delonghi,,#1,unplaced / HOLD
+OD-H10,OD-H00,ASM,Thermoblock sub-assembly,,,1,DESIGN,Component-specific,Assembly,,#2,group / HOLD
+OD-H11,OD-H10,OEM,Thermoblock (generator 230 V 1300 W + plastic connector),60,5513226671,1,SCAN,aluminium casting,AliExpress `EC680 thermoblock` / espressocoffeeshop,,#2,reference / HOLD
+OD-H12,OD-H10,OEM,Spacer,61,5332239300,2,CALIPER,OEM material unconfirmed,4delonghi,,,unplaced / HOLD
+OD-H13,OD-H10,OEM,Generator gasket,62,5313228791,2 (+2 spare),CALIPER,rubber,4delonghi,,,unplaced / HOLD
+OD-H14,OD-H10,OEM,Connection,67,5332242400,1,CALIPER,OEM material unconfirmed,4delonghi,,,unplaced / HOLD
+OD-H15,OD-H10,OEM,Right-angle generator connection,70,5313218931,1,CALIPER,OEM material unconfirmed,4delonghi,,,unplaced / HOLD
+OD-H16,OD-H10,OEM,NTC sensor,55,5217100200,1,CALIPER,OEM material unconfirmed,FixPart,,#2,unplaced / HOLD
+OD-H17,OD-H10,OEM,NTC fixing bracket,66,6113211071,1,SCAN,steel,FixPart,,#2,unplaced / HOLD
+OD-H18,OD-H10,OEM,TCO 192 °C thermal cutoff — **mandatory**,68,511876,1 (+1 spare),CALIPER,OEM material unconfirmed,FixPart,,#2,unplaced / HOLD
+OD-H19,OD-H10,OEM,TCO fixing bracket,69,6013211951,1,SCAN,steel,FixPart,,#2,unplaced / HOLD
+OD-H21,OD-H00,OEM,Anti-drip valve,39,7313260161,1,SCAN,OEM material unconfirmed,FixPart / 4delonghi,,#41,unplaced / HOLD
+OD-H22,OD-H00,OEM,3-way valve,43,AS00004266,1,SCAN,OEM material unconfirmed,4delonghi `valve BARM30E`,,#6,reference / HOLD
+OD-H23,OD-H00,OEM,3-way valve connector,75,AS00005380,1,CALIPER,OEM material unconfirmed,4delonghi,,#6,unplaced / HOLD
+OD-H24,OD-H00,OEM,Flowmeter,45,5213225251,1,SCAN,OEM material unconfirmed,FixPart / 4delonghi,,#7,reference / HOLD
+OD-H25,OD-H00,OEM,Flowmeter–pump tube,37,AS00005774,1,ENVELOPE,OEM material unconfirmed,FixPart,,,unplaced / HOLD
+TC-W00,TC-000,ASM,"Supply, return and collection",,,1,DESIGN,Component-specific,Assembly,,,selection / HOLD
+TC-W01,TC-W00,ASM,Removable rear vessel assembly,,,1,DESIGN,Component-specific,Assembly,,,selection / HOLD
+TC-W02,TC-W01,STD,"Rear liner, 35 mm clear depth trial",,,1,ENVELOPE,Transparent food-contact copolyester,Purchased,,,proxy / HOLD
+TC-W03,TC-C06,STD,Keyed dual-port seat,,,1,ENVELOPE,Documented food-contact polymer,Purchased,,,proxy / HOLD
+TC-W04,TC-W01,STD,Vented dust lid,,,1,ENVELOPE,Documented food-contact PP,Purchased,,,proxy / HOLD
+TC-W05,TC-W01,STD,Normally closed supply valve,,,1,ENVELOPE,Documented polymer and silicone,Purchased,,,proxy / HOLD
+TC-W06,TC-W01,STD,Return disconnect valve,,,1,ENVELOPE,Documented polymer and silicone,Purchased,,,proxy / HOLD
+TC-W07,TC-W03,STD,Seat seal set,,,1 set,ENVELOPE,Documented food-contact silicone,Purchased,,,proxy / HOLD
+TC-W08,TC-C06,STD,Sloping seat collar,,,1,ENVELOPE,Documented food-contact PP,Purchased,,,proxy / HOLD
+TC-W09,TC-C06,STD,Removable seat drip pan,,,1,ENVELOPE,Documented food-contact PP,Purchased,,,proxy / HOLD
+TC-W11,TC-W00,STD,Replacement tank feed,,,1,ENVELOPE,Documented food-contact silicone,Purchased,,,proxy / HOLD
+OD-W12,TC-W00,OEM,Tube L150,33,5313236101,1,ENVELOPE,silicone,FixPart,,,unplaced / HOLD
+OD-W13,TC-W00,OEM,Tube with 2 bushes L230,71,7313285899,1,ENVELOPE,OEM material unconfirmed,4delonghi,,,unplaced / HOLD
+OD-W14,TC-W00,OEM,Tube with 1 bush L135,72,5513213661,1,ENVELOPE,OEM material unconfirmed,FixPart,,,unplaced / HOLD
+OD-W15,TC-W00,OEM,PTFE tube with 2 bushes DI2-DE4 L100,73,5532111900,1,ENVELOPE,PTFE,FixPart,,,unplaced / HOLD
+TC-W16,TC-W00,STD,Dedicated bypass return,,,1,ENVELOPE,"Documented compatible tubing, grade open",Purchased,,,proxy / HOLD
+TC-W17,TC-W01,STD,Loose carry shoe,,,1,ENVELOPE,Documented food-contact PP,Purchased,,,loose / HOLD
+TC-W18,TC-W00,STD,Rear transfer duct study,,,1,ENVELOPE,Nonprinted formed duct with documented suitability required,Purchased,,,proxy / HOLD
+TC-W19,TC-W00,STD,Under-base spill drawer,,,1,ENVELOPE,Smooth nonprinted PP,Purchased,,,proxy / HOLD
+OD-W21,TC-W00,OEM,Connector spring,35,6132101300,4,CALIPER,steel,4delonghi,,,unplaced / HOLD
+OD-W22,TC-W00,OEM,O-ring D3.85 T2,36,5313217701,5 (+5 spare),CALIPER,rubber,4delonghi,,,unplaced / HOLD
+OD-W23,TC-W00,OEM,Clip (wire 1.2 AISI302),65,6113213191,3,CALIPER,stainless,FixPart,,,unplaced / HOLD
+TC-W24,TC-W19,REF,Drain landing area included in W19,,,0,ENVELOPE,Same liner as W19,Integrated,,,integrated / HOLD
+TC-W25,TC-W00,STD,Carrier trough catch insert,,,1,ENVELOPE,Smooth temperature-rated polymer,Purchased,,,proxy / HOLD
+TC-W26,TC-W00,STD,Two-piece insulating splash and drain shield kit,,,1 set,ENVELOPE,Formed heat-resistant insulating polymer,Purchased,,,proxy / HOLD
+TC-W27,TC-C11,STD,Tube passage protector,,,2,ENVELOPE,Compatible insulating elastomer,Purchased,,,proxy / HOLD
+TC-C38,TC-C00,STD,Rigid foot spacer,,,4,ENVELOPE,"Insulating structural grade, evidence pending",Purchased,,,proxy / HOLD
+TC-F22,TC-C00,STD,M3×30 foot screw,,,4,ENVELOPE,"A2 candidate, drive and head pending",Purchased,,,proxy / HOLD

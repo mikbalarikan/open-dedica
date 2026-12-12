@@ -1,0 +1,171 @@
+{
+  "id": "TC-F19",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "band_y[1]",
+      "from": 195,
+      "to": 195.125,
+      "observed": {
+        "box": [
+          122.635264,
+          110.0,
+          -99.0,
+          123.435264,
+          195.125,
+          -35.0
+        ],
+        "volume": 419.112,
+        "centre": [
+          123.035264,
+          152.5625,
+          -67.0
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 1513.46,
+        "faces": {
+          "Plane": 10
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 0.36,
+        "centre_mm": 0.0625,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-F19.step": "2ecd00a2a1791266776a822442f271003d7faa963327ba50e8cc58da83697b69",
+    "TC-F19.stl": "68b6392c3ad0a379a53b19beb07d4077e3ea1b635916ba7875adfd461ce8b1cf",
+    "features.json": "8196cba06a6cf3b310b685ba29f6f4083f61c05dfb27eb2f0e3b1933adbcc033",
+    "params.json": "3e5065ad38b4004ca8d33284ba0fe82b0f8fd545c5b3742a336f59008d2671ef",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Closed perimeter seal, uncompressed purchasing envelope"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Obtain supplier grade, cross-section and permitted compression range. Define a continuous removable seal land around the actual opening.",
+      "indicators": [
+        "fillet"
+      ],
+      "no_text_evidence": [
+        "fillet"
+      ]
+    },
+    {
+      "step": "Check opposing faces normal to X with the board installed. Keep control apertures outside the seal path.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": [
+        "bore"
+      ]
+    },
+    {
+      "step": "Assess contact continuity, corner compression, service withdrawal and spill migration.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        122.635264,
+        110.0,
+        -99.0,
+        123.435264,
+        195.0,
+        -35.0
+      ],
+      "volume": 418.752,
+      "centre": [
+        123.035264,
+        152.5,
+        -67.0
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      122.635264,
+      110.0,
+      -99.0,
+      123.435264,
+      195.0,
+      -35.0
+    ],
+    "volume": 418.752,
+    "centre": [
+      123.035264,
+      152.5,
+      -67.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1512.16,
+    "faces": {
+      "Plane": 10
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      122.635264,
+      110.0,
+      -99.0,
+      123.435264,
+      195.0,
+      -35.0
+    ],
+    "volume": 418.752,
+    "centre": [
+      123.035264,
+      152.5,
+      -67.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 1512.16,
+    "faces": {
+      "Plane": 10
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 16,
+    "facets": 32,
+    "bounds": [
+      122.6352615,
+      110.0,
+      -99.0,
+      123.4352646,
+      195.0,
+      -35.0
+    ],
+    "bounds_error_mm": 2.5e-06,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 418.7540414,
+    "volume_error_pct": 0.000487
+  }
+}

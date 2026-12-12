@@ -1,0 +1,388 @@
+{
+  "id": "TC-C23",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "rib_width_trial_mm",
+      "from": 4.25,
+      "to": 4.375,
+      "observed": {
+        "box": [
+          -69.0,
+          28.0,
+          -9.0,
+          50.75,
+          34.0,
+          73.0
+        ],
+        "volume": 36837.6225253,
+        "centre": [
+          -9.0204161,
+          31.0,
+          31.9306465
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 28376.6066192,
+        "faces": {
+          "Plane": 67,
+          "Cylinder": 66
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 869.8651878,
+        "centre_mm": 0.020156,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C23.step": "8ffb79c866764d05dadf64713fae7fc95f260f50fccb7e83b8708a2151649e28",
+    "TC-C23.stl": "ad0693d797b9a9017fd0ffd4a2777dbe223f3d0ee353857780478d4a6160ef93",
+    "features.json": "a9ec89f33941634fd0dee1cd2520d7746191e21ce493d9220a3f046e7b8efb49",
+    "params.json": "05aec44b045c3fdb63a58b7484bc50c10a73256be6513146a67c927d94e00ea5",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {
+    "grid_x_trial_mm": [
+      [
+        -69,
+        51
+      ],
+      [
+        -69,
+        50.75
+      ]
+    ]
+  },
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X[-69, 50.75] Y[28, 34] Z[-9, 73] mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R4 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "pattern",
+      "detail": "16 longitudinal ribs, pitch 7.7 mm"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-64.75, -61.3) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-57.05, -53.599999999999994) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-49.35, -45.9) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-41.65, -38.199999999999996) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-33.95, -30.500000000000004) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-26.25, -22.8) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-18.549999999999997, -15.099999999999998) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-10.850000000000001, -7.400000000000001) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-3.1499999999999986, 0.3000000000000016) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(4.549999999999997, 7.9999999999999964) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(12.25, 15.7) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(19.950000000000003, 23.400000000000002) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(27.650000000000006, 31.10000000000001) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(35.35000000000001, 38.80000000000001) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(43.05, 46.5) Y(27, 35) Z(-5, 69) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R1.5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Drain slot"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D15 at X-55, transverse 62, Y[28, 34]"
+    },
+    {
+      "operation": "union",
+      "detail": "Rejoin cut ribs around flag"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D10 at X-55, transverse 62, Y(27, 35)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Round flag opening"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Frame a smooth lift-out panel.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Space longitudinal bearing ribs between end rails. Keep the wet apertures strictly above the well.",
+      "indicators": [
+        "bore",
+        "hollow"
+      ],
+      "no_text_evidence": [
+        "hollow"
+      ]
+    },
+    {
+      "step": "Trim and reconnect ribs around the flag window. Round accessible edges and leave an open underside.",
+      "indicators": [
+        "fillet"
+      ],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -69.0,
+        28.0,
+        -9.0,
+        50.75,
+        34.0,
+        73.0
+      ],
+      "volume": 35967.7573375,
+      "centre": [
+        -9.0405721,
+        31.0,
+        31.9440558
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -69.0,
+      28.0,
+      -9.0,
+      50.75,
+      34.0,
+      73.0
+    ],
+    "volume": 35967.7573375,
+    "centre": [
+      -9.0405721,
+      31.0,
+      31.9440558
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 28111.3999503,
+    "faces": {
+      "Plane": 67,
+      "Cylinder": 66
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -69.0,
+      28.0,
+      -9.0,
+      50.75,
+      34.0,
+      73.0
+    ],
+    "volume": 35967.7573375,
+    "centre": [
+      -9.0405721,
+      31.0,
+      31.9440558
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 28111.3999503,
+    "faces": {
+      "Plane": 67,
+      "Cylinder": 66
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 5158,
+    "facets": 10376,
+    "bounds": [
+      -69.0,
+      28.0,
+      -9.0,
+      50.75,
+      34.0,
+      73.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 35967.8391269,
+    "volume_error_pct": 0.000227
+  }
+}

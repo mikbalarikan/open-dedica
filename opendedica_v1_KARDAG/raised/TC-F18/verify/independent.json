@@ -1,0 +1,240 @@
+{
+  "id": "TC-F18",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "contact_d_trial_mm",
+      "from": 8,
+      "to": 8.125,
+      "observed": {
+        "box": [
+          -118.0625,
+          -33.0,
+          -348.5625,
+          46.0625,
+          -31.0,
+          -308.4375
+        ],
+        "volume": 414.788405,
+        "centre": [
+          -36.0,
+          -32.0,
+          -328.5
+        ],
+        "solids": 4,
+        "valid": true,
+        "area": 618.9919275,
+        "faces": {
+          "Cylinder": 4,
+          "Plane": 8
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0625,
+        "volume_mm3": 12.6645453,
+        "centre_mm": 0.0,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-F18.step": "a0f67ce8ab8869a4d7b9b03d413395d8d232bcd3fe4ad303e138a1006de6e02b",
+    "TC-F18.stl": "35b57b082cdd3b7539def1df739e0de26f4411a8e59464ff02308c20482c7ebd",
+    "features.json": "1b0a83f9ddefae77d846c56b64d5e9584b14a1915f85ce41dfb64936481a6d6b",
+    "params.json": "16d690de7bfbe94c29e575919c824830b67f34ebee89d1c2cd33355f8543b3ef",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "pattern",
+      "detail": "Four independent rear pad landings"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D8 at X-114, transverse -344.5, Y[-33, -31]"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D8 at X-114, transverse -312.5, Y[-33, -31]"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D8 at X42, transverse -344.5, Y[-33, -31]"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D8 at X42, transverse -312.5, Y[-33, -31]"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Locate four pad landings at the Cartesian combinations of both centre pairs.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Measure loaded height, contact area and friction on the intended counter.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": [
+        "bore"
+      ]
+    },
+    {
+      "step": "Measure all reactions while filling, emptying, releasing and locking the handle.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -118.0,
+        -33.0,
+        -348.5,
+        -110.0,
+        -31.0,
+        -340.5
+      ],
+      "volume": 100.5309649,
+      "centre": [
+        -114.0,
+        -32.0,
+        -344.5
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "02": {
+      "box": [
+        -118.0,
+        -33.0,
+        -316.5,
+        -110.0,
+        -31.0,
+        -308.5
+      ],
+      "volume": 100.5309649,
+      "centre": [
+        -114.0,
+        -32.0,
+        -312.5
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "03": {
+      "box": [
+        38.0,
+        -33.0,
+        -348.5,
+        46.0,
+        -31.0,
+        -340.5
+      ],
+      "volume": 100.5309649,
+      "centre": [
+        42.0,
+        -32.0,
+        -344.5
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "04": {
+      "box": [
+        38.0,
+        -33.0,
+        -316.5,
+        46.0,
+        -31.0,
+        -308.5
+      ],
+      "volume": 100.5309649,
+      "centre": [
+        42.0,
+        -32.0,
+        -312.5
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -118.0,
+      -33.0,
+      -348.5,
+      46.0,
+      -31.0,
+      -308.5
+    ],
+    "volume": 402.1238597,
+    "centre": [
+      -36.0,
+      -32.0,
+      -328.5
+    ],
+    "solids": 4,
+    "valid": true,
+    "area": 603.1857895,
+    "faces": {
+      "Cylinder": 4,
+      "Plane": 8
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -118.0,
+      -33.0,
+      -348.5,
+      46.0,
+      -31.0,
+      -308.5
+    ],
+    "volume": 402.1238597,
+    "centre": [
+      -36.0,
+      -32.0,
+      -328.5
+    ],
+    "solids": 4,
+    "valid": true,
+    "area": 603.1857895,
+    "faces": {
+      "Cylinder": 4,
+      "Plane": 8
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 1184,
+    "facets": 2352,
+    "bounds": [
+      -118.0,
+      -33.0,
+      -348.5,
+      46.0,
+      -31.0,
+      -308.5
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 402.0033938,
+    "volume_error_pct": 0.029957
+  }
+}

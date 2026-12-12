@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KARDAG Espresso · White 01 / 03</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:white;color:#202e34;font:16px/1.52 "Segoe UI",sans-serif}header,main,footer{width:min(1360px,92%);margin:auto}
+header,footer,nav,.controls,figcaption{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+header,footer{padding:21px 0;font-size:14px}header img{width:148px}a{color:inherit;text-underline-offset:4px}a:hover{color:#236789}
+section,footer{border-top:1px solid #d8dfe0}section{padding:34px 0}figure,h1,h2,p{margin:0}h1,h2{letter-spacing:-.047em;line-height:1.05;font-weight:550}h1{font-size:clamp(39px,4.4vw,72px);margin:12px 0 20px}h2{font-size:clamp(28px,3vw,45px);margin:8px 0 19px}p{max-width:53ch;color:#43545c}p+p{margin-top:14px}img{display:block;width:100%}small{font:600 13px/1.3 Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:#526977}
+.hero,.two{display:grid;align-items:center;grid-template-columns: .85fr 1.35fr;gap:5%}.hero figure{order:2}.hero figcaption{margin-top:12px;font-size:14px;color:#4e626c}
+.controls{gap:4px;border:1px solid #ccd4d7;border-radius:24px;padding:3px}button{border:none;background:white;color:#21353f;font:inherit;padding:7px 15px;cursor:pointer;border-radius:22px}button[aria-pressed=true]{background:#243945;color:white}
+dl{display:grid;grid-template-columns:repeat(3,1fr);margin:24px 0 0;padding:16px 0;border-block:1px solid #d8dfe0}dt{font-size:13px;color:#526977}dd{margin:0;font-size:clamp(22px,2.3vw,34px);font-weight:500;letter-spacing:-.035em}dd span{font-size:14px}details{padding:15px 0;border-top:1px solid #dde3e5}summary{cursor:pointer;font-weight:600}details p{padding-top:12px}input{accent-color:#324f5f;width:100%;margin:15px 0}label{display:flex;justify-content:space-between;gap:20px;font-weight:500}.meter{padding:24px;background:#f2f5f5}.result{font-size:32px;font-variant-numeric:tabular-nums;line-height:1.2;font-weight:550;letter-spacing:-.035em}.balance{margin:7px 0 20px;font-size:17px}.two{grid-template-columns:1fr 1fr}.drawing{grid-template-columns:1.5fr 1fr}.warn{color:#924222}.links{margin-top:22px;display:flex;gap:16px;flex-wrap:wrap;font-size:15px}.scale{color:#59686f;font-size:13px}
+@media(max-width:810px){.hero,.two{grid-template-columns:1fr;gap:22px}header,nav{gap:12px}section{padding:24px 0}header img{width:119px}.hero figcaption{gap:10px}h1 br{display:none}.drawing figure{order:2}nav{font-size:13px}}
+</style></head>
+<body>
+<header><a href="delivery/index.html"><img src="concept/kardag/wordmark.svg" alt="KARDAG"></a><nav><a href="#volume">Capacity</a><a href="#interface">Rear connection</a><a href="raised/AUDIT.md">Independent review</a></nav></header>
+<main>
+<section class="hero"><div><small>Espresso &nbsp; / &nbsp; White 01 &nbsp; / &nbsp; 03</small>
+<h1>A hidden drawer <br>for spills</h1>
+<p>Raising the base by 17 mm makes room for a second tray beneath the plate. The shallow grip sits behind the front edge. The upper tray and the brewing window stay in place.</p>
+<dl><div><dt>Width</dt><dd>256 <span>mm</span></dd></div><div><dt>Depth</dt><dd>450 <span>mm</span></dd></div><div><dt>Height</dt><dd>283 <span>mm</span></dd></div></dl>
+<p class="scale">Nominal body with rear vessel. The removable handle, service travel and unverified connections need separate space.</p></div>
+<figure><a id="large" href="raised/closed.png"><img id="product" src="raised/closed.png" alt="White KARDAG Espresso with the lower drawer closed" width="1600" height="1200" style="height:auto"></a><figcaption><div class="controls"><button id="shut" aria-pressed="true">Closed</button><button id="out" aria-pressed="false">Drawer open</button></div><span id="caption">Appearance study · portafilter fitted</span></figcaption></figure></section>
+<section class="two" id="volume"><div><small>01 &nbsp; / &nbsp; Static capacity</small><h2>How level is the counter?</h2><p>The drawer has room for 1,137 mL on a level surface with a sealed rear inlet. Tilt reduces the volume that leaves 4 mm clear at the lowest rim. The first litre is reserved for a full tank loss.</p><p>Move the sliders to explore the space left for retained water and fittings. A positive balance still needs a flow test and a check for sloshing.</p><div class="links"><a href="raised/budget.json">Sensitivity table</a><a href="raised/TC-W19/input/INPUT.md">Drawer specification</a></div></div>
+<div class="meter"><small>W19 &nbsp; / &nbsp; Sealed inlet assumed</small><div class="result" id="amount">1,137.4 mL</div><div class="balance" aria-live="polite" id="balance">137.4 mL remaining</div>
+<label for="pitch">Front-to-back tilt <output id="degrees">0.00°</output></label><input id="pitch" type="range" min="0" max="1.5" step=".01" value="0">
+<label for="loss">Residual water and fittings <output id="lossval">0 mL</output></label><input id="loss" type="range" min="0" max="150" value="0">
+<p class="scale">Both tilt directions give the same static limit. No sideways tilt, deflection or motion in this calculation.</p></div></section>
+<section class="two drawing" id="interface"><figure><a href="raised/section.svg"><img src="raised/section.svg" alt="Longitudinal sections through the sealed and open transfer options"></a><figcaption class="scale">X −36 &nbsp; / &nbsp; dimensions in mm &nbsp; / &nbsp; local sections at equal scale, bottom cropped</figcaption></figure>
+<div><small>02 &nbsp; / &nbsp; Decision</small><h2>Keep the rear inlet sealed</h2><p><b>A · Recommended for investigation.</b> A flat channel needs a seal on both sides of the joint before the drawer can separate. A permanently open slot would reduce usable volume below one litre.</p><p><b>B2 · Open drop.</b> A longer drawer could reach beneath a short lip. At 0.5° tilt it could take at most 975 mL, even with a generous allowance for the extension.</p><p class="warn">Neither connection has passed. The drawing shows the space available for the joint. Supplier sections and flow evidence are missing.</p></div></section>
+<section class="two"><div><small>03 &nbsp; / &nbsp; Service</small><h2>Allow 849 mm for removal</h2><p>The lower drawer travels 401 mm before its rear edge clears the machine. Its pull reaches 399 mm beyond the front face. Allow additional hand space. The open view shows a partial stroke of 222 mm.</p>
+<div class="links"><a href="raised/open.png">Open view</a><a href="raised/REVIEW.md">Engineering notes</a><a href="record/MEASUREMENTS.md">Measurements</a></div></div>
+<div><details open><summary>What changed beneath the plate?</summary><p>Four rigid spacers keep the original foot locations. Clearance is 1 mm above the drawer and 2 mm at the left feet. Both base drains open over the same drawer.</p></details><details><summary>Is the rear vessel already one litre?</summary><p>With 4 mm corner radii and 10 mL of example displacement, the rear vessel holds 987.43 mL at the current fill line. Its liner section and gasket still need measurement.</p></details><details><summary>Can these parts be printed?</summary><p>All 53 inputs are on hold. The two views are local appearance studies. The joint, loaded clearances, materials, stability and water paths remain unverified.</p></details></div></section>
+</main>
+<footer><nav><a href="delivery/index.html">D12 catalogue</a><a href="raised/parts_delta.csv">Register</a><a href="README.md">Project record</a><a href="LICENSE.md">Attribution</a></nav><small>Stage 4 &nbsp; / &nbsp; Engineering hold</small></footer>
+<script>
+const el=id=>document.getElementById(id);
+function view(open){
+ const path=el('product').getAttribute('src').replace(/(open|closed)\.png$/,open?'open.png':'closed.png');
+ el('product').src=path;el('large').href=path;
+ el('product').alt=open?'White espresso machine with lower drawer partly extended':'White espresso machine with lower drawer closed';
+ el('out').setAttribute('aria-pressed',String(open));el('shut').setAttribute('aria-pressed',String(!open));
+ el('caption').textContent=open?'222 mm stroke · portafilter removed':'Appearance study · portafilter fitted';
+}
+el('shut').onclick=()=>view(false);el('out').onclick=()=>view(true);
+function report(){
+ const a=Number(el('pitch').value),lost=Number(el('loss').value);
+ const v=1137.36267256-56.969097336*190*Math.tan(a*Math.PI/180)-lost,b=v-1000;
+ el('degrees').textContent=a.toFixed(2)+'°';el('lossval').textContent=lost+' mL';
+ el('amount').textContent=v.toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1})+' mL';
+ el('balance').classList.toggle('warn',b<0);el('balance').textContent=Math.abs(b).toFixed(1)+(b<0?' mL short':' mL remaining');
+}
+el('pitch').oninput=report;el('loss').oninput=report;report();
+</script></body></html>

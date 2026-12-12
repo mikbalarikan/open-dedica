@@ -1,0 +1,57 @@
+{
+  "part": "TC-W19",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "minimum_net_before_residual_ml": 1000,
+    "max_depth_mm": 450,
+    "wet_x_limit_mm": 59,
+    "plate_x_mm": [
+      -120,
+      120
+    ],
+    "plate_z_mm": [
+      -305,
+      100
+    ],
+    "underplate_y_mm": [
+      -33,
+      -6
+    ],
+    "drawer_x_mm": [
+      -99,
+      55
+    ],
+    "drawer_y_mm": [
+      -33,
+      -7
+    ],
+    "drawer_z_mm": [
+      -300,
+      84
+    ],
+    "wall_mm": 2,
+    "floor_mm": 2,
+    "freeboard_mm": 4,
+    "internal_plan_radius_mm": 6,
+    "internal_floor_fillet_mm": 3,
+    "bulk_floor_slope_deg": 0,
+    "high_water_y_mm": -11,
+    "trial_pull_x_mm": [
+      -62,
+      18
+    ],
+    "trial_pull_y_mm": [
+      -29,
+      -11
+    ],
+    "trial_pull_z_mm": [
+      84,
+      98
+    ],
+    "trial_withdrawal_mm": 401,
+    "trial_useful_ceiling_ml": 1137.362673
+  }
+}

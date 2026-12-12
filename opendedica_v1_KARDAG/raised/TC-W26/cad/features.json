@@ -1,0 +1,102 @@
+[
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-94, -68) Y(0, 2) Z(-136, -106) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R3 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-72, -53) Y(0, 2) Z(-128, -114) mm"
+  },
+  {
+    "operation": "union",
+    "detail": "Bypass hard seats on wet side"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-65, -53) Y(0, 2) Z(-215, -120) mm"
+  },
+  {
+    "operation": "union",
+    "detail": "Bypass hard seats on wet side"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-72, -53) Y(0, 2) Z(-218, -208) mm"
+  },
+  {
+    "operation": "union",
+    "detail": "Bypass hard seats on wet side"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-94, -68) Y(0, 2) Z(-244, -207) mm"
+  },
+  {
+    "operation": "union",
+    "detail": "Bypass hard seats on wet side"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-90, -72) Y(0, 2) Z(-249, -236) mm"
+  },
+  {
+    "operation": "union",
+    "detail": "Bypass hard seats on wet side"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-90, 57) Y(0, 6) Z(-249, -246) mm"
+  },
+  {
+    "operation": "union",
+    "detail": "Partial rear upstand"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Round D8 at X-80, transverse -120, Y(-1, 3)"
+  },
+  {
+    "operation": "cut",
+    "detail": "Keep original base drain open"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Round D8 at X-80, transverse -230, Y(-1, 3)"
+  },
+  {
+    "operation": "cut",
+    "detail": "Keep original base drain open"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X[-78, 58.5] Y[0, 164] Z[-19.5, -16.5] mm"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-78, -76) Y[0, 164] Z(-26, -19.5) mm"
+  },
+  {
+    "operation": "union",
+    "detail": "Folded 2 mm return toward rear, no new plate holes"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(56.5, 58.5) Y[0, 164] Z(-26, -19.5) mm"
+  },
+  {
+    "operation": "union",
+    "detail": "Folded 2 mm return toward rear, no new plate holes"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Screen bends and return ends R0.75 on 8 geometrically selected edges"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Washable top and bottom perimeters R0.4 on 32 geometrically selected edges"
+  }
+]

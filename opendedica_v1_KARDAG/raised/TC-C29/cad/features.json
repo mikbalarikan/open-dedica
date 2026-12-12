@@ -1,0 +1,50 @@
+[
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X[-120, 48] Y[30, 230] Z[-350, -307] mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R7 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-116, 44) Y(29, 231) Z(-348, -309) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R5 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "cut",
+    "detail": "Liner slip pocket"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-121, -111) Y(38, 231) Z(-351, -306) mm"
+  },
+  {
+    "operation": "cut",
+    "detail": "Clear left sightline"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-112, 35) Y(40, 231) Z(-351, -306) mm"
+  },
+  {
+    "operation": "cut",
+    "detail": "Open front and rear, retained right spine"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(43, 49) Y(42, 218) Z(-340, -317) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R3 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "cut",
+    "detail": "Service slot through dry spine"
+  }
+]

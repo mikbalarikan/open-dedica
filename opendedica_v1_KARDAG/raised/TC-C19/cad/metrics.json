@@ -1,0 +1,65 @@
+{
+  "part": "TC-C19",
+  "body": [
+    {
+      "label": "TC-C19_L",
+      "bbox": [
+        -128.0,
+        0.0,
+        -305.0,
+        -114.0,
+        215.0,
+        -295.0
+      ],
+      "volume": 18705.0,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "label": "TC-C19_R",
+      "bbox": [
+        114.0,
+        0.0,
+        -305.0,
+        128.0,
+        215.0,
+        -295.0
+      ],
+      "volume": 18705.0,
+      "valid": true,
+      "solids": 1
+    }
+  ],
+  "bed": [
+    {
+      "up": "+Y",
+      "dimensions": [
+        14.0,
+        10.0,
+        215.0
+      ],
+      "spare": [
+        196.0,
+        200.0,
+        30.0
+      ],
+      "file": "TC-C19_L_bed.stl"
+    },
+    {
+      "up": "+Y",
+      "dimensions": [
+        14.0,
+        10.0,
+        215.0
+      ],
+      "spare": [
+        196.0,
+        200.0,
+        30.0
+      ],
+      "file": "TC-C19_R_bed.stl"
+    }
+  ],
+  "source_hash": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "parameters_sha256": "93f3a12c6c0fe1e532b6c77a84c4f0b0bf7f5f9f4d83c414a7b35989a2ac5046"
+}

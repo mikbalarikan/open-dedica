@@ -1,0 +1,184 @@
+{
+  "id": "TC-W18",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "wall_trial_mm",
+      "from": 0.5,
+      "to": 0.625,
+      "observed": {
+        "box": [
+          -60.625,
+          -10.4583333,
+          -310.0,
+          -11.375,
+          -6.375,
+          -300.0
+        ],
+        "volume": 640.625,
+        "centre": [
+          -36.0,
+          -8.4166667,
+          -305.0
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 2184.866788,
+        "faces": {
+          "Plane": 10
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 130.625,
+        "centre_mm": 0.0,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W18.step": "815ef48d24e0be3c5de57f97e5c6a7a78ed69a41712a52fee9c507bc72a37da1",
+    "TC-W18.stl": "a621bfbf9270d5a9d17b08718d244693a45b7b601ece5895375926a24a16d1b4",
+    "features.json": "20637bee76fdc07767467d815246cf5724cb230f703c2a2d1fff4dfc22cacde6",
+    "params.json": "1a3b0c3f9b3ea664b1c01239536277331db23deb2112e069c191a00b9315b414",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "YZ local section [(-9.5, -310), (-10.333333333333334, -300), (-7.333333333333334, -300), (-6.5, -310)], normal interval (-60.5, -11.5)"
+    },
+    {
+      "operation": "extrude",
+      "detail": "YZ local section [(-8.916666666666666, -311), (-9.916666666666666, -299), (-7.916666666666666, -299), (-6.916666666666666, -311)], normal interval (-60, -12)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Option A flush closed duct, seal plane at drawer face"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Survey the local elevations of the loaded dock, pan outlet and drawer wall independently. Reserve a 49 mm outer width at x −36.",
+      "indicators": [
+        "hollow"
+      ],
+      "no_text_evidence": [
+        "hollow"
+      ]
+    },
+    {
+      "step": "Form an openable smooth nonprinted channel with a sealed cover and 48 × 2 clear section. Transition from the pan outlet to the removable butt joint with continuous invert fall.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Continue the section inside the drawer rear wall. Resolve a two-sided leak-tight closure, release motion, venting and tool-free wash access before assigning hardware.",
+      "indicators": [
+        "hollow"
+      ],
+      "no_text_evidence": [
+        "hollow"
+      ]
+    },
+    {
+      "step": "Screen flow with both receivers at their limiting levels and with the lowest available head. Reject a route that depends on an unverified check valve opening pressure.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -60.5,
+        -10.3333333,
+        -310.0,
+        -11.5,
+        -6.5,
+        -300.0
+      ],
+      "volume": 510.0,
+      "centre": [
+        -36.0,
+        -8.4166667,
+        -305.0
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -60.5,
+      -10.3333333,
+      -310.0,
+      -11.5,
+      -6.5,
+      -300.0
+    ],
+    "volume": 510.0,
+    "centre": [
+      -36.0,
+      -8.4166667,
+      -305.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 2148.7244569,
+    "faces": {
+      "Plane": 10
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -60.5,
+      -10.3333333,
+      -310.0,
+      -11.5,
+      -6.5,
+      -300.0
+    ],
+    "volume": 510.0,
+    "centre": [
+      -36.0,
+      -8.4166667,
+      -305.0
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 2148.7244569,
+    "faces": {
+      "Plane": 10
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 16,
+    "facets": 32,
+    "bounds": [
+      -60.5,
+      -10.333333,
+      -310.0,
+      -11.5,
+      -6.5,
+      -300.0
+    ],
+    "bounds_error_mm": 3e-07,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 509.9999976,
+    "volume_error_pct": 0.0
+  }
+}

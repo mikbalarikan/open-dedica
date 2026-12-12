@@ -1,0 +1,241 @@
+{
+  "id": "TC-C34",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "button_d",
+      "from": 15,
+      "to": 15.125,
+      "observed": {
+        "box": [
+          114.920264,
+          110.0,
+          -99.0,
+          126.435264,
+          195.0,
+          -35.0
+        ],
+        "volume": 16165.786673,
+        "centre": [
+          124.4267463,
+          152.5268238,
+          -67.4901091
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 11862.7647997,
+        "faces": {
+          "Plane": 12,
+          "Cylinder": 9
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 26.6176346,
+        "centre_mm": 0.0128357,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C34.step": "785cb12b9bc426cbfc037aef762c43f6b0a2ec39e29f09fbb8e35e95782d0932",
+    "TC-C34.stl": "9feb6e409de5b40551beb5aded020ba012a583d19b7da97bb0f2e266dbe231de",
+    "features.json": "8f2d59696beacac7a1c6019b6ab66952b4c30f330be9b56450679d0e66b002ea",
+    "params.json": "1240eb64823255b95c15f66fa4b1bb6c12c0ee00004219edac5a7a3097873a56",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Dry cartridge face, 3 mm retained wall normal to X"
+    },
+    {
+      "operation": "hole",
+      "detail": "Three measured, staggered through apertures"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Cylindrical board boss at original fixing axis"
+    },
+    {
+      "operation": "cut",
+      "detail": "Individual eccentric collar relief to measured end"
+    },
+    {
+      "operation": "hole",
+      "detail": "Blind insert pocket from board contact face"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Cylindrical board boss at original fixing axis"
+    },
+    {
+      "operation": "cut",
+      "detail": "Individual eccentric collar relief to measured end"
+    },
+    {
+      "operation": "hole",
+      "detail": "Blind insert pocket from board contact face"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Establish the C13 carrier rim in the 64 × 85 YZ zone. Extrude the 3 local wall with closed perimeter land.",
+      "indicators": [
+        "extrusion",
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Drill 3 apertures normal to +X. Form the two Ø11 interior bosses to the board seat x 114.920264.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Cut collar reliefs on their own axes from boss ends to x 118.392164. Drill Ø4 × 6 blind sockets toward +X. Retain access along +X from inside.",
+      "indicators": [
+        "bore",
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Register nonprinted seal and guard without blocking screws, cap travel or OEM light.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        114.920264,
+        110.0,
+        -99.0,
+        126.435264,
+        195.0,
+        -35.0
+      ],
+      "volume": 16192.4043076,
+      "centre": [
+        124.4275822,
+        152.5263076,
+        -67.4772734
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "bed": {
+    "01": {
+      "mesh": {
+        "vertices": 2117,
+        "facets": 4242,
+        "bounds": [
+          0.0,
+          0.0,
+          0.0,
+          64.0,
+          85.0,
+          11.5150003
+        ],
+        "bounds_error_mm": 3e-07,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "winding_errors": 0,
+        "degenerate": 0,
+        "volume": 16192.5368472,
+        "volume_error_pct": 0.000819
+      },
+      "sha256": "5ef8a8ce4d3a19dbd84a234bd2384d7c91288d12f11e3cfb7a2a939ca94705a6",
+      "dimensions": [
+        64.0,
+        85.0,
+        11.515
+      ],
+      "spare": [
+        146.0,
+        125.0,
+        233.485
+      ]
+    }
+  },
+  "nominal": {
+    "box": [
+      114.920264,
+      110.0,
+      -99.0,
+      126.435264,
+      195.0,
+      -35.0
+    ],
+    "volume": 16192.4043076,
+    "centre": [
+      124.4275822,
+      152.5263076,
+      -67.4772734
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 11876.9755978,
+    "faces": {
+      "Plane": 12,
+      "Cylinder": 9
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      114.920264,
+      110.0,
+      -99.0,
+      126.435264,
+      195.0,
+      -35.0
+    ],
+    "volume": 16192.4043076,
+    "centre": [
+      124.4275822,
+      152.5263076,
+      -67.4772734
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 11876.9755978,
+    "faces": {
+      "Plane": 12,
+      "Cylinder": 9
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 2117,
+    "facets": 4242,
+    "bounds": [
+      114.9202652,
+      110.0,
+      -99.0,
+      126.4352646,
+      195.0,
+      -35.0
+    ],
+    "bounds_error_mm": 1.2e-06,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 16192.5367743,
+    "volume_error_pct": 0.000818
+  }
+}

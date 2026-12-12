@@ -1,0 +1,220 @@
+{
+  "id": "TC-C21",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "well_floor_y_trial_mm",
+      "from": 3,
+      "to": 3.125,
+      "observed": {
+        "box": [
+          -73.0,
+          0.0,
+          -13.0,
+          73.0,
+          28.0,
+          83.0
+        ],
+        "volume": 142270.7825837,
+        "centre": [
+          13.9199259,
+          11.3164292,
+          39.5089996
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 52704.9862561,
+        "faces": {
+          "Plane": 24,
+          "Cylinder": 16,
+          "Torus": 4
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 1248.7831853,
+        "centre_mm": 0.1941061,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C21.step": "a1a88f2f422e7cf17c991ebbc335bd0f174d353a94e32b6ae831ab7bfbe62922",
+    "TC-C21.stl": "44f6b0a0d8e508cebc81d46c94f579fd6d4f5a7678b51101f704d673539c85bc",
+    "features.json": "f1e29e77640f1183802e817fcb883b94ffe8b7c743d934e28adee3294b831699",
+    "params.json": "726e97ec4d119b5aa3f1d851b0c0ff753cec07501a73a0d558a61bb34bd4a1a9",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X[-73, 73] Y[0, 28] Z[-13, 83] mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R4 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X[-69, 53] Y(3, 29) Z[-9, 73] mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R4 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Continuous cavity floor R0.85 on 8 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Open washable drip well"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-64, 48) Y(26, 28) Z(-9, -7) mm"
+    },
+    {
+      "operation": "union",
+      "detail": "Integral grid end bearing"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-64, 48) Y(26, 28) Z(71, 73) mm"
+    },
+    {
+      "operation": "union",
+      "detail": "Integral grid end bearing"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-21.5, 21.5) Y(11.5, 20.5) Z(77.2, 84) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R0.6 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Blind dry pull seat"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Lay out the drawer with a dry right land. Form an open well with R4 trial internal corners, no blind cavities.",
+      "indicators": [
+        "fillet",
+        "hollow"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Provide a removable seat for the guide, a perimeter bearing for the carrier and a closed front grip ledge with drip break.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Lift off the grid and guide for hand washing. Check corner access with the actual brush.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -73.0,
+        0.0,
+        -13.0,
+        73.0,
+        28.0,
+        83.0
+      ],
+      "volume": 141021.9993984,
+      "centre": [
+        14.114032,
+        11.3894648,
+        39.5754936
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -73.0,
+      0.0,
+      -13.0,
+      73.0,
+      28.0,
+      83.0
+    ],
+    "volume": 141021.9993984,
+    "centre": [
+      14.114032,
+      11.3894648,
+      39.5754936
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 52755.1278487,
+    "faces": {
+      "Plane": 24,
+      "Cylinder": 16,
+      "Torus": 4
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -73.0,
+      0.0,
+      -13.0,
+      73.0,
+      28.0,
+      83.0
+    ],
+    "volume": 141021.9993984,
+    "centre": [
+      14.114032,
+      11.3894648,
+      39.5754936
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 52755.1278487,
+    "faces": {
+      "Plane": 24,
+      "Cylinder": 16,
+      "Torus": 4
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 6552,
+    "facets": 13100,
+    "bounds": [
+      -73.0,
+      0.0,
+      -13.0,
+      73.0,
+      28.0,
+      83.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 141022.0217731,
+    "volume_error_pct": 1.6e-05
+  }
+}

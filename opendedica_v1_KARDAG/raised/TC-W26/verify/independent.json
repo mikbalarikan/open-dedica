@@ -1,0 +1,312 @@
+{
+  "id": "TC-W26",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "drain_d_mm",
+      "from": 8,
+      "to": 8.125,
+      "observed": {
+        "box": [
+          -94.0,
+          -1e-07,
+          -249.0,
+          58.5,
+          164.0000001,
+          -16.5
+        ],
+        "volume": 79941.2366472,
+        "centre": [
+          -14.5867422,
+          73.3328897,
+          -37.5000967
+        ],
+        "solids": 2,
+        "valid": true,
+        "area": 59914.6694107,
+        "faces": {
+          "Plane": 35,
+          "Cylinder": 30,
+          "Torus": 16
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 6.3322727,
+        "centre_mm": 0.0108908,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W26.step": "1c66bea0d8e57563fd4d27930d5cc267fad3b883984f0f912e79c48784a30411",
+    "TC-W26.stl": "4a0197e4dcafa9e45299411bc4cf33b89927dff64313b48a888026731dc0cd64",
+    "features.json": "23863d30d00228ce827e2169dd20fd19f0fd05d7cbe2950574bee4c19b18a2d3",
+    "params.json": "fe5edd00c79b154cf76aefca99d1501d4ff878bf0d5429b5cdc32a6aed1b112f",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {
+    "return_end_z_mm": [
+      null,
+      -26
+    ],
+    "splash_x_mm": [
+      null,
+      [
+        -78,
+        58.5
+      ]
+    ],
+    "splash_y_mm": [
+      null,
+      [
+        0,
+        164
+      ]
+    ],
+    "splash_z_mm": [
+      null,
+      [
+        -19.5,
+        -16.5
+      ]
+    ]
+  },
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-94, -68) Y(0, 2) Z(-136, -106) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R3 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-72, -53) Y(0, 2) Z(-128, -114) mm"
+    },
+    {
+      "operation": "union",
+      "detail": "Bypass hard seats on wet side"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-65, -53) Y(0, 2) Z(-215, -120) mm"
+    },
+    {
+      "operation": "union",
+      "detail": "Bypass hard seats on wet side"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-72, -53) Y(0, 2) Z(-218, -208) mm"
+    },
+    {
+      "operation": "union",
+      "detail": "Bypass hard seats on wet side"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-94, -68) Y(0, 2) Z(-244, -207) mm"
+    },
+    {
+      "operation": "union",
+      "detail": "Bypass hard seats on wet side"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-90, -72) Y(0, 2) Z(-249, -236) mm"
+    },
+    {
+      "operation": "union",
+      "detail": "Bypass hard seats on wet side"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-90, 57) Y(0, 6) Z(-249, -246) mm"
+    },
+    {
+      "operation": "union",
+      "detail": "Partial rear upstand"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D8 at X-80, transverse -120, Y(-1, 3)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Keep original base drain open"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D8 at X-80, transverse -230, Y(-1, 3)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Keep original base drain open"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X[-78, 58.5] Y[0, 164] Z[-19.5, -16.5] mm"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-78, -76) Y[0, 164] Z(-26, -19.5) mm"
+    },
+    {
+      "operation": "union",
+      "detail": "Folded 2 mm return toward rear, no new plate holes"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(56.5, 58.5) Y[0, 164] Z(-26, -19.5) mm"
+    },
+    {
+      "operation": "union",
+      "detail": "Folded 2 mm return toward rear, no new plate holes"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Screen bends and return ends R0.75 on 8 geometrically selected edges"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Washable top and bottom perimeters R0.4 on 32 geometrically selected edges"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Map wet-side contacts and all hardware, carrier seats and windows on the unchanged base.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Develop a lift-out shield with raised edge wholly on the wet side, keeping mount seating planes unchanged.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Channel leakage to both open drains through cleanable nonprinted interfaces. Test bypass around ends and every penetration.",
+      "indicators": [
+        "fillet"
+      ],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -94.0,
+        0.0,
+        -249.0,
+        57.0,
+        6.0,
+        -106.0
+      ],
+      "volume": 8625.4867379,
+      "centre": [
+        -54.6286258,
+        1.6135306,
+        -196.5537253
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "02": {
+      "box": [
+        -78.0000001,
+        -1e-07,
+        -26.0,
+        58.5,
+        164.0000001,
+        -16.5
+      ],
+      "volume": 71322.082182,
+      "centre": [
+        -9.75,
+        82.0,
+        -18.2768178
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -94.0,
+      -1e-07,
+      -249.0,
+      58.5,
+      164.0000001,
+      -16.5
+    ],
+    "volume": 79947.5689199,
+    "centre": [
+      -14.5919232,
+      73.3271606,
+      -37.5109875
+    ],
+    "solids": 2,
+    "valid": true,
+    "area": 59919.4308871,
+    "faces": {
+      "Plane": 35,
+      "Cylinder": 30,
+      "Torus": 16
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -94.0,
+      -1e-07,
+      -249.0,
+      58.5,
+      164.0000001,
+      -16.5
+    ],
+    "volume": 79947.5689211,
+    "centre": [
+      -14.5919232,
+      73.3271606,
+      -37.5109875
+    ],
+    "solids": 2,
+    "valid": true,
+    "area": 59919.4308889,
+    "faces": {
+      "Plane": 35,
+      "Cylinder": 30,
+      "SurfaceOfRevolution": 12,
+      "Torus": 4
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 1.2e-06,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 19718,
+    "facets": 39436,
+    "bounds": [
+      -94.0,
+      -0.0,
+      -249.0,
+      58.5,
+      164.0,
+      -16.5
+    ],
+    "bounds_error_mm": 1e-07,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 79947.5023062,
+    "volume_error_pct": 8.3e-05
+  }
+}

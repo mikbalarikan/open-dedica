@@ -1,0 +1,245 @@
+{
+  "id": "TC-C17",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "d",
+      "from": 3.4,
+      "to": 3.525,
+      "observed": {
+        "box": [
+          -128.0,
+          0.0,
+          72.0,
+          -57.5,
+          215.0,
+          100.0
+        ],
+        "volume": 61622.5812825,
+        "centre": [
+          -94.9228259,
+          103.1794089,
+          92.0034773
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 42463.1010038,
+        "faces": {
+          "Plane": 24,
+          "Cylinder": 3
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 5.4388822,
+        "centre_mm": 0.0089294,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C17.step": "8e025f03e9c46d1114df08430202909c9dc4e411ac20e0c3634e475719510f77",
+    "TC-C17.stl": "e667f1043b2c70a6361cdfe95a277b9b40676b8d98303d76ec573ea5aae68c7d",
+    "features.json": "d2942c80c8cc9a10b5a74160f07b3bdcba1b73de9e586cb6e750d67fdd75063e",
+    "params.json": "59e7362b28c4b96e5c8ba01779fe41b7a7c26d6d0f034b98e94462809512cc1c",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {
+    "wipe_radius": [
+      null,
+      0.8
+    ]
+  },
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "3 mm reveal with full-height angular shoulder and stepped return"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Lower, upper and horizontal slot ribs"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Foot flange with two triangular gussets"
+    },
+    {
+      "operation": "hole",
+      "detail": "Two vertical openings to plate heat sets"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Round external vertical shoulder edge, preserve crest and seam lands"
+    },
+    {
+      "operation": "mirror",
+      "detail": "Left pier to negative X"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Extrude the original 3 local front web to seat y 215. Shape the outer dry shoulder from |x| 116 to 128 with a 60° direction change in plan.",
+      "indicators": [
+        "extrusion"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Form Y step at 50 and return ribs at x −78…−75 below and −60.5…−57.5 above. Bridge step with rib at y 50…53. Delete all original button bores and bosses.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Add 4 flange and two 4 gussets at |x| 76…80 and 100…104 with 16 run and 30 rise. Drill two M3 clearances from above.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Register header end, round exposed dry edges after preserving aperture and anchor lands. Keep detachable side closure clear of driver sweep.",
+      "indicators": [
+        "extrusion",
+        "fillet",
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Beyond the local 94…97 interface web, transition to a shoulder starting at |x| 116 and z 100. Offset inward by 3 perpendicular to the sloped face. Close the side seam with a removable dry return and preserve tool access.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -128.0,
+        0.0,
+        72.0,
+        -57.5,
+        215.0,
+        100.0
+      ],
+      "volume": 61628.0201647,
+      "centre": [
+        -94.9223914,
+        103.1704795,
+        92.0021532
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "bed": {
+    "01": {
+      "mesh": {
+        "vertices": 662,
+        "facets": 1328,
+        "bounds": [
+          0.0,
+          0.0,
+          0.0,
+          70.5,
+          28.0,
+          215.0
+        ],
+        "bounds_error_mm": 0.0,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "winding_errors": 0,
+        "degenerate": 0,
+        "volume": 61628.0318339,
+        "volume_error_pct": 1.9e-05
+      },
+      "sha256": "3dd3739682f603ad16e674b861ef1f066318c48c2a6936d1887e6fa67d0b3510",
+      "dimensions": [
+        70.5,
+        28.0,
+        215.0
+      ],
+      "spare": [
+        139.5,
+        182.0,
+        30.0
+      ]
+    }
+  },
+  "nominal": {
+    "box": [
+      -128.0,
+      0.0,
+      72.0,
+      -57.5,
+      215.0,
+      100.0
+    ],
+    "volume": 61628.0201647,
+    "centre": [
+      -94.9223914,
+      103.1704795,
+      92.0021532
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 42462.6788523,
+    "faces": {
+      "Plane": 24,
+      "Cylinder": 3
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -128.0,
+      0.0,
+      72.0,
+      -57.5,
+      215.0,
+      100.0
+    ],
+    "volume": 61628.0201647,
+    "centre": [
+      -94.9223914,
+      103.1704795,
+      92.0021532
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 42462.6788523,
+    "faces": {
+      "Plane": 24,
+      "Cylinder": 3
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 662,
+    "facets": 1328,
+    "bounds": [
+      -128.0,
+      0.0,
+      72.0,
+      -57.5,
+      215.0,
+      100.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 61628.0336459,
+    "volume_error_pct": 2.2e-05
+  }
+}

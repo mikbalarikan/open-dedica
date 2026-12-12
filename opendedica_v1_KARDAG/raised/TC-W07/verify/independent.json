@@ -1,0 +1,204 @@
+{
+  "id": "TC-W07",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "scan_pitch_trial_mm",
+      "from": 38.97,
+      "to": 39.095,
+      "observed": {
+        "box": [
+          -63.5475,
+          15.0,
+          -336.5,
+          -8.4525,
+          16.5,
+          -320.5
+        ],
+        "volume": 318.0862562,
+        "centre": [
+          -36.0,
+          15.75,
+          -328.5
+        ],
+        "solids": 2,
+        "valid": true,
+        "area": 678.5840132,
+        "faces": {
+          "Cylinder": 4,
+          "Plane": 4
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0625,
+        "volume_mm3": 0.0,
+        "centre_mm": 0.0,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W07.step": "e14ebb2460ba1eccf025b4ddc5d16760a2b8053c5b0fcef2de7c74277e104cc9",
+    "TC-W07.stl": "5a80c2665928cb10abe616425b0e08ba1efa8b3abcce12eb38307f3da6c55c83",
+    "features.json": "8084c4e8ec0185f39b59345d27be8f0b013fb37357efdfb7d342388639f5e4d5",
+    "params.json": "a02b6ab494f027ac08a390f3d46d25f9d819fb729c162429ef8329d30dc3a951",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Round D16 at X-55.485, transverse -328.5, Y(15, 16.5)"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D11 at X-55.485, transverse -328.5, Y(14, 17)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Nominal seal land, no squeeze model"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D16 at X-16.515, transverse -328.5, Y(15, 16.5)"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Round D11 at X-16.515, transverse -328.5, Y(14, 17)"
+    },
+    {
+      "operation": "cut",
+      "detail": "Nominal seal land, no squeeze model"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Measure free profile, hardness, seating depth and seal land on both cups.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Map installed squeeze at nominal and limiting stack heights, including gland fill and potential extrusion.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Specify tool-free cleaning access, correct refit and replacement inspection.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -63.485,
+        15.0,
+        -336.5,
+        -47.485,
+        16.5,
+        -320.5
+      ],
+      "volume": 159.0431281,
+      "centre": [
+        -55.485,
+        15.75,
+        -328.5
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "02": {
+      "box": [
+        -24.515,
+        15.0,
+        -336.5,
+        -8.515,
+        16.5,
+        -320.5
+      ],
+      "volume": 159.0431281,
+      "centre": [
+        -16.515,
+        15.75,
+        -328.5
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -63.485,
+      15.0,
+      -336.5,
+      -8.515,
+      16.5,
+      -320.5
+    ],
+    "volume": 318.0862562,
+    "centre": [
+      -36.0,
+      15.75,
+      -328.5
+    ],
+    "solids": 2,
+    "valid": true,
+    "area": 678.5840132,
+    "faces": {
+      "Cylinder": 4,
+      "Plane": 4
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -63.485,
+      15.0,
+      -336.5,
+      -8.515,
+      16.5,
+      -320.5
+    ],
+    "volume": 318.0862562,
+    "centre": [
+      -36.0,
+      15.75,
+      -328.5
+    ],
+    "solids": 2,
+    "valid": true,
+    "area": 678.5840132,
+    "faces": {
+      "Cylinder": 4,
+      "Plane": 4
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 1184,
+    "facets": 2368,
+    "bounds": [
+      -63.4850006,
+      15.0,
+      -336.5,
+      -8.5150003,
+      16.5,
+      -320.5
+    ],
+    "bounds_error_mm": 6e-07,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 317.9905459,
+    "volume_error_pct": 0.030089
+  }
+}

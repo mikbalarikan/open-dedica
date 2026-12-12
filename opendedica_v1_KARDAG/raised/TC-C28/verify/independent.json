@@ -1,0 +1,218 @@
+{
+  "id": "TC-C28",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "symbol_w",
+      "from": 23,
+      "to": 23.125,
+      "observed": {
+        "box": [
+          -54.0,
+          218.5,
+          97.0,
+          54.0,
+          246.5,
+          99.8
+        ],
+        "volume": 6165.7962041,
+        "centre": [
+          -0.0,
+          232.4362235,
+          98.0267467
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 6700.1461638,
+        "faces": {
+          "Plane": 33,
+          "Cylinder": 3
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.0,
+        "volume_mm3": 1.2700306,
+        "centre_mm": 0.0010157,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C28.step": "3b4067c9d7cf350aafaf34f5e10536187a35b827a7c84777db5bbef38d83c47f",
+    "TC-C28.stl": "8082007016a1df52333ebea92a7ecdf239b2430369f0a9451b7a299e99bb9e1a",
+    "features.json": "e2c5a9d29e045592da86ea1b5f63fb6278cc7f9f39388059afadc919a18d5fa7",
+    "params.json": "1e91f3204837b2d557324a514e82744da3a0acf535ebe3dc8c5f0bb5d7f542e7",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "KARDAG removable plaque from local centre"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Original optical SVG island, exact arc and straight segments"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Original optical SVG island, exact arc and straight segments"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Original optical SVG island, exact arc and straight segments"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Sketch centred removable blank. Extrude body in +Z from backing at 97.",
+      "indicators": [
+        "extrusion"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Register two lateral retention regions without breaching backing. Import all three owner optical-cut islands preserving arcs and horizontal base.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": [
+        "bore"
+      ]
+    },
+    {
+      "step": "Scale uniformly by 23/14 on original viewBox. Raise same-colour relief by 0.8, maintaining original negative spaces.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -54.0,
+        218.5,
+        97.0,
+        54.0,
+        246.5,
+        99.8
+      ],
+      "volume": 6164.5261735,
+      "centre": [
+        -0.0,
+        232.4372392,
+        98.0264638
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "bed": {
+    "01": {
+      "mesh": {
+        "vertices": 356,
+        "facets": 708,
+        "bounds": [
+          0.0,
+          0.0,
+          0.0,
+          108.0,
+          28.0,
+          2.8
+        ],
+        "bounds_error_mm": 0.0,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "winding_errors": 0,
+        "degenerate": 0,
+        "volume": 6164.5258597,
+        "volume_error_pct": 5e-06
+      },
+      "sha256": "38153411025d717fe2149ce2f6b76d144225c1a8d4b12238b5e5a5bc12f9d599",
+      "dimensions": [
+        108.0,
+        28.0,
+        2.8
+      ],
+      "spare": [
+        102.0,
+        182.0,
+        242.2
+      ]
+    }
+  },
+  "nominal": {
+    "box": [
+      -54.0,
+      218.5,
+      97.0,
+      54.0,
+      246.5,
+      99.8
+    ],
+    "volume": 6164.5261735,
+    "centre": [
+      -0.0,
+      232.4372392,
+      98.0264638
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 6699.5615899,
+    "faces": {
+      "Plane": 33,
+      "Cylinder": 3
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -54.0,
+      218.5,
+      97.0,
+      54.0,
+      246.5,
+      99.8
+    ],
+    "volume": 6164.5261735,
+    "centre": [
+      0.0,
+      232.4372392,
+      98.0264638
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 6699.5615899,
+    "faces": {
+      "Plane": 33,
+      "Cylinder": 3
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 356,
+    "facets": 708,
+    "bounds": [
+      -54.0,
+      218.5,
+      97.0,
+      54.0,
+      246.5,
+      99.8000031
+    ],
+    "bounds_error_mm": 3.1e-06,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 6164.5263303,
+    "volume_error_pct": 3e-06
+  }
+}

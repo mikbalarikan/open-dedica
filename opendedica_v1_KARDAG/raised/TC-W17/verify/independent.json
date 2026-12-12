@@ -1,0 +1,182 @@
+{
+  "id": "TC-W17",
+  "family": "water",
+  "findings": [],
+  "changes": [
+    {
+      "key": "catch_trial_XZY_mm",
+      "from": 2,
+      "to": 2.125,
+      "observed": {
+        "box": [
+          -102.0,
+          -10.125,
+          -348.0,
+          30.0,
+          -6.0,
+          -309.0
+        ],
+        "volume": 11643.3937829,
+        "centre": [
+          -36.0,
+          -8.878721,
+          -328.5
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 12310.225636,
+        "faces": {
+          "Plane": 11,
+          "Cylinder": 8
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 81.7831853,
+        "centre_mm": 0.1050789,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-W17.step": "225dd0873240ad9f98f550b788c98aff675098dc40ad00fd8b8191787a72a453",
+    "TC-W17.stl": "d1f5ab1aa6680781bd376fecc15c394ad619b46b8eebe1dc845cdecf900f3777",
+    "features.json": "a1963313b9c8f25d911795d6190f2d6aa10592add8930df7593b11f819ada55b",
+    "params.json": "32ddd0c86844cb4c35880a60a75bd943e45b883436671f4c30612d8ebbbc37db",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "58fedae94024447535a1d782c63fb2ffa25c7a28473830d848cb04036c5d9913",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-102.0, 30.0) Y(-10, -6) Z(-348.0, -309.0) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R5 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "extrude",
+      "detail": "Rectangular section X(-100.0, 28.0) Y(-8, -5) Z(-346.0, -311.0) mm"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Parallel corners R3 on 4 geometrically selected edges"
+    },
+    {
+      "operation": "cut",
+      "detail": "Loose catch shoe, off machine"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Size an open washable shoe from both measured valve footprints and the drip spread.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Slide into place after positive upward release and before leaving the protected collar area.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Carry level toward −X. Remove and empty at the sink, then clean separately.",
+      "indicators": [],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -102.0,
+        -10.0,
+        -348.0,
+        30.0,
+        -6.0,
+        -309.0
+      ],
+      "volume": 11561.6105976,
+      "centre": [
+        -36.0,
+        -8.7736421,
+        -328.5
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -102.0,
+      -10.0,
+      -348.0,
+      30.0,
+      -6.0,
+      -309.0
+    ],
+    "volume": 11561.6105976,
+    "centre": [
+      -36.0,
+      -8.7736421,
+      -328.5
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 12228.4424507,
+    "faces": {
+      "Plane": 11,
+      "Cylinder": 8
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -102.0,
+      -10.0,
+      -348.0,
+      30.0,
+      -6.0,
+      -309.0
+    ],
+    "volume": 11561.6105976,
+    "centre": [
+      -36.0,
+      -8.7736421,
+      -328.5
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 12228.4424507,
+    "faces": {
+      "Plane": 11,
+      "Cylinder": 8
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 608,
+    "facets": 1212,
+    "bounds": [
+      -102.0,
+      -10.0,
+      -348.0,
+      30.0,
+      -6.0,
+      -309.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 11561.5331983,
+    "volume_error_pct": 0.000669
+  }
+}

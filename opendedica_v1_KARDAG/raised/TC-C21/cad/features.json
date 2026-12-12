@@ -1,0 +1,54 @@
+[
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X[-73, 73] Y[0, 28] Z[-13, 83] mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R4 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X[-69, 53] Y(3, 29) Z[-9, 73] mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R4 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Continuous cavity floor R0.85 on 8 geometrically selected edges"
+  },
+  {
+    "operation": "cut",
+    "detail": "Open washable drip well"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-64, 48) Y(26, 28) Z(-9, -7) mm"
+  },
+  {
+    "operation": "union",
+    "detail": "Integral grid end bearing"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-64, 48) Y(26, 28) Z(71, 73) mm"
+  },
+  {
+    "operation": "union",
+    "detail": "Integral grid end bearing"
+  },
+  {
+    "operation": "extrude",
+    "detail": "Rectangular section X(-21.5, 21.5) Y(11.5, 20.5) Z(77.2, 84) mm"
+  },
+  {
+    "operation": "fillet",
+    "detail": "Parallel corners R0.6 on 4 geometrically selected edges"
+  },
+  {
+    "operation": "cut",
+    "detail": "Blind dry pull seat"
+  }
+]

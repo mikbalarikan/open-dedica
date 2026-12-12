@@ -1,0 +1,192 @@
+{
+  "id": "TC-F17",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "carrier_x[1]",
+      "from": 54,
+      "to": 54.125,
+      "observed": {
+        "box": [
+          -57.125,
+          228.5,
+          95.3,
+          57.125,
+          236.5,
+          99.55
+        ],
+        "volume": 124.8361056,
+        "centre": [
+          -0.0,
+          232.5,
+          98.2900059
+        ],
+        "solids": 2,
+        "valid": true,
+        "area": 272.190264,
+        "faces": {
+          "Plane": 18,
+          "Cylinder": 2
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 0.0,
+        "centre_mm": 0.0,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-F17.step": "988db776a693e56cde1bc887cf8355e6d706d0f95d81c35f7bcb20fcda7bda45",
+    "TC-F17.stl": "860e74218442f6bd7516444de15203a0ef89ef728cca65a8ee01139a6b052a26",
+    "features.json": "6388dcbef5141aaa671efa189170a2cae453462e757182c4453134da58277e58",
+    "params.json": "8ead804a24d15742551be978ed7dcf6478bf816c0c5d89d2567f2f68481c51f9",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {},
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "Removable edge latch and stem purchasing proxy"
+    },
+    {
+      "operation": "mirror",
+      "detail": "Complementary edge retention"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Select a documented insulating retainer family with a reversible release and no through-fastening into the chamber.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Study opposed lateral access at carrier ends, then prove insertion and tool withdrawal after lintel removal.",
+      "indicators": [],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Measure supplier retention profile and define matched seats before drilling or cutting.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": [
+        "bore"
+      ]
+    }
+  ],
+  "occurrences": {
+    "L": {
+      "box": [
+        -57.0,
+        228.5,
+        95.3,
+        -52.5,
+        236.5,
+        99.55
+      ],
+      "volume": 62.4180528,
+      "centre": [
+        -55.4616219,
+        232.5,
+        98.2900059
+      ],
+      "solids": 1,
+      "valid": true
+    },
+    "R": {
+      "box": [
+        52.5,
+        228.5,
+        95.3,
+        57.0,
+        236.5,
+        99.55
+      ],
+      "volume": 62.4180528,
+      "centre": [
+        55.4616219,
+        232.5,
+        98.2900059
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "nominal": {
+    "box": [
+      -57.0,
+      228.5,
+      95.3,
+      57.0,
+      236.5,
+      99.55
+    ],
+    "volume": 124.8361056,
+    "centre": [
+      -0.0,
+      232.5,
+      98.2900059
+    ],
+    "solids": 2,
+    "valid": true,
+    "area": 272.190264,
+    "faces": {
+      "Plane": 18,
+      "Cylinder": 2
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -57.0,
+      228.5,
+      95.3,
+      57.0,
+      236.5,
+      99.55
+    ],
+    "volume": 124.8361056,
+    "centre": [
+      0.0,
+      232.5,
+      98.2900059
+    ],
+    "solids": 2,
+    "valid": true,
+    "area": 272.190264,
+    "faces": {
+      "Plane": 18,
+      "Cylinder": 2
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 616,
+    "facets": 1224,
+    "bounds": [
+      -57.0,
+      228.5,
+      95.3000031,
+      57.0,
+      236.5,
+      99.5500031
+    ],
+    "bounds_error_mm": 3.1e-06,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 124.8341727,
+    "volume_error_pct": 0.001548
+  }
+}

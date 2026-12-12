@@ -8,6 +8,18 @@ The only part of a Dedica you cannot buy as a spare is the group-head housing, w
 
 > ⚠️ **Safety:** this machine runs on mains voltage (230 V / 120 V), heats water to ~125 °C and pressurizes it to 15 bar. Keep the wet side separated from the electric side, keep the 192 °C thermal cutoff (TCO) in circuit, test behind an RCD/GFCI, and never print load-bearing or heat-adjacent parts in PLA.
 
+## KARDAG Espresso · White 01
+
+[Open Dedica v1 · KARDAG](opendedica_v1_KARDAG/) pairs a compact white enclosure with a removable rear tank and a front-access spill drawer. The body measures **256 × 450 × 283 mm** before the portafilter.
+
+| Assembled view | Exploded assembly · 16 s |
+|---|---|
+| [![White KARDAG Espresso](opendedica_v1_KARDAG/delivery/hero.png)](opendedica_v1_KARDAG/delivery/hero.png) | [![KARDAG assembly animation](opendedica_v1_KARDAG/animation/assembly.gif)](opendedica_v1_KARDAG/animation/KARDAG-D12-Assembly.mp4) |
+
+[1080p film](opendedica_v1_KARDAG/animation/KARDAG-D12-Assembly.mp4) · [Silent film](opendedica_v1_KARDAG/animation/KARDAG-D12-Assembly-Silent.mp4) · [Internal view](opendedica_v1_KARDAG/delivery/inside.png) · [Assembly STEP](opendedica_v1_KARDAG/assembly/KARDAG.step) · [BOM](opendedica_v1_KARDAG/delivery/bom.csv)
+
+**Design review only.** Fabrication and powered operation remain on hold. See the [D12 report and open tests](opendedica_v1_KARDAG/delivery/REPORT.md).
+
 ## How it works
 
 [![Water path schematic](docs/img/water_flow.svg)](docs/WATER_FLOW.md)

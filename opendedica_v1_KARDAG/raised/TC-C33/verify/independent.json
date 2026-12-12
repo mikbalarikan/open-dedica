@@ -1,0 +1,216 @@
+{
+  "id": "TC-C33",
+  "family": "enclosure",
+  "findings": [],
+  "changes": [
+    {
+      "key": "x[1]",
+      "from": 75,
+      "to": 75.125,
+      "observed": {
+        "box": [
+          -57.5,
+          188.0,
+          84.0,
+          75.125,
+          215.0,
+          97.0
+        ],
+        "volume": 14703.1595961,
+        "centre": [
+          8.8125,
+          198.2692422,
+          93.7394299
+        ],
+        "solids": 1,
+        "valid": true,
+        "area": 10786.1867999,
+        "faces": {
+          "Plane": 8,
+          "Cylinder": 1
+        }
+      },
+      "delta": {
+        "bounds_mm": 0.125,
+        "volume_mm3": 13.8578318,
+        "centre_mm": 0.0625,
+        "solids": 0
+      },
+      "different": true
+    }
+  ],
+  "hashes": {
+    "TC-C33.step": "3e42666c2de7656879a30220130c1171d7a1c3b5c4af7156e12f2073415bbcd5",
+    "TC-C33.stl": "35ee999b2cbe3e6691eaa85dc2b4be67a2874347e508c88988c332988967df8e",
+    "features.json": "8982f27badec82664b7838de82a6fd1044c72fb3e4b49c1af8a57fd68df3183d",
+    "params.json": "78c94068695957119f3e9792759c8cac965aba9a9839097a34885dafab5ce994",
+    "build.py": "d933d4133e18e7171c4b1bdb968e3a7f61acaa96b4395b083ca808a7aa0b61d5"
+  },
+  "generator_sha256": "f25ffc005b5e059a8a96965cd278cfb2338b2671268bc06ab1e934248c2931d2",
+  "different_inputs": {
+    "wipe_radius": [
+      null,
+      0.8
+    ]
+  },
+  "features": [
+    {
+      "operation": "extrude",
+      "detail": "L-section header with single shared return across the reveal"
+    },
+    {
+      "operation": "fillet",
+      "detail": "Round lower front wipe edge across aperture, leave warning face flat"
+    }
+  ],
+  "plan_comparison": [
+    {
+      "step": "Sketch 132.5 × 27 bridge and extrude 3 web. Return the lower 3 rim toward z 84.",
+      "indicators": [
+        "extrusion"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Register ends on the two dry pier shoulders without extending into their ribs. Blend the wipe surface outside the aperture.",
+      "indicators": [
+        "fillet",
+        "bore"
+      ],
+      "no_text_evidence": []
+    },
+    {
+      "step": "Reserve a flush warning field with no relief or hole.",
+      "indicators": [
+        "bore"
+      ],
+      "no_text_evidence": []
+    }
+  ],
+  "occurrences": {
+    "01": {
+      "box": [
+        -57.5,
+        188.0,
+        84.0,
+        75.0,
+        215.0,
+        97.0
+      ],
+      "volume": 14689.3017643,
+      "centre": [
+        8.75,
+        198.2692422,
+        93.7394299
+      ],
+      "solids": 1,
+      "valid": true
+    }
+  },
+  "bed": {
+    "01": {
+      "mesh": {
+        "vertices": 86,
+        "facets": 168,
+        "bounds": [
+          0.0,
+          0.0,
+          0.0,
+          132.5,
+          27.0,
+          13.0
+        ],
+        "bounds_error_mm": 0.0,
+        "open_edges": 0,
+        "nonmanifold": 0,
+        "winding_errors": 0,
+        "degenerate": 0,
+        "volume": 14689.2817628,
+        "volume_error_pct": 0.000136
+      },
+      "sha256": "cae01a94e11533766fd7d8c4613b4766c11805a0c69e0fc22ed5efd865b5fffc",
+      "dimensions": [
+        132.5,
+        27.0,
+        13.0
+      ],
+      "spare": [
+        77.5,
+        183.0,
+        232.0
+      ]
+    }
+  },
+  "nominal": {
+    "box": [
+      -57.5,
+      188.0,
+      84.0,
+      75.0,
+      215.0,
+      97.0
+    ],
+    "volume": 14689.3017643,
+    "centre": [
+      8.75,
+      198.2692422,
+      93.7394299
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 10776.2297203,
+    "faces": {
+      "Plane": 8,
+      "Cylinder": 1
+    }
+  },
+  "log_replay": true,
+  "step": {
+    "box": [
+      -57.5,
+      188.0,
+      84.0,
+      75.0,
+      215.0,
+      97.0
+    ],
+    "volume": 14689.3017643,
+    "centre": [
+      8.75,
+      198.2692422,
+      93.7394299
+    ],
+    "solids": 1,
+    "valid": true,
+    "area": 10776.2297203,
+    "faces": {
+      "Plane": 8,
+      "Cylinder": 1
+    }
+  },
+  "step_vs_replay": {
+    "bounds_mm": 0.0,
+    "volume_mm3": 0.0,
+    "centre_mm": 0.0,
+    "solids": 0
+  },
+  "stl": {
+    "vertices": 86,
+    "facets": 168,
+    "bounds": [
+      -57.5,
+      188.0,
+      84.0,
+      75.0,
+      215.0,
+      97.0
+    ],
+    "bounds_error_mm": 0.0,
+    "open_edges": 0,
+    "nonmanifold": 0,
+    "winding_errors": 0,
+    "degenerate": 0,
+    "volume": 14689.2817661,
+    "volume_error_pct": 0.000136
+  }
+}

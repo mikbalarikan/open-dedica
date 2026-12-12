@@ -1,0 +1,31 @@
+{
+  "part": "TC-W01",
+  "unit": "mm unless named otherwise",
+  "frame": "X right, Y up, Z forward, C01 upper face at Y=0",
+  "approval": "HOLD",
+  "skeleton_sha256": "7b6cf580a77c8ad2c9a1e0c0ac3c34648e2b48f2f093059e9c20202cc0df9e90",
+  "parameters": {
+    "module_x_mm": [
+      -120,
+      48
+    ],
+    "module_y_mm": [
+      -33,
+      240
+    ],
+    "module_z_mm": [
+      -350,
+      -307
+    ],
+    "moving_bottom_y_trial_mm": -2,
+    "MAX_target_ml": 1000,
+    "MIN_y_trial_mm": 40,
+    "MAX_y_trial_mm": 218.54,
+    "counter_y_mm": -33,
+    "water_center_trial_mm": [
+      -36,
+      124.27,
+      -328.5
+    ]
+  }
+}
