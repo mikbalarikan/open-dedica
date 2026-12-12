@@ -4,21 +4,34 @@ All work is coordinated through **GitHub issues and pull requests** — no one i
 
 ## Workflow
 
-1. **Find an issue.** Filter by phase label (`phase: scan`, `phase: step`, …). Scan requests follow the priority order: pump → thermoblock → group head → portafilter → water tank → valves → flowmeter → PCB → drip tray.
-2. **Claim it.** Comment *"I'm taking this"* on the issue so nobody duplicates the work. A maintainer will assign you. If there is no progress for 14 days the issue goes back to the pool.
-3. **Work on a branch / fork.** One part = one PR.
-4. **Open a PR** that references the issue (`Closes #N`) and fill in the PR checklist.
-5. **Review.** A maintainer checks against the issue's acceptance criteria; downstream issues (e.g. STEP rebuild) are opened as soon as a scan is merged — parts are released one at a time, not in batches.
+1. **Find the active issue.** Check the [open list](https://github.com/mikbalarikan/open-dedica/issues), donor tracker [#10](https://github.com/mikbalarikan/open-dedica/issues/10) or DIY comparison [#57](https://github.com/mikbalarikan/open-dedica/issues/57). Search by OD number before creating a new request.
+2. **Claim one deliverable.** Comment on the issue with your scope. A maintainer can assign it. After 14 days without progress the task returns to the pool.
+3. **Use a branch or fork.** Submit one part per PR. Keep shared tooling and documentation changes separate from part geometry.
+4. **Link the evidence.** Use `Refs #N` for partial work. Use `Closes #N` only when all acceptance criteria are met. A merged model can still have open physical checks.
+5. **Review the record.** Link the PR and remaining measurements on the active issue. Reuse it for follow-up work on the same part. When consolidating issues, move every unfinished check, link both records and update any base BOM issue references.
+
+## DIY concepts
+
+Start with the [comparison brief](variants/README.md). Choose a [sheet-metal frame](variants/sheet-metal/README.md) or [plastic enclosure](variants/plastic-panels/README.md), or [propose another process](https://github.com/mikbalarikan/open-dedica/issues/new?template=design.yml). Keep experiment files, local part IDs, costs and the variant BOM in that design's directory. Reuse existing OD numbers for unchanged references. Follow the base numbering rules when a new shared part is accepted.
 
 ## Naming
 
-Every part has a project part number `OD-Xnn` — see [docs/PART_NUMBERING.md](docs/PART_NUMBERING.md) and [docs/BOM.md](docs/BOM.md). Files and folders are named:
+Every part in the base BOM has a project part number `OD-Xnn` — see [docs/PART_NUMBERING.md](docs/PART_NUMBERING.md) and [docs/BOM.md](docs/BOM.md). Files and folders are named:
 
 ```
 <part_no>_<short_name>          e.g.  OD-H01_ulka_ep5_pump
 ```
 
-A part that is missing from the BOM gets a number first: add it to `docs/bom.csv`, run `python tools/build_bom.py`, commit both.
+A part that is missing from the BOM gets a number first: add it to `docs/bom.csv`, run both generators and commit the CSV and changed outputs together. Edit the CSV as the source of truth.
+
+```sh
+python tools/build_bom.py
+python tools/build_progress.py
+python tools/build_bom.py --check
+python tools/build_progress.py --check
+```
+
+Use Python 3.12 from the repository root. Include the changed issue links in your review. A change to an issue reference alone must preserve the part's status.
 
 ## Phase 1 — scan deliverables (`scans/<part>/`)
 
