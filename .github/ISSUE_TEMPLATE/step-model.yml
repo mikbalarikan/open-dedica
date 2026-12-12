@@ -1,5 +1,5 @@
 name: STEP model (mesh → CAD)
-description: Rebuild a merged scan as a clean parametric STEP (phase 2)
+description: Start a STEP rebuild only if no active donor issue already tracks it.
 title: "[STEP] OD-Xnn <part name>"
 labels: ["phase: step", "help wanted"]
 body:
@@ -14,7 +14,7 @@ body:
     id: scan
     attributes:
       label: Source scan issue / folder
-      placeholder: "#12 — scans/OD-H01_ulka_ep5_pump/"
+      placeholder: "#1 — scans/OD-H01_ulka_ep5_pump/"
     validations:
       required: true
   - type: textarea

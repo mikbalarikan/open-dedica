@@ -2,6 +2,8 @@
 
 ![Scan to STEP progress board](img/step_progress.svg)
 
+Use the [donor tracker](https://github.com/mikbalarikan/open-dedica/issues/10) for open measurements and fit checks. A modeled part can have a mesh and STEP while its caliper sheet is still a placeholder. The board shows BOM progress. Consult the part report before using an interface.
+
 The board is **generated** from the `status` column of [`bom.csv`](bom.csv). To move a part along, change its status (`todo` → `scanned` → `modeled` → `validated`) and run:
 
 ```

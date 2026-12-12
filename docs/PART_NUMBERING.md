@@ -1,6 +1,6 @@
 # Part numbering
 
-Every part in the project — OEM spare, printed part, screw, assembly, test fixture — has one **part number** `OD-Xnn`.
+Every part in the base BOM — OEM spare, printed part, screw, assembly, test fixture — has one **part number** `OD-Xnn`.
 The same number is used in the BOM, CAD file names, scan folders, issue titles and PR titles.
 
 ## Format
@@ -55,4 +55,6 @@ In CAD, name the **body / component** with the part number too (`OD-H11 Thermobl
 
 1. Add a row to [`bom.csv`](bom.csv) with the next free number in the right group.
 2. Run `python tools/build_bom.py` to regenerate [BOM.md](BOM.md).
-3. Commit both files in the same PR.
+3. Run `python tools/build_progress.py` and commit the CSV and changed generated files in the same PR.
+
+Keep experimental IDs and costs local to the [DIY study](../variants/README.md). Reuse OD numbers for unchanged donor references. KARDAG has a separate TC part library.

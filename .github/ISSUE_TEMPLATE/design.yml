@@ -1,0 +1,43 @@
+name: DIY enclosure proposal
+description: Propose a chassis, a panel or a manufacturing study using the shared donor geometry.
+title: "[DIY] "
+labels: ["phase: chassis", "triage"]
+body:
+  - type: dropdown
+    id: approach
+    attributes:
+      label: Main manufacturing approach
+      options:
+        - Folded sheet-metal frame
+        - Replaceable plastic panels
+        - Hybrid or another process
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and baseline
+      description: Name the variant, source revision, affected OD parts and related issues. Check existing work in issue 57 first.
+    validations:
+      required: true
+  - type: textarea
+    id: process
+    attributes:
+      label: Material, tools and cost
+      description: Give the stock or grade, process, tool limits, service method and one-unit cost assumptions. Mark unknowns.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Interfaces and evidence
+      description: Identify measured dimensions, assumptions, service space, load paths, water, heat and electrical risks.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: First reviewable result
+      description: Name one drawing, model or dry sample, a measurable success criterion and any remaining blockers.
+    validations:
+      required: true

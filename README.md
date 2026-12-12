@@ -1,8 +1,8 @@
 # Open Dedica — open-source DIY espresso machine
 
-A community-built espresso machine: **genuine De'Longhi Dedica EC685 internals** (ULKA pump, 1300 W thermoblock, 51 mm portafilter, OEM valves and tubes) inside a **fully open, 3D-printable chassis**.
+Open Dedica is an open hardware project for DIY espresso machines built around De'Longhi Dedica EC685 components. The [donor CAD library](step/) and [printed chassis](chassis/) provide a reference for builders exploring different enclosures.
 
-The only part of a Dedica you cannot buy as a spare is the group-head housing, which is molded into the case. If that part must be printed anyway, the whole chassis can be an open design.
+[Compare DIY designs](variants/README.md) · [Find an open task](https://github.com/mikbalarikan/open-dedica/issues) · [Contribute](CONTRIBUTING.md) · [Agent guide](AGENTS.md)
 
 ![Real part → 3D scan → open STEP](docs/img/scan_to_step_showcase.png)
 
@@ -28,34 +28,31 @@ Tank → flowmeter → ULKA pump → 3-way valve (bypass back to tank) → therm
 
 ## Roadmap
 
-| Phase | Goal | Tracking |
+| Workstream | Available now | What comes next |
 |---|---|---|
-| **1. 3D scanning** ← *we are here* | Photos + caliper sheet + raw STL for every part the chassis touches | [`phase: scan`](../../issues?q=is%3Aissue+label%3A%22phase%3A+scan%22) |
-| 2. STEP library | Rebuild each scan as clean parametric CAD, validate with a printed check-fixture | `phase: step` |
-| 3. Chassis | Two-zone printed chassis designed around the STEP assembly; group-head housing first | `phase: chassis` |
-| 4. Electronics | OEM PCB (path 1) vs ESP32 + SSR open controller (path 2) | `phase: electronics` |
-| 5. Test & release | Pressure / leak / PAT tests, BOM + STEP + STL/3MF + build guide | `phase: test` |
+| Donor geometry | [14 STEP models](docs/STEP_PROGRESS.md) and deviation reports | Add measured interfaces, photos and real-part fixture checks in [#10](https://github.com/mikbalarikan/open-dedica/issues/10). |
+| Printed chassis | [OD-000 assembly](chassis/OD-000_open_dedica_assembly.step) and [part reviews](chassis/README.md) | Resolve fit assumptions and record physical evidence before release. |
+| DIY sheet metal | [Folded frame brief](variants/sheet-metal/README.md) | Compare a locally bent frame with removable plastic covers in [#55](https://github.com/mikbalarikan/open-dedica/issues/55). |
+| DIY plastic panels | [Panel brief](variants/plastic-panels/README.md) | Design a replaceable cover on an independent metal support in [#56](https://github.com/mikbalarikan/open-dedica/issues/56). |
+| KARDAG White 01 | [D12 digital review](opendedica_v1_KARDAG/delivery/REPORT.md) | Resolve tank interfaces and the open receiver's capacity shortfall in [#58](https://github.com/mikbalarikan/open-dedica/issues/58). |
 
-**Scan → STEP progress** (auto-generated from the BOM, details in [docs/STEP_PROGRESS.md](docs/STEP_PROGRESS.md)):
+**Next decision** · Compare the two DIY concepts under [M2](https://github.com/mikbalarikan/open-dedica/milestone/2) in [#57](https://github.com/mikbalarikan/open-dedica/issues/57). Both are proposals. Geometry work can proceed while donor validation remains open. Electronics, physical testing and release require separate reviews.
 
 [![Scan to STEP progress](docs/img/step_progress.svg)](docs/STEP_PROGRESS.md)
 
-**Milestone 1:** donor machine torn down, every part catalogued against the BOM, STEP library validated with printed check-fixtures, printed group-head housing bench-tested under pressure.
-
 ## How to help
 
-Nobody is pre-assigned — **pick any open issue**. Start with [`good first issue`](../../issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or the scan requests. Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
+Have a donor machine? Start with [drip tray and float measurements](https://github.com/mikbalarikan/open-dedica/issues/9). Have fabrication experience? Review a [DIY brief](variants/README.md) and share tooling limits or an itemised estimate. Check [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR.
 
 ## Repository layout
 
-```
-docs/          SOURCING_GUIDE.md, BOM.md (generated) + bom.csv (source), PART_NUMBERING.md, WATER_FLOW.md, STEP_PROGRESS.md
-tools/         build_bom.py — regenerates docs/BOM.md from docs/bom.csv
-scans/         OD-Xnn_<name>/  photos/, calipers.md, raw STL/PLY   (phase 1)
-step/          OD-Xnn_<name>.step  clean parametric models          (phase 2)
-chassis/       printed chassis CAD + STL/3MF exports                     (phase 3)
-electronics/   wiring, pinouts, firmware                                  (phase 4)
-```
+| Path | Purpose |
+|---|---|
+| [docs](docs/) · [tools](tools/) | Base BOM, progress board, build notes and generators |
+| [scans](scans/) · [step](step/) | Donor evidence, CAD and inspection records |
+| [chassis](chassis/) · [electronics](electronics/) | Reference hardware and electronics work |
+| [variants](variants/) | Independent DIY concept briefs and comparison criteria |
+| [opendedica_v1_KARDAG](opendedica_v1_KARDAG/) | White 01 design, TC parts, variant BOM and assembly film |
 
 ## Credits & references
 
@@ -67,4 +64,4 @@ This project is not affiliated with or endorsed by De'Longhi. "De'Longhi" and "D
 
 ## License
 
-Designs and documentation: [CC BY 4.0](LICENSE).
+Designs and documentation: [CC BY 4.0](LICENSE). See [KARDAG attribution and reserved marks](opendedica_v1_KARDAG/LICENSE.md) for the White 01 package.
