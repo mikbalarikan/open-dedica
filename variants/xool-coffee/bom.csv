@@ -1,0 +1,40 @@
+part_id,name,category,qty,material_recommended,finish_color,process,status,notes
+XC-01,Structural Base Deck,structure,1,5052 Aluminum or PETG-CF (6 mm),Anodized Dark Grey,CNC / Laser + Tap / 3D Print,digital,Independent load-bearing base plate carrying spine columns and feet
+XC-02L,Spine Column Left,structure,1,6061 Aluminum or ABS-GF,Raw / Dark Grey,CNC / 3D Print,digital,Primary vertical load path for group bridge
+XC-02R,Spine Column Right,structure,1,6061 Aluminum or ABS-GF,Raw / Dark Grey,CNC / 3D Print,digital,Primary vertical load path clear of dry bulkhead
+XC-03,Group Head Mounting Bridge,structure,1,6061 Aluminum or PC-CF (10 mm),Dark Anodized,CNC / 3D Print,digital,Direct 4xM4 (88x88 mm) bolt interface to OD-G01 + Ø32 mm inlet bore
+XC-04,Wet-Dry Dielectric Bulkhead,safety,1,FR-ABS / PC (UL94 V-0),Matte Charcoal,3D Print / Sheet,digital,Sealed L-shaped barrier isolating OD-E01 mains PCB from wet/hot bays
+XC-05,Tank Thermal Bulkhead,safety,1,FR-ABS / ASA (4 mm),Matte Charcoal,3D Print / Laser,digital,Separates removable water tank from machinery & thermoblock heat
+XC-06,Pump Isolation Cradle,hydraulics,1,TPU 85A,Matte Black,3D Print,digital,Vibration damping mount under OD-H01 ULKA pump
+XC-07,Thermoblock Standoffs (set of 4),thermal,4,304 Stainless Steel / Ceramic,Satin Metal,Turned / Hardware,digital,High-temp standoffs maintaining >=13.6 mm air gap from OD-H11 to rear bulkhead
+XC-08,Vibration-Damping Feet (set of 4),structure,4,TPU 85A / Rubber (Ø26x8 mm),Matte Black,3D Print / COTS,digital,Sets counter datum at Y = -14.0 mm
+XC-10,XOOL Orange Monolith C-Spine,enclosure,1,ASA / PETG / Painted Aluminum,XOOL Orange (#FF7900),3D Print / Cast / Mold,digital,Signature wrap-around outer frame; carries zero group torque load
+XC-11L,Side Armor Panel Left (Main + Brow),enclosure,1,ASA / PETG-CF,Satin Graphite (#212222),3D Print / CNC,digital,Includes 6 functional thermoblock exhaust louvers
+XC-11R,Side Armor Panel Right (Main + Brow),enclosure,1,ASA / PETG-CF,Satin Graphite (#212222),3D Print / CNC,digital,Sealed dry-bay side panel with matching architectural recess
+XC-12,Smoked Translucent Water Reservoir,hydraulics,1,Food-contact SAN / Tritan / PC,Smoked Grey,Injection / Thermoform,digital,~1.72 L gross lift-out rear tank; check-valve base TBD on dry bench
+XC-13,Front Brow Fascia Plate,enclosure,1,ASA / Anodized Aluminum,Satin Graphite (#212222),3D Print / CNC,digital,Recessed 3 mm inside orange brow bezel
+XC-14,Group Head Collar Shroud + Orange Accent Ring,trim,1,ASA / Anodized Aluminum,Graphite + Orange (#FF7900),3D Print / CNC,digital,Concentric trim around OD-G01; 5.915 mm min sweep clearance to OD-G10
+XC-15,Brushed Stainless Brew Splashback,trim,1,304 Stainless Steel (2.5 mm),Brushed Linear,Laser Cut,digital,Must be bonded to protective earth in powered build
+XC-17,Under-Brow Shot Illumination Light Bar,trim,1,Diffused Polycarbonate + Warm LED,Warm Amber,3D Print / COTS,digital,Low-voltage DC accent light illuminating extraction zone
+XC-18,Tactile Brew Button Caps (set of 3),controls,3,304 Stainless Steel (Ø13.6 mm),Satin Stainless,CNC Turned,digital,Single Shot / Double Shot / Steam-Pre-Infuse plungers
+XC-19,Button Accent Collar Rings (set of 3),controls,3,Anodized Aluminum / ASA,XOOL Orange (#FF7900),CNC / 3D Print,digital,Flush chamfered orange bezels around XC-18 caps
+XC-20,Slotted Cup-Warmer Plate,trim,1,304 Stainless Steel (3.5 mm),Brushed Linear,Laser Cut,digital,7 passive convection heat slots above thermoblock; earth-bonded
+XC-21,Signature Orange Cup Rail,trim,1,Anodized Aluminum / ASA,XOOL Orange (#FF7900),CNC / Bent / 3D Print,digital,U-shaped protective rail mounted atop XC-22 posts
+XC-22,Cup Rail Standoff Posts (set of 4),trim,4,304 Stainless Steel (Ø7.6 mm),Satin Stainless,CNC Turned,digital,Flush structural standoffs supporting XC-21 rail
+XC-23,Removable Drip Tray Basin,hydraulics,1,PETG / ASA,Matte Charcoal (#212222),3D Print / Mold,digital,~320 mL slide-out catch basin along +Z
+XC-24,Drip Tray Pull Accent Strip,trim,1,ASA / Anodized Aluminum,XOOL Orange (#FF7900),3D Print / CNC,digital,Visual pull indicator flush on front tray face
+XC-25,Laser-Slotted Drip Grate,trim,1,304 Stainless Steel (2.5 mm),Brushed Linear,Laser Cut,digital,104.3 mm cup height clearance below locked OD-G10 spouts
+XC-26,Reservoir Flush Top Lid,enclosure,1,ASA / PETG,Matte Charcoal (#212222),3D Print / Mold,digital,Flush lid closing rear water tank well
+XC-27,Tank Lid Lift Handle Tab,trim,1,ASA / Anodized Aluminum,XOOL Orange (#FF7900),3D Print / CNC,digital,Ergonomic pull tab on XC-26 lid
+XC-28,Side XOOL Chameleon Emblems (L + R),branding,2,Multi-color ASA / Inlaid Metal,Orange (#FF7900) + Ivory (#F8F6F0),Multi-material Print / Inlay,digital,3D extruded from assets/XOOL-Simge-CAD-*.svg
+XC-29,Hero Front XOOL COFFEE Badge,branding,1,Multi-color ASA / Inlaid Metal,Orange (#FF7900) + Ivory (#F8F6F0),Multi-material Print / Inlay,digital,3D extruded from assets/XOOL-Wordmark-CAD-*.svg + COFFEE wordmark
+XC-30,Rear IEC C14 Mains Inlet & Rocker Module,electrical,1,UL94 V-0 Housing + COTS C14 Inlet,Charcoal + Orange Rocker,COTS + Printed Bezel,digital,Mounted in lower rear plinth isolated beneath sealed tank shelf
+OD-G01,Donor Group Head Housing (EC685),donor,1,Reused from OD-000,OEM,Reused Donor,reference,Preserved at exact OD-000 datum
+OD-G04,Donor Brew Gasket & Shower Support,donor,1,Reused from OD-000,OEM,Reused Donor,reference,Preserved at exact OD-000 datum
+OD-G10,Donor 51 mm Portafilter,donor,1,Reused from OD-000,OEM,Reused Donor,reference,Preserved at exact OD-000 datum
+OD-H01,Donor ULKA EP5 15-bar Pump,donor,1,Reused from OD-000,OEM,Reused Donor,reference,Relocated onto XC-06 cradle in lower wet bay
+OD-H11,Donor 1300 W Thermoblock + 192 C TCO,donor,1,Reused from OD-000,OEM,Reused Donor,reference,Relocated onto XC-07 standoffs; retain original 192 C TCO
+OD-H22,Donor 3-Way Valve,donor,1,Reused from OD-000,OEM,Reused Donor,reference,Relocated in front-left lower wet bay
+OD-H24,Donor Flowmeter,donor,1,Reused from OD-000,OEM,Reused Donor,reference,Relocated in upper-left wet bay above thermoblock
+OD-E01,Donor Mains Power PCB,donor,1,Reused from OD-000,OEM,Reused Donor,reference,Relocated inside XC-04 sealed dry electronics compartment
+OD-E02,Donor Control UI PCB,donor,1,Reused from OD-000,OEM,Reused Donor,reference,Rotated 90 deg about Z inside upper front brow cavity

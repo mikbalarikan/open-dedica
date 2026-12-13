@@ -15,6 +15,8 @@ Which enclosure can a home builder make, service and repair with the tools avail
 
 [Open Dedica V2 · Twin, Elbow and Narrow spine](open-dedica-v2/) compares three compact dry layouts, including water access, handle movement and unresolved donor interfaces.
 
+[XOOL Coffee · XC-01](xool-coffee/) packages the EC685 internals inside a 176 × 318 mm XOOL Orange C-spine exoskeleton with an independent load-bearing frame, wet/dry dielectric bulkhead and 3D vector branding. See its [digital review](xool-coffee/REVIEW.md) and [verified 76-solid STEP](xool-coffee/cad/XOOL-Coffee-XC01.step).
+
 ## Common reference
 
 1. Use the [OD-000 installed model](../chassis/OD-000_open_dedica_assembly.step), [part reports](../chassis/reports/) and [base BOM](../docs/bom.csv). Pin the same source revision for both studies. Record base-plate datums and any proposed change to the OD-C01 interface. Use mm and the assembly coordinate frame.
