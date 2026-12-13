@@ -1,0 +1,89 @@
+{
+  "code": "B1",
+  "parked": [
+    188.0,
+    356.0,
+    279.74
+  ],
+  "locked": 432.0834,
+  "area": 669.28,
+  "reduction": 41.90277777777778,
+  "gross": 1235.0470666706624,
+  "use": 1071.4384671853638,
+  "stress": 1042.7385556996098,
+  "n": 29,
+  "solids": 37,
+  "count": 406,
+  "touch": 20,
+  "collisions": 0,
+  "oc_hard": 0,
+  "checked": 51,
+  "edit": "PASS",
+  "min_gaps": [
+    {
+      "A": "V2-C10",
+      "B": "OD-G01",
+      "classification": "SEPARATE",
+      "min_mm": 0.3,
+      "overlap_mm3": 0.0,
+      "plus_minus_mm": "",
+      "tolerance_stack": "OPEN",
+      "method": "UF minimum distance"
+    },
+    {
+      "A": "V2-C35",
+      "B": "OD-E02",
+      "classification": "SEPARATE",
+      "min_mm": 0.34,
+      "overlap_mm3": 0.0,
+      "plus_minus_mm": "",
+      "tolerance_stack": "OPEN",
+      "method": "UF minimum distance"
+    },
+    {
+      "A": "OD-G04",
+      "B": "OD-G10",
+      "classification": "SEPARATE",
+      "min_mm": 0.4782364,
+      "overlap_mm3": 0.0,
+      "plus_minus_mm": "",
+      "tolerance_stack": "OPEN",
+      "method": "UF minimum distance"
+    },
+    {
+      "A": "V2-W03",
+      "B": "V2-W06",
+      "classification": "SEPARATE",
+      "min_mm": 1.0,
+      "overlap_mm3": 0.0,
+      "plus_minus_mm": "",
+      "tolerance_stack": "OPEN",
+      "method": "UF minimum distance"
+    },
+    {
+      "A": "V2-C34",
+      "B": "V2-C35",
+      "classification": "SEPARATE",
+      "min_mm": 1.12,
+      "overlap_mm3": 0.0,
+      "plus_minus_mm": "",
+      "tolerance_stack": "OPEN",
+      "method": "UF minimum distance"
+    }
+  ],
+  "heater": [
+    "V2-C05",
+    11.0559958
+  ],
+  "h11_e01": 22.193,
+  "anomalies": {
+    "pitcher_hand": 9
+  },
+  "over": 10,
+  "jug_min": 6.7299835,
+  "j_hits": 0,
+  "stl_max": 0.8051602024836346,
+  "box_max": 0.007988076074219919,
+  "step_sha256": "474137cbe62378d18e1fd9536d0d6696d8a7f76f0b927f6298f784f7ced00185",
+  "hold": "All physical fit, thermal, electrical, pressure, stability and wet safety tests remain open"
+}

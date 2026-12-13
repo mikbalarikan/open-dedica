@@ -1,0 +1,77 @@
+{
+  "revision": "v04",
+  "code": "A3",
+  "scope": "Rigid poses at 30 fps. Linear subframes, unmodelled items and physical assembly excluded.",
+  "master_sha256": "361ea4f0e3cbd392cb5092bc7ff53d6c59c5ad9edf374c20d5bd50a9ba19a9c4",
+  "tracks_sha256": "2dd66f77e2ac1a45c4aac63ea2602a1350506dc460ff09a3d877a15bd56b341d",
+  "per_frame_pair_counts": {
+    "bounds": 58007,
+    "installed": 81009,
+    "near": 484
+  },
+  "assembly_pair_frame_total": 139500,
+  "exact_relative_poses": 382,
+  "positive_intersections": 0,
+  "open_geometry_queries": 0,
+  "common_volume_reporting_floor_mm3": 1e-05,
+  "blender": {
+    "portable_sha256": "fe7633023dd27505d9f2958b31bac91d2b87927102832074d08a971dbdbab304",
+    "bytes": 19334007,
+    "components": 31,
+    "frames": 300,
+    "object_matrix_count": 12900,
+    "all_matrices_bit_identical": true,
+    "vertices_checked": 441351,
+    "max_world_error_mm": 7.819383622440534e-05,
+    "source_meshes_bit_identical": true,
+    "nominal_frames": [
+      241,
+      300
+    ],
+    "packed_audio": {
+      "source_wav_sha256": "e9dcaadc47d396914485d21ead44c84caf5784df0919e8a0e9bf1d7d8d5dcfef",
+      "packed_wav_sha256": "e9dcaadc47d396914485d21ead44c84caf5784df0919e8a0e9bf1d7d8d5dcfef",
+      "sample_rate": 48000,
+      "samples_per_channel": 480000,
+      "channels": 2,
+      "from_frame": 1,
+      "through_frame": 300,
+      "external_dependencies": 0,
+      "silent_padding_samples_in_pcm_probe_only": 960,
+      "reopened_mix_zero_lag_correlation": 0.9999995649420468
+    }
+  },
+  "camera_min_margin_fraction": 0.04773184356915139,
+  "cue_frames": [
+    32,
+    51,
+    81,
+    82,
+    104,
+    105,
+    123,
+    139,
+    155,
+    167,
+    176,
+    184,
+    216,
+    240
+  ],
+  "film": {
+    "pixels": [
+      3840,
+      2160
+    ],
+    "codec": "AVC High / 4:2:0 / Rec.709",
+    "frames": 300,
+    "fps": 30,
+    "duration_s": 10.0,
+    "audio": "AAC 48 kHz stereo",
+    "bytes": 16754070,
+    "sha256": "0f8ab90e777e9260a36764681f93157fab2480ccb39e9680e5d643e6fea2fd80",
+    "all_frames_decoded": true,
+    "pts_exact": true,
+    "channel_correlation": 0.999851371955216
+  }
+}
