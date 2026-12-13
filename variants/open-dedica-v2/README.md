@@ -1,5 +1,15 @@
 # Open Dedica V2 · Three compact layouts
 
+## [Watch the three 4K assembly films](media/README.md)
+
+| [B1 · Narrow spine](media/B1/Open-Dedica-B1.mp4) | [A2 · Twin](media/A2/Open-Dedica-A2.mp4) | [A3 · Elbow](media/A3/Open-Dedica-A3.mp4) |
+|---|---|---|
+| [![Narrow spine assembly](media/B1/assembly.gif)](media/B1/Open-Dedica-B1.mp4) | [![Twin assembly](media/A2/assembly.gif)](media/A2/Open-Dedica-A2.mp4) | [![Elbow assembly](media/A3/assembly.gif)](media/A3/Open-Dedica-A3.mp4) |
+
+Each Blender scene follows the v04 component placements. See the [films, packed scenes and sampled motion checks](media/README.md) for the sequence and its limits.
+
+## Early form studies
+
 [NX v04 design review](nx/README.md) includes named assemblies, source journals, measurements and known limitations. The pictures below are the earlier form studies.
 
 This design study compares three ways of arranging the EC685 donor parts. The three [Blender](https://www.blender.org/) models share an orthographic camera and a 490 mm square field. The forms are provisional and the diagrams describe dry, unpowered models. Start with the [reference brief](../README.md), [installed OD-000 assembly](../../chassis/OD-000_open_dedica_assembly.step) and [donor inventory](../../docs/bom.csv).

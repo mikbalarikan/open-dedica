@@ -1,5 +1,7 @@
 # Three dry assemblies · NX 2206 · v04
 
+View the [4K assembly films and component motion evidence](../media/README.md) for these three layouts.
+
 [Open Dedica V2](../README.md) · [Shared hardware](../../../docs/bom.csv) · [Safety notes](../../../docs/SOURCING_GUIDE.md)
 
 | [B1 · Narrow spine](B1/B1_MASTER.step) | [A2 · Twin](A2/A2_MASTER.step) | [A3 · Elbow](A3/A3_MASTER.step) |
