@@ -3,9 +3,11 @@
 **Dry, unpowered design study · 13 December 2026 · Dimensions in mm.**
 No fabrication, pressure, food-contact, thermal, or electrical certification has taken place. Keep all physical trials dry and disconnected until independent safety and fit reviews are complete.
 
-![XOOL Coffee XC-01 in XOOL Signature Orange, Satin Graphite and Brushed Stainless](media/hero.png)
+| Assembled view | Launch & exploded film · 16.5 s |
+|---|---|
+| [![XOOL Coffee XC-01 in XOOL Signature Orange, Satin Graphite and Brushed Stainless](media/hero.png)](media/hero.png) | [![XOOL Coffee XC-01 animated launch preview](media/XOOL-Coffee-XC01-Preview.gif)](media/XOOL-Coffee-XC01-Launch.mp4) |
 
-[Download 76-solid STEP AP214](cad/XOOL-Coffee-XC01.step) · [Geometry & safety review](REVIEW.md) · [Local BOM](bom.csv) · [Editable Fusion 360 source](src/build_xool_coffee.py) · [Logo SVG assets](assets/)
+[Watch 1080p launch film with sound](media/XOOL-Coffee-XC01-Launch.mp4) · [Download 76-solid STEP AP214](cad/XOOL-Coffee-XC01.step) · [Geometry & safety review](REVIEW.md) · [Local BOM](bom.csv) · [Editable Fusion 360 source](src/build_xool_coffee.py) · [Logo SVG assets](assets/)
 
 ## Concept
 
