@@ -34,6 +34,16 @@ Dimensions are width × depth × height with the portafilter removed and the ste
 
 [1080p film with sound](variants/sedef-v2/media/Sedef-02.mp4) · [Blender scene](variants/sedef-v2/media/Sedef-02.blend) · [Animated GLB](variants/sedef-v2/media/Sedef-02.glb) · [STEP](variants/sedef-v2/cad/Sedef-02.step) · [Geometry and motion checks](variants/sedef-v2/REVIEW.md)
 
+## XOOL Coffee · XC-01
+
+[XOOL Coffee · XC-01](variants/xool-coffee/) packages the genuine EC685 internals inside a **176 × 318 × 296 mm** XOOL Orange (`#FF7900`) monolithic C-spine exoskeleton with an independent load-bearing frame, an elevated wet/dry dielectric bulkhead and 3D extruded vector branding. Its removable tray leaves 104.3 mm under the locked portafilter. This is a dry, unpowered design study.
+
+| Assembled view | Launch & exploded film · 16.5 s |
+|---|---|
+| [![XOOL Coffee XC-01 in XOOL Orange and Satin Graphite](variants/xool-coffee/media/hero.png)](variants/xool-coffee/media/hero.png) | [![XOOL Coffee XC-01 launch and exploded animation](variants/xool-coffee/media/XOOL-Coffee-XC01-Preview.gif)](variants/xool-coffee/media/XOOL-Coffee-XC01-Launch.mp4) |
+
+[1080p film with sound](variants/xool-coffee/media/XOOL-Coffee-XC01-Launch.mp4) · [STEP](variants/xool-coffee/cad/XOOL-Coffee-XC01.step) · [Fusion 360 source](variants/xool-coffee/src/build_xool_coffee.py) · [BOM](variants/xool-coffee/bom.csv) · [Geometry & safety review](variants/xool-coffee/REVIEW.md)
+
 ## KARDAG Espresso · White 01
 
 [Open Dedica v1 · KARDAG](opendedica_v1_KARDAG/) pairs a compact white enclosure with a removable rear tank and a front-access spill drawer. The body measures **256 × 450 × 283 mm** before the portafilter.
