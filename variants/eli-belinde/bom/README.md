@@ -1,0 +1,11 @@
+# Bill of materials and cost study
+
+Use [routed.csv](routed.csv) for the 256-body assembly. The 22 additional gauges include solid occupied volumes with intentionally blank mass fields. Do not price these as bulk stock. Use [routes.csv](routes.csv) for line identification and [service_occurrences.csv](service_occurrences.csv) for the 234-body assembly before drilling and routing. One line is one occurrence, even for identical fasteners. [occurrences.csv](occurrences.csv) is the earlier 139-body baseline. Do not sum them. The independent R09 model illustrates hardware already included in the service revision. [Reconciliation](reconciliation.csv) identifies every base BOM line and separates comparison references from installed studies. "Installed" describes a CAD pose only. Reuse one complete donor for costing. Do not add individual donor prices to its cost.
+
+## Planning assumptions
+
+Türkiye, EUR, 13 December 2026. Internal what-if inputs for dry mechanical samples, exclusive of VAT. There are no supplier quotes. The [cost table](cost.csv) varies lot size and divides setup and assumed minimum charges across that lot. Stock waste is 25 percent of input for aluminium and 20 percent for sheet as a rough allowance. Nested cutting, scrap recovery, freight and supplier minimums require actual quotes. No currency conversion was used.
+
+The mechanical scenario totals EUR 1,227.50 for a single set or EUR 879.67 per set in a lot of ten. Neither includes the additional route studies or the donor. The allowances include machining access, setup, turning, laser profiling, forming, finish and a dry assembly pass. They exclude donor purchase, unverified clips and replacement controls, final tank tooling, qualified pressure parts, mains components, testing, packaging, warranty and taxes. The installed and qualified machine total is unknown. The independently replaceable cover allowance covers a flat door, two toes, cup and finish. It excludes the retained rear carrier and labour to isolate the machine.
+
+Reduce cost first by nesting the two cheeks, machining both in the same fixture, using common standoffs and reusing the carrier across cover swaps. Do not reduce thermal barriers, contact lands or edge ligaments to meet this estimate.

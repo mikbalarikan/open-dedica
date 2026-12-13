@@ -1,0 +1,120 @@
+ID,name,base_type,base_status,use
+OD-000,Open Dedica espresso machine (top assembly),ASM,todo,assembly heading
+OD-H00,Hydraulic core,ASM,todo,assembly heading
+OD-H01,Pump ULKA EP5/EX5 48 W 230 V 15 bar,OEM,modeled,installed study
+OD-H02,Pump protector (rubber sleeve),OEM,todo,"not separately installed, review disposition"
+OD-H03,Pump suspension spring,OEM,todo,"not separately installed, review disposition"
+OD-H10,Thermoblock sub-assembly,ASM,todo,assembly heading
+OD-H11,Thermoblock (generator 230 V 1300 W + plastic connector),OEM,modeled,installed study
+OD-H12,Spacer,OEM,todo,"not separately installed, review disposition"
+OD-H13,Generator gasket,OEM,todo,"not separately installed, review disposition"
+OD-H14,Connection,OEM,todo,"not separately installed, review disposition"
+OD-H15,Right-angle generator connection,OEM,todo,"not separately installed, review disposition"
+OD-H16,NTC sensor,OEM,todo,"not separately installed, review disposition"
+OD-H17,NTC fixing bracket,OEM,todo,"not separately installed, review disposition"
+OD-H18,TCO 192 °C thermal cutoff — **mandatory**,OEM,todo,"not separately installed, review disposition"
+OD-H19,TCO fixing bracket,OEM,todo,"not separately installed, review disposition"
+OD-H21,Anti-drip valve,OEM,modeled,installed study
+OD-H22,3-way valve,OEM,modeled,installed study
+OD-H23,3-way valve connector,OEM,todo,"not separately installed, review disposition"
+OD-H24,Flowmeter,OEM,modeled,installed study
+OD-H25,Flowmeter–pump tube,OEM,todo,"not separately installed, review disposition"
+OD-G00,Group head,ASM,todo,assembly heading
+OD-G01,Group head housing (open-source replacement for the molded OEM housing; strength untested until OD-T01),PRINT,modeled,installed study
+OD-G02,Brewing gasket,OEM,todo,"not separately installed, review disposition"
+OD-G03,Closure gasket,OEM,todo,"not separately installed, review disposition"
+OD-G04,Brewing gasket support,OEM,modeled,installed study
+OD-G05,Bottom (diffuser) gasket,OEM,todo,"not separately installed, review disposition"
+OD-G06,Diffuser (shower screen),OEM,todo,"not separately installed, review disposition"
+OD-G07,Connectors gasket,OEM,todo,"not separately installed, review disposition"
+OD-G08,Group head face plate with portafilter lugs (optional upgrade),MFG,proposed,"not separately installed, review disposition"
+OD-G09,OEM group head bayonet cup (molded into the case — reference geometry for OD-G01),REF,modeled,comparison
+OD-G10,Portafilter 51 mm (filter holder assembly),OEM,modeled,installed study
+OD-G11,Filter basket 1-cup,OEM,todo,"not separately installed, review disposition"
+OD-G12,Filter basket 2-cup,OEM,todo,"not separately installed, review disposition"
+OD-G13,ESE pods filter (optional),OEM,todo,"not separately installed, review disposition"
+OD-W00,Water path,ASM,todo,assembly heading
+OD-W01,Water tank assembly,OEM,todo,"not separately installed, review disposition"
+OD-W02,Water tank,OEM,todo,"not separately installed, review disposition"
+OD-W03,Tray gasket (water tank seat — white seat with 2 barbed ports + black double gasket),OEM,modeled,installed study
+OD-W11,Tube L270 (tank → flowmeter),OEM,todo,"not separately installed, review disposition"
+OD-W12,Tube L150,OEM,todo,"not separately installed, review disposition"
+OD-W13,Tube with 2 bushes L230,OEM,todo,"not separately installed, review disposition"
+OD-W14,Tube with 1 bush L135,OEM,todo,"not separately installed, review disposition"
+OD-W15,PTFE tube with 2 bushes DI2-DE4 L100,OEM,todo,"not separately installed, review disposition"
+OD-W21,Connector spring,OEM,todo,"not separately installed, review disposition"
+OD-W22,O-ring D3.85 T2,OEM,todo,"not separately installed, review disposition"
+OD-W23,Clip (wire 1.2 AISI302),OEM,todo,"not separately installed, review disposition"
+OD-E00,Electronics (choose Path 1 OEM or Path 2 open controller),ASM,todo,assembly heading
+OD-E01,Power PCB 230 V — Path 1,OEM,modeled,installed study
+OD-E02,Control board assembly (front buttons) — Path 1,OEM,modeled,installed study
+OD-E03,Microswitch,OEM,todo,"not separately installed, review disposition"
+OD-E04,On/off push button,OEM,todo,"not separately installed, review disposition"
+OD-E05,Unipolar switch 16 A 250 V,OEM,todo,"not separately installed, review disposition"
+OD-E06,Power supply cord with plug (region-specific; AU code shown),OEM,todo,"not separately installed, review disposition"
+OD-E07,6-pole wiring,OEM,todo,"not separately installed, review disposition"
+OD-E08,Wiring with connectors,OEM,todo,"not separately installed, review disposition"
+OD-E09,Wiring,OEM,todo,"not separately installed, review disposition"
+OD-E51,ESP32 dev board — Path 2,ELEC,todo,"not separately installed, review disposition"
+OD-E52,SSR for heater — Path 2,ELEC,todo,"not separately installed, review disposition"
+OD-E53,Relay / SSR for pump — Path 2,ELEC,todo,"not separately installed, review disposition"
+OD-E54,Thermocouple type K — Path 2,ELEC,todo,"not separately installed, review disposition"
+OD-E55,MAX31855 thermocouple board — Path 2,ELEC,todo,"not separately installed, review disposition"
+OD-E56,Pressure transducer (optional) — Path 2,ELEC,todo,"not separately installed, review disposition"
+OD-E57,G1/4 tee for pressure transducer (optional),STD,todo,"not separately installed, review disposition"
+OD-E58,Logic PSU — Path 2,ELEC,todo,"not separately installed, review disposition"
+OD-E59,SSR heat-sink plate,MFG,proposed,"not separately installed, review disposition"
+OD-E60,IEC inlet with fuse (alternative to OD-E06),STD,todo,"not separately installed, review disposition"
+OD-C00,Chassis & body,ASM,todo,assembly heading
+OD-C01,"Base frame / floor plate (revision B, 38 Ø4.0 insert holes)",PRINT,modeled,"not separately installed, review disposition"
+OD-C02,Wet/electric bulkhead with drainage path,PRINT,modeled,"not separately installed, review disposition"
+OD-C03,Pump cradle (sleeve + spring suspension),PRINT,modeled,"not separately installed, review disposition"
+OD-C04,Thermoblock mount (≥10 mm air gap to printed walls),PRINT,modeled,"not separately installed, review disposition"
+OD-C05,Group head carrier (ties OD-G00 to frame),PRINT,modeled,"not separately installed, review disposition"
+OD-C06,Water tank dock / inlet seat (deferred: the tank stands on the table; tubes leave through OD-C11),PRINT,deferred,"not separately installed, review disposition"
+OD-C07,Valve & flowmeter mount (OPV reachable without disassembly),PRINT,modeled,"not separately installed, review disposition"
+OD-C08,Electronics bay tray (holds the OEM power PCB OD-E01 on edge),PRINT,modeled,"not separately installed, review disposition"
+OD-C09,"Front panel with button bezel (3.0 wall, brew opening, OD-E02 on two bosses)",PRINT,modeled,"not separately installed, review disposition"
+OD-C10,Top panel (removable — 4 screws),PRINT,modeled,"not separately installed, review disposition"
+OD-C11,Back panel (removable — 4 screws; cord and two tube pass-throughs; vents),PRINT,modeled,"not separately installed, review disposition"
+OD-C12,"Left side panel (printed, 3.0 wall, lid lip, relief over OD-C07)",PRINT,modeled,"not separately installed, review disposition"
+OD-C13,"Right side panel (printed, 3.0 wall, lid lip)",PRINT,modeled,"not separately installed, review disposition"
+OD-C14,"Cord grommet, split half (two per grommet, closed by a cable tie)",PRINT,modeled,"not separately installed, review disposition"
+OD-C15,"Foot (TPU, Ø18 × 10, captive M3 nut; alternative to OD-C25/C26)",PRINT,modeled,"not separately installed, review disposition"
+OD-C16,Side panel corner bracket (3 per side),PRINT,modeled,"not separately installed, review disposition"
+OD-C21,Drip tray (or printed replacement),OEM,todo,"not separately installed, review disposition"
+OD-C22,Float,OEM,todo,"not separately installed, review disposition"
+OD-C23,Cup holder,OEM,todo,"not separately installed, review disposition"
+OD-C24,Cup holder with frame,OEM,todo,"not separately installed, review disposition"
+OD-C25,Rubber foot pad,OEM,todo,"not separately installed, review disposition"
+OD-C26,Rubber foot pad,OEM,todo,"not separately installed, review disposition"
+OD-F01,M3 heat-set insert (Ø4.0 bore × 6; 58 in the chassis: 34 in OD-C01 rev B; BUILD_GUIDE §5),STD,todo,"not separately installed, review disposition"
+OD-F02,M3×8 screw,STD,todo,"not separately installed, review disposition"
+OD-F03,Acrylic sheet 3 mm (optional skins; not used: the side panels are printed),STD,deferred,"not separately installed, review disposition"
+OD-F04,Food-safe silicone tube 4×2 mm (routing reserve),STD,todo,"not separately installed, review disposition"
+OD-F05,High-temp epoxy (steam port blank),STD,todo,"not separately installed, review disposition"
+OD-F06,6.3 mm insulated spade terminals + 105 °C wire (own looms),STD,todo,"not separately installed, review disposition"
+OD-F07,Metal spacer Ø7 × 10.10 mm (Ø4 bore; OD-C04 thermoblock stand-off),STD,todo,"not separately installed, review disposition"
+OD-F08,Metal spacer Ø7 × 37.70 mm (Ø4 bore; OD-C04 thermoblock stand-off),STD,todo,"not separately installed, review disposition"
+OD-F09,Cable tie 4.8 mm (OD-C03 pump strap; OD-C14 grommet),STD,todo,"not separately installed, review disposition"
+OD-F10,M3×12 screw (OD-C01 into the OD-C02 base rail; tip ends on the bore floor; and the four OD-C15 feet from the plate top),STD,todo,"not separately installed, review disposition"
+OD-F11,M3×6 screw (OD-E01 board holes H1/H2 into the OD-C08 standoffs; M3×8 only with a ≥ 0.5 washer),STD,todo,"not separately installed, review disposition"
+OD-F12,M3 hex nut (captive in the OD-C15 feet; nylon-insert ISO 10511 needs M3×16),STD,todo,"not separately installed, review disposition"
+OD-F13,M3×18 screw (OD-E02 board into the OD-C09 bosses from the board's back),STD,todo,"not separately installed, review disposition"
+OD-F14,M3×10 screw (OD-T01 plate into the OD-G01 housing inserts; bench fixture only),STD,todo,"not separately installed, review disposition"
+OD-F15,Cable tie 2.5 mm (OD-C08 loom slots 2.0 × 4.0; a 4.8 mm tie does not pass),STD,todo,"not separately installed, review disposition"
+OD-F16,"Self-tapping screw Ø3.5 (OD-C04 into the thermoblock: S1 ≈ 22, S2 ≈ 50 long; OD-C04 A-04, measure the OEM screws)",STD,todo,"not separately installed, review disposition"
+OD-S00,Steam system (phase 2 — not in v1),ASM,deferred,assembly heading
+OD-S01,Steam valve assembly,OEM,modeled,installed study
+OD-S02,Steam hose assembly (steam wand — scanned together with nozzle OD-S04),OEM,modeled,installed study
+OD-S03,Steam knob,OEM,modeled,comparison
+OD-S04,Nozzle,OEM,deferred,"not separately installed, review disposition"
+OD-S05,Dispenser cover,OEM,deferred,"not separately installed, review disposition"
+OD-S06,Steam valve bracket,OEM,deferred,"not separately installed, review disposition"
+OD-R01,Upper cover (OEM case — reference only),REF,ref,"not separately installed, review disposition"
+OD-R02,Left profile (OEM case — reference only),REF,ref,"not separately installed, review disposition"
+OD-R03,Right profile (OEM case — reference only),REF,ref,"not separately installed, review disposition"
+OD-R04,Coffee measuring spoon (accessory),REF,ref,"not separately installed, review disposition"
+OD-R05,Cleaning tool (accessory),REF,ref,"not separately installed, review disposition"
+OD-R06,Ecomulticlean 10 ml vial (accessory),REF,ref,"not separately installed, review disposition"
+OD-T01,Group head bench pressure-test rig (M1 close-out; 25 mm plate; procedure in chassis/OD-T01_TEST_PROCEDURE.md),FIX,modeled,"not separately installed, review disposition"
