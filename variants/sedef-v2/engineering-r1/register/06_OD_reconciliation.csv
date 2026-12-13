@@ -1,0 +1,120 @@
+﻿OD_id,OD_parent,OD_description,stock_code,stock_qty_only,source_status,R1_disposition,note
+OD-000,,Open Dedica espresso machine (top assembly),,1,todo,REFERENCE GROUP,Do not count as a loose part
+OD-H00,OD-000,Hydraulic core,,1,todo,REFERENCE GROUP,Do not count as a loose part
+OD-H01,OD-H00,Pump ULKA EP5/EX5 48 W 230 V 15 bar,AS00002825,1,modeled,REFERENCE IN CAD,See occurrences and verification hold
+OD-H02,OD-H00,Pump protector (rubber sleeve),5213211161,1,todo,REDESIGN,T07 and T08
+OD-H03,OD-H00,Pump suspension spring,6113210761,1,todo,REDESIGN,"New clamp, isolation not qualified"
+OD-H10,OD-H00,Thermoblock sub-assembly,,1,todo,REFERENCE GROUP,Do not count as a loose part
+OD-H11,OD-H10,Thermoblock (generator 230 V 1300 W + plastic connector),5513226671,1,modeled,REFERENCE IN CAD,See occurrences and verification hold
+OD-H12,OD-H10,Spacer,5332239300,2,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-H13,OD-H10,Generator gasket,5313228791,2 (+2 spare),todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-H14,OD-H10,Connection,5332242400,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-H15,OD-H10,Right-angle generator connection,5313218931,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-H16,OD-H10,NTC sensor,5217100200,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-H17,OD-H10,NTC fixing bracket,6113211071,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-H18,OD-H10,TCO 192 °C thermal cutoff — **mandatory**,511876,1 (+1 spare),todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-H19,OD-H10,TCO fixing bracket,6013211951,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-H21,OD-H00,Anti-drip valve,7313260161,1,modeled,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-H22,OD-H00,3-way valve,AS00004266,1,modeled,REFERENCE IN CAD,See occurrences and verification hold
+OD-H23,OD-H00,3-way valve connector,AS00005380,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-H24,OD-H00,Flowmeter,5213225251,1,modeled,REFERENCE IN CAD,See occurrences and verification hold
+OD-H25,OD-H00,Flowmeter–pump tube,AS00005774,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-G00,OD-000,Group head,,1,todo,REFERENCE GROUP,Do not count as a loose part
+OD-G01,OD-G00,Group head housing (open-source replacement for the molded OEM housing; strength untested until OD-T01),,1,modeled,REFERENCE IN CAD,See occurrences and verification hold
+OD-G02,OD-G00,Brewing gasket,537177,1 (+1 spare),todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-G03,OD-G00,Closure gasket,5313221481,1 (+1 spare),todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-G04,OD-G00,Brewing gasket support,AS00005377,1,modeled,REFERENCE IN CAD,See occurrences and verification hold
+OD-G05,OD-G00,Bottom (diffuser) gasket,AS00005075,1 (+1 spare),todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-G06,OD-G00,Diffuser (shower screen),6013211191,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-G07,OD-G00,Connectors gasket,5313237781,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-G08,OD-G00,Group head face plate with portafilter lugs (optional upgrade),,1,proposed,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-G09,OD-G00,OEM group head bayonet cup (molded into the case — reference geometry for OD-G01),,0,modeled,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-G10,OD-G00,Portafilter 51 mm (filter holder assembly),AS00002706,1,modeled,REFERENCE IN CAD,See occurrences and verification hold
+OD-G11,OD-G10,Filter basket 1-cup,AS00003137,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-G12,OD-G10,Filter basket 2-cup,AS00003138,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-G13,OD-G10,ESE pods filter (optional),5513281011,1,todo,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-W00,OD-000,Water path,,1,todo,REFERENCE GROUP,Do not count as a loose part
+OD-W01,OD-W00,Water tank assembly,5513200359,1,todo,REDESIGN,S07 S08 S20
+OD-W02,OD-W01,Water tank,7313285109,1,todo,REDESIGN,S07 and S20
+OD-W03,OD-W01,Tray gasket (water tank seat — white seat with 2 barbed ports + black double gasket),5313236391,1,modeled,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-W11,OD-W00,Tube L270 (tank → flowmeter),5313219841,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-W12,OD-W00,Tube L150,5313236101,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-W13,OD-W00,Tube with 2 bushes L230,7313285899,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-W14,OD-W00,Tube with 1 bush L135,5513213661,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-W15,OD-W00,PTFE tube with 2 bushes DI2-DE4 L100,5532111900,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-W21,OD-W00,Connector spring,6132101300,4,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-W22,OD-W00,O-ring D3.85 T2,5313217701,5 (+5 spare),todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-W23,OD-W00,Clip (wire 1.2 AISI302),6113213191,3,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-E00,OD-000,Electronics (choose Path 1 OEM or Path 2 open controller),,1,todo,REFERENCE GROUP,Do not count as a loose part
+OD-E01,OD-E00,Power PCB 230 V — Path 1,AS00002829,1,modeled,REFERENCE IN CAD,See occurrences and verification hold
+OD-E02,OD-E00,Control board assembly (front buttons) — Path 1,7313285189,1,modeled,REDESIGN,E05 fit coupon only
+OD-E03,OD-E00,Microswitch,5113210421,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-E04,OD-E00,On/off push button,5913216331,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-E05,OD-E00,Unipolar switch 16 A 250 V,5128109300,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-E06,OD-E00,Power supply cord with plug (region-specific; AU code shown),5013276449,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-E07,OD-E00,6-pole wiring,5013211961,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-E08,OD-E00,Wiring with connectors,5032509200,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-E09,OD-E00,Wiring,5013276049,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-E51,OD-E00,ESP32 dev board — Path 2,,1,todo,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-E52,OD-E00,SSR for heater — Path 2,,1,todo,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-E53,OD-E00,Relay / SSR for pump — Path 2,,1,todo,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-E54,OD-E00,Thermocouple type K — Path 2,,1,todo,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-E55,OD-E00,MAX31855 thermocouple board — Path 2,,1,todo,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-E56,OD-E00,Pressure transducer (optional) — Path 2,,1,todo,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-E57,OD-E00,G1/4 tee for pressure transducer (optional),,1,todo,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-E58,OD-E00,Logic PSU — Path 2,,1,todo,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-E59,OD-E00,SSR heat-sink plate,,1,proposed,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-E60,OD-E00,IEC inlet with fuse (alternative to OD-E06),,1,todo,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-C00,OD-000,Chassis & body,,1,todo,REFERENCE GROUP,Do not count as a loose part
+OD-C01,OD-C00,"Base frame / floor plate (revision B, 38 Ø4.0 insert holes)",,1,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C02,OD-C00,Wet/electric bulkhead with drainage path,,1,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C03,OD-C00,Pump cradle (sleeve + spring suspension),,1,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C04,OD-C00,Thermoblock mount (≥10 mm air gap to printed walls),,1,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C05,OD-C00,Group head carrier (ties OD-G00 to frame),,1,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C06,OD-C00,Water tank dock / inlet seat (deferred: the tank stands on the table; tubes leave through OD-C11),,1,deferred,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C07,OD-C00,Valve & flowmeter mount (OPV reachable without disassembly),,1,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C08,OD-C00,Electronics bay tray (holds the OEM power PCB OD-E01 on edge),,1,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C09,OD-C00,"Front panel with button bezel (3.0 wall, brew opening, OD-E02 on two bosses)",,1,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C10,OD-C00,Top panel (removable — 4 screws),,1,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C11,OD-C00,Back panel (removable — 4 screws; cord and two tube pass-throughs; vents),,1,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C12,OD-C00,"Left side panel (printed, 3.0 wall, lid lip, relief over OD-C07)",,1,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C13,OD-C00,"Right side panel (printed, 3.0 wall, lid lip)",,1,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C14,OD-C00,"Cord grommet, split half (two per grommet, closed by a cable tie)",,2,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C15,OD-C00,"Foot (TPU, Ø18 × 10, captive M3 nut; alternative to OD-C25/C26)",,4,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C16,OD-C00,Side panel corner bracket (3 per side),,6,modeled,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C21,OD-C00,Drip tray (or printed replacement),5313249971,1,todo,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C22,OD-C21,Float,5313249981,1,todo,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C23,OD-C00,Cup holder,6013214801,1,todo,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C24,OD-C00,Cup holder with frame,5513226761,1,todo,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C25,OD-C00,Rubber foot pad,5313229381,2,todo,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-C26,OD-C00,Rubber foot pad,5313274719,2,todo,CHASSIS SUPERSEDED,R1 uses its own parts. Check the function against the gap list
+OD-F01,OD-000,M3 heat-set insert (Ø4.0 bore × 6; 58 in the chassis: 34 in OD-C01 rev B; BUILD_GUIDE §5),,~70,todo,HARDWARE SUPERSEDED,Use R1 joint register
+OD-F02,OD-000,M3×8 screw,,~65,todo,HARDWARE SUPERSEDED,Use R1 joint register
+OD-F03,OD-000,Acrylic sheet 3 mm (optional skins; not used: the side panels are printed),,per design,deferred,HARDWARE SUPERSEDED,Use R1 joint register
+OD-F04,OD-000,Food-safe silicone tube 4×2 mm (routing reserve),,1 m,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-F05,OD-000,High-temp epoxy (steam port blank),,1,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-F06,OD-000,6.3 mm insulated spade terminals + 105 °C wire (own looms),,1 set,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-F07,OD-000,Metal spacer Ø7 × 10.10 mm (Ø4 bore; OD-C04 thermoblock stand-off),,1,todo,REDESIGN,T02
+OD-F08,OD-000,Metal spacer Ø7 × 37.70 mm (Ø4 bore; OD-C04 thermoblock stand-off),,1,todo,REDESIGN,T03
+OD-F09,OD-000,Cable tie 4.8 mm (OD-C03 pump strap; OD-C14 grommet),,3,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-F10,OD-000,M3×12 screw (OD-C01 into the OD-C02 base rail; tip ends on the bore floor; and the four OD-C15 feet from the plate top),,8,todo,HARDWARE SUPERSEDED,Use R1 joint register
+OD-F11,OD-000,M3×6 screw (OD-E01 board holes H1/H2 into the OD-C08 standoffs; M3×8 only with a ≥ 0.5 washer),,2,todo,HARDWARE SUPERSEDED,Use R1 joint register
+OD-F12,OD-000,M3 hex nut (captive in the OD-C15 feet; nylon-insert ISO 10511 needs M3×16),,4,todo,HARDWARE SUPERSEDED,Use R1 joint register
+OD-F13,OD-000,M3×18 screw (OD-E02 board into the OD-C09 bosses from the board's back),,2,todo,HARDWARE SUPERSEDED,Use R1 joint register
+OD-F14,OD-000,M3×10 screw (OD-T01 plate into the OD-G01 housing inserts; bench fixture only),,4,todo,HARDWARE SUPERSEDED,Use R1 joint register
+OD-F15,OD-000,Cable tie 2.5 mm (OD-C08 loom slots 2.0 × 4.0; a 4.8 mm tie does not pass),,2,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-F16,OD-000,"Self-tapping screw Ø3.5 (OD-C04 into the thermoblock: S1 ≈ 22, S2 ≈ 50 long; OD-C04 A-04, measure the OEM screws)",,2,todo,OPEN / NOT MODELLED,Resolve before release. Stock quantities and compatibility unverified
+OD-S00,OD-000,Steam system (phase 2 — not in v1),,1,deferred,REFERENCE GROUP,Do not count as a loose part
+OD-S01,OD-S00,Steam valve assembly,AS00002707,1,modeled,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-S02,OD-S00,Steam hose assembly (steam wand — scanned together with nozzle OD-S04),AS00002705,1,modeled,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-S03,OD-S00,Steam knob,7313285479,1,modeled,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-S04,OD-S00,Nozzle,AS00002710,1,deferred,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-S05,OD-S00,Dispenser cover,5313237931,1,deferred,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-S06,OD-S00,Steam valve bracket,,1,deferred,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-R01,,Upper cover (OEM case — reference only),7313285179,0,ref,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-R02,,Left profile (OEM case — reference only),5313251321,0,ref,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-R03,,Right profile (OEM case — reference only),5313251311,0,ref,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-R04,,Coffee measuring spoon (accessory),7313286119,0,ref,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-R05,,Cleaning tool (accessory),AS00003850,0,ref,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-R06,,Ecomulticlean 10 ml vial (accessory),AS00000378,0,ref,OUT OF R1,"Alternative, steam, accessory or stock case"
+OD-T01,,Group head bench pressure-test rig (M1 close-out; 25 mm plate; procedure in chassis/OD-T01_TEST_PROCEDURE.md),,1,modeled,TEST TOOL,Separate work item

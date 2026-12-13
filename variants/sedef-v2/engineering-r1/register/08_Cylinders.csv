@@ -1,0 +1,155 @@
+﻿part,sheet,axis,transverse_axes,coordinate_1,coordinate_2,model_diameter,start,end,span_mm,function,tap_links
+E01_Cradle,2,X,YZ,188.0,-52.5,3.04,-63.0,-55.8,7.2,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F08_Bay_L1
+E01_Cradle,2,X,YZ,188.0,-52.5,3.04,55.8,63.0,7.2,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F08_Bay_R1
+E01_Cradle,2,X,YZ,199.0,-52.5,3.04,-63.0,-55.8,7.2,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F08_Bay_L2
+E01_Cradle,2,X,YZ,199.0,-52.5,3.04,55.8,63.0,7.2,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F08_Bay_R2
+E01_Cradle,2,Z,XY,-58.75,195.0,2.54,-62.0,-54.8,7.2,M2.5 x 0.45 tap intent. See 07_Tap_map. Never drill at model diameter,E04_Screw_1
+E01_Cradle,2,Z,XY,-58.75,232.0,2.54,-62.0,-54.8,7.2,M2.5 x 0.45 tap intent. See 07_Tap_map. Never drill at model diameter,E04_Screw_2
+E01_Cradle,2,Z,XY,-12.599,239.0415,2.04,-34.588,-29.838,4.75,M2 x 0.4 tap intent. See 07_Tap_map. Never drill at model diameter,E02_Screw_H5
+E01_Cradle,2,Z,XY,-12.591,188.0575,2.04,-34.588,-29.838,4.75,M2 x 0.4 tap intent. See 07_Tap_map. Never drill at model diameter,E02_Screw_H6
+E01_Cradle,2,Z,XY,44.907,185.0565,3.04,-34.588,-29.838,4.75,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,E02_Screw_H2
+E01_Cradle,2,Z,XY,44.917,237.0665,3.04,-34.588,-29.838,4.75,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,E02_Screw_H1
+E01_Cradle,2,Z,XY,58.75,195.0,2.54,-62.0,-54.8,7.2,M2.5 x 0.45 tap intent. See 07_Tap_map. Never drill at model diameter,E04_Screw_3
+E01_Cradle,2,Z,XY,58.75,232.0,2.54,-62.0,-54.8,7.2,M2.5 x 0.45 tap intent. See 07_Tap_map. Never drill at model diameter,E04_Screw_4
+E03_Divider,5,Z,XY,-58.75,195.0,2.9,-63.6,-62.0,1.6,Plain cylinder. Verify purpose,
+E03_Divider,5,Z,XY,-58.75,232.0,2.9,-63.6,-62.0,1.6,Plain cylinder. Verify purpose,
+E03_Divider,5,Z,XY,58.75,195.0,2.9,-63.6,-62.0,1.6,Plain cylinder. Verify purpose,
+E03_Divider,5,Z,XY,58.75,232.0,2.9,-63.6,-62.0,1.6,Plain cylinder. Verify purpose,
+E05_Card,6,Z,XY,-43.0,208.0,3.3,91.0,92.6,1.6,Plain cylinder. Verify purpose,
+E05_Card,6,Z,XY,43.0,208.0,3.3,91.0,92.6,1.6,Plain cylinder. Verify purpose,
+E06_Sleeve_L,7,Z,XY,-43.0,208.0,3.3,86.18,90.82,4.64,Turned ID,
+M02_CrownTube_1,11,Y,XZ,-68.0,36.0,3.5,215.2,244.8,29.6,Turned ID,
+S01_Mantle,12,Y,XZ,-71.5,-120.0,4.6,1.5,9.5,8.0,M01 insert pilot TBD by thermal insert test,
+S01_Mantle,12,Y,XZ,-71.5,-120.0,4.6,237.0,245.0,8.0,M01 insert pilot TBD by thermal insert test,
+S01_Mantle,12,Y,XZ,-71.5,-78.0,4.6,1.5,9.5,8.0,M01 insert pilot TBD by thermal insert test,
+S01_Mantle,12,Y,XZ,0.0,32.0,111.0,182.57946,189.4,6.82054,Plain cylinder. Verify purpose,
+S01_Mantle,12,Y,XZ,71.5,-120.0,4.6,1.5,9.5,8.0,M01 insert pilot TBD by thermal insert test,
+S01_Mantle,12,Y,XZ,71.5,-120.0,4.6,237.0,245.0,8.0,M01 insert pilot TBD by thermal insert test,
+S01_Mantle,12,Y,XZ,71.5,-78.0,4.6,1.5,9.5,8.0,M01 insert pilot TBD by thermal insert test,
+S01_Mantle,12,Z,XY,-26.6121,218.743,21.4,102.6,105.0,2.4,Plain cylinder. Verify purpose,
+S01_Mantle,12,Z,XY,0.0,214.0,21.4,102.6,105.0,2.4,Plain cylinder. Verify purpose,
+S01_Mantle,12,Z,XY,26.4751,219.2256,21.4,102.6,105.0,2.4,Plain cylinder. Verify purpose,
+S01_Mantle,12,Z,XY,51.0,216.0,3.8,102.36575,104.99986,2.63411,Plain cylinder. Verify purpose,
+S02_Shadow,15,Y,XZ,-71.5,-120.0,4.0,245.0,246.2,1.2,Plain cylinder. Verify purpose,
+S02_Shadow,15,Y,XZ,-68.0,36.0,4.0,245.0,246.2,1.2,Plain cylinder. Verify purpose,
+S02_Shadow,15,Y,XZ,68.0,36.0,4.0,245.0,246.2,1.2,Plain cylinder. Verify purpose,
+S02_Shadow,15,Y,XZ,71.5,-120.0,4.0,245.0,246.2,1.2,Plain cylinder. Verify purpose,
+S03_Crown,16,Y,XZ,-71.5,-120.0,3.4,246.2,247.6,1.4,Plain cylinder. Verify purpose,
+S03_Crown,16,Y,XZ,-71.5,-120.0,6.5,247.6,251.0,3.4,Counterbore,
+S03_Crown,16,Y,XZ,-68.0,36.0,3.4,246.2,247.6,1.4,Plain cylinder. Verify purpose,
+S03_Crown,16,Y,XZ,-68.0,36.0,6.5,247.6,251.0,3.4,Counterbore,
+S03_Crown,16,Y,XZ,17.0,-105.0,10.0,246.2,251.0,4.8,Plain cylinder. Verify purpose,
+S03_Crown,16,Y,XZ,34.0,-105.0,10.0,246.2,251.0,4.8,Plain cylinder. Verify purpose,
+S03_Crown,16,Y,XZ,68.0,36.0,3.4,246.2,247.6,1.4,Plain cylinder. Verify purpose,
+S03_Crown,16,Y,XZ,68.0,36.0,6.5,247.6,251.0,3.4,Counterbore,
+S03_Crown,16,Y,XZ,71.5,-120.0,3.4,246.2,247.6,1.4,Plain cylinder. Verify purpose,
+S03_Crown,16,Y,XZ,71.5,-120.0,6.5,247.6,251.0,3.4,Counterbore,
+S04_Plinth,18,Y,XZ,-71.5,-120.0,3.4,-5.5,-3.0,2.5,Plain cylinder. Verify purpose,
+S04_Plinth,18,Y,XZ,-71.5,-120.0,6.5,-9.0,-5.5,3.5,Counterbore,
+S04_Plinth,18,Y,XZ,-71.5,-78.0,3.4,-5.5,-3.0,2.5,Plain cylinder. Verify purpose,
+S04_Plinth,18,Y,XZ,-71.5,-78.0,6.5,-9.0,-5.5,3.5,Counterbore,
+S04_Plinth,18,Y,XZ,-68.0,-58.0,9.0,-9.0,-3.0,6.0,Plain cylinder. Verify purpose,
+S04_Plinth,18,Y,XZ,-68.0,-47.0,9.0,-9.0,-3.0,6.0,Plain cylinder. Verify purpose,
+S04_Plinth,18,Y,XZ,-51.0,48.0,3.4,-5.5,-3.0,2.5,Plain cylinder. Verify purpose,
+S04_Plinth,18,Y,XZ,-51.0,48.0,6.5,-9.0,-5.5,3.5,Counterbore,
+S04_Plinth,18,Y,XZ,51.0,48.0,3.4,-5.5,-3.0,2.5,Plain cylinder. Verify purpose,
+S04_Plinth,18,Y,XZ,51.0,48.0,6.5,-9.0,-5.5,3.5,Counterbore,
+S04_Plinth,18,Y,XZ,68.0,-58.0,9.0,-9.0,-3.0,6.0,Plain cylinder. Verify purpose,
+S04_Plinth,18,Y,XZ,68.0,-47.0,9.0,-9.0,-3.0,6.0,Plain cylinder. Verify purpose,
+S04_Plinth,18,Y,XZ,71.5,-120.0,3.4,-5.5,-3.0,2.5,Plain cylinder. Verify purpose,
+S04_Plinth,18,Y,XZ,71.5,-120.0,6.5,-9.0,-5.5,3.5,Counterbore,
+S04_Plinth,18,Y,XZ,71.5,-78.0,3.4,-5.5,-3.0,2.5,Plain cylinder. Verify purpose,
+S04_Plinth,18,Y,XZ,71.5,-78.0,6.5,-9.0,-5.5,3.5,Counterbore,
+S05_Deck,20,Y,XZ,-71.5,-120.0,3.4,-3.0,1.5,4.5,Plain cylinder. Verify purpose,
+S05_Deck,20,Y,XZ,-71.5,-78.0,3.4,-3.0,1.5,4.5,Plain cylinder. Verify purpose,
+S05_Deck,20,Y,XZ,-68.0,-58.0,4.5,-3.0,1.5,4.5,Plain cylinder. Verify purpose,
+S05_Deck,20,Y,XZ,-68.0,-47.0,4.5,-3.0,1.5,4.5,Plain cylinder. Verify purpose,
+S05_Deck,20,Y,XZ,-53.0,-121.5,3.0,-3.0,1.5,4.5,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F10_Heat_1
+S05_Deck,20,Y,XZ,-51.0,48.0,3.0,-3.0,1.5,4.5,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F04_Toe_1
+S05_Deck,20,Y,XZ,-46.0,-168.0,4.0,-1.8,1.5,3.3,M04 pin seat. Nominal zero clearance. Fit unresolved,
+S05_Deck,20,Y,XZ,-46.0,34.0,4.0,-1.8,1.5,3.3,M04 pin seat. Nominal zero clearance. Fit unresolved,
+S05_Deck,20,Y,XZ,-18.0,-121.5,3.0,-3.0,1.5,4.5,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F10_Heat_2
+S05_Deck,20,Y,XZ,1.475,-109.325,3.0,-3.0,1.5,4.5,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F11_Pump_1
+S05_Deck,20,Y,XZ,1.475,-58.325,3.0,-3.0,1.5,4.5,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F11_Pump_2
+S05_Deck,20,Y,XZ,17.0,-121.5,3.0,-3.0,1.5,4.5,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F10_Heat_3
+S05_Deck,20,Y,XZ,41.475,-109.325,3.0,-3.0,1.5,4.5,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F11_Pump_3
+S05_Deck,20,Y,XZ,41.475,-58.325,3.0,-3.0,1.5,4.5,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F11_Pump_4
+S05_Deck,20,Y,XZ,46.0,-168.0,4.0,-1.8,1.5,3.3,M04 pin seat. Nominal zero clearance. Fit unresolved,
+S05_Deck,20,Y,XZ,46.0,34.0,4.0,-1.8,1.5,3.3,M04 pin seat. Nominal zero clearance. Fit unresolved,
+S05_Deck,20,Y,XZ,51.0,48.0,3.0,-3.0,1.5,4.5,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F04_Toe_2
+S05_Deck,20,Y,XZ,68.0,-58.0,4.5,-3.0,1.5,4.5,Plain cylinder. Verify purpose,
+S05_Deck,20,Y,XZ,68.0,-47.0,4.5,-3.0,1.5,4.5,Plain cylinder. Verify purpose,
+S05_Deck,20,Y,XZ,71.5,-120.0,3.4,-3.0,1.5,4.5,Plain cylinder. Verify purpose,
+S05_Deck,20,Y,XZ,71.5,-78.0,3.4,-3.0,1.5,4.5,Plain cylinder. Verify purpose,
+S08_TankCap,24,Y,XZ,17.0,-168.0,10.0,245.0,250.5,5.5,Plain cylinder. Verify purpose,
+S08_TankCap,24,Y,XZ,34.0,-168.0,10.0,245.0,250.5,5.5,Plain cylinder. Verify purpose,
+S09_Collector,25,Y,XZ,-46.0,34.0,4.6,1.5,3.9,2.4,Locator socket,
+S09_Collector,25,Y,XZ,46.0,34.0,4.6,1.5,3.9,2.4,Locator socket,
+S11_Post_L,27,X,YZ,188.0,-52.5,3.4,-73.0,-63.0,10.0,Plain cylinder. Verify purpose,
+S11_Post_L,27,X,YZ,199.0,-52.5,3.4,-73.0,-63.0,10.0,Plain cylinder. Verify purpose,
+S11_Post_L,27,Y,XZ,-68.0,-58.0,4.0,1.5,13.5,12.0,M4 x 0.7 tap intent. See 07_Tap_map. Never drill at model diameter,F05_Heel_L1
+S11_Post_L,27,Y,XZ,-68.0,-58.0,4.0,195.0,205.0,10.0,M4 x 0.7 tap intent. See 07_Tap_map. Never drill at model diameter,F06_Arm_L1
+S11_Post_L,27,Y,XZ,-68.0,-47.0,4.0,1.5,13.5,12.0,M4 x 0.7 tap intent. See 07_Tap_map. Never drill at model diameter,F05_Heel_L2
+S11_Post_L,27,Y,XZ,-68.0,-47.0,4.0,195.0,205.0,10.0,M4 x 0.7 tap intent. See 07_Tap_map. Never drill at model diameter,F06_Arm_L2
+S11_Post_R,28,X,YZ,114.0,-53.0,3.1,64.5,73.0,8.5,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,V04_Post_A
+S11_Post_R,28,X,YZ,141.0,-53.0,3.1,64.5,73.0,8.5,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,V05_Post_B
+S11_Post_R,28,X,YZ,188.0,-52.5,3.4,63.0,73.0,10.0,Plain cylinder. Verify purpose,
+S11_Post_R,28,X,YZ,199.0,-52.5,3.4,63.0,73.0,10.0,Plain cylinder. Verify purpose,
+S11_Post_R,28,Y,XZ,68.0,-58.0,4.0,1.5,13.5,12.0,M4 x 0.7 tap intent. See 07_Tap_map. Never drill at model diameter,F05_Heel_R1
+S11_Post_R,28,Y,XZ,68.0,-58.0,4.0,195.0,205.0,10.0,M4 x 0.7 tap intent. See 07_Tap_map. Never drill at model diameter,F06_Arm_R1
+S11_Post_R,28,Y,XZ,68.0,-47.0,4.0,1.5,13.5,12.0,M4 x 0.7 tap intent. See 07_Tap_map. Never drill at model diameter,F05_Heel_R2
+S11_Post_R,28,Y,XZ,68.0,-47.0,4.0,195.0,205.0,10.0,M4 x 0.7 tap intent. See 07_Tap_map. Never drill at model diameter,F06_Arm_R2
+S12_Arm_L,31,X,YZ,208.0,0.0,3.4,-73.0,-63.0,10.0,Plain cylinder. Verify purpose,
+S12_Arm_L,31,X,YZ,208.0,54.0,3.4,-73.0,-63.0,10.0,Plain cylinder. Verify purpose,
+S12_Arm_L,31,Y,XZ,-68.0,-58.0,4.5,205.0,215.0,10.0,Plain cylinder. Verify purpose,
+S12_Arm_L,31,Y,XZ,-68.0,-47.0,4.5,205.0,215.0,10.0,Plain cylinder. Verify purpose,
+S12_Arm_L,31,Y,XZ,-68.0,36.0,3.0,206.0,215.0,9.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F03_Front_1 / F03_Front_2
+S13_Bridge,32,X,YZ,208.0,0.0,3.0,-63.0,-53.0,10.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F07_Bridge_L1
+S13_Bridge,32,X,YZ,208.0,0.0,3.0,53.0,63.0,10.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F07_Bridge_R1
+S13_Bridge,32,X,YZ,208.0,54.0,3.0,-63.0,-53.0,10.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F07_Bridge_L2
+S13_Bridge,32,X,YZ,208.0,54.0,3.0,53.0,63.0,10.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,F07_Bridge_R2
+S13_Bridge,32,Y,XZ,-44.0,-12.0,3.4,205.0,211.0,6.0,Plain cylinder. Verify purpose,
+S13_Bridge,32,Y,XZ,-44.0,76.0,3.4,205.0,211.0,6.0,Plain cylinder. Verify purpose,
+S13_Bridge,32,Y,XZ,0.0,32.0,52.0,205.0,211.0,6.0,Plain cylinder. Verify purpose,
+S13_Bridge,32,Y,XZ,44.0,-12.0,3.4,205.0,211.0,6.0,Plain cylinder. Verify purpose,
+S13_Bridge,32,Y,XZ,44.0,76.0,3.4,205.0,211.0,6.0,Plain cylinder. Verify purpose,
+S13_Bridge,32,Z,XY,-43.0,208.0,3.0,79.0,86.0,7.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,E07_Screw_L
+S13_Bridge,32,Z,XY,43.0,208.0,3.0,79.0,86.0,7.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,E07_Screw_R
+S14_Collar,36,Y,XZ,0.0,32.0,101.0,187.35,189.65,2.3,Turned ID,
+S15_Lip,37,Y,XZ,0.0,32.0,101.0,175.85,186.45,10.6,Turned ID,
+S16_Seat_1,38,Z,XY,-26.6121,218.743,19.4,101.7,104.95,3.25,Turned ID,
+S20_TankFloor,42,Y,XZ,-46.0,-168.0,4.6,1.5,3.9,2.4,Locator socket,
+S20_TankFloor,42,Y,XZ,46.0,-168.0,4.6,1.5,3.9,2.4,Locator socket,
+T01_Backstay,44,Y,XZ,-53.0,-121.5,3.4,1.5,4.5,3.0,Plain cylinder. Verify purpose,
+T01_Backstay,44,Y,XZ,-18.0,-121.5,3.4,1.5,4.5,3.0,Plain cylinder. Verify purpose,
+T01_Backstay,44,Y,XZ,17.0,-121.5,3.4,1.5,4.5,3.0,Plain cylinder. Verify purpose,
+T01_Backstay,44,Z,XY,-55.0,169.5,3.4,-130.495,-127.495,3.0,Plain cylinder. Verify purpose,
+T01_Backstay,44,Z,XY,-37.40442,160.2435,4.0,-130.495,-127.495,3.0,Plain cylinder. Verify purpose,
+T01_Backstay,44,Z,XY,-20.0,169.5,3.4,-130.495,-127.495,3.0,Plain cylinder. Verify purpose,
+T01_Backstay,44,Z,XY,7.22558,149.1435,4.0,-130.495,-127.495,3.0,Plain cylinder. Verify purpose,
+T02_Spacer_A,45,Z,XY,-37.40442,160.2435,4.0,-127.375,-117.515,9.86,Turned ID,
+T03_Spacer_B,46,Z,XY,7.22558,149.1435,4.0,-127.375,-89.915,37.46,Turned ID,
+T06_Cradle,47,Y,XZ,1.475,-109.325,3.4,1.5,5.5,4.0,Plain cylinder. Verify purpose,
+T06_Cradle,47,Y,XZ,1.475,-58.325,3.4,1.5,5.5,4.0,Plain cylinder. Verify purpose,
+T06_Cradle,47,Y,XZ,25.475,-114.275,3.1,52.075,61.075,9.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,T10_Clamp_A
+T06_Cradle,47,Y,XZ,25.475,-53.775,3.1,52.075,61.075,9.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,T11_Clamp_B
+T06_Cradle,47,Y,XZ,41.475,-109.325,3.4,1.5,5.5,4.0,Plain cylinder. Verify purpose,
+T06_Cradle,47,Y,XZ,41.475,-58.325,3.4,1.5,5.5,4.0,Plain cylinder. Verify purpose,
+T09_Yoke,50,Y,XZ,25.475,-114.275,3.4,61.075,69.425,8.35,Plain cylinder. Verify purpose,
+T09_Yoke,50,Y,XZ,25.475,-114.275,6.0,69.425,72.825,3.4,Counterbore,
+T09_Yoke,50,Y,XZ,25.475,-53.775,3.4,61.075,69.425,8.35,Plain cylinder. Verify purpose,
+T09_Yoke,50,Y,XZ,25.475,-53.775,6.0,69.425,72.825,3.4,Counterbore,
+V01_Fork,51,X,YZ,114.0,-53.0,3.4,73.0,76.5,3.5,Plain cylinder. Verify purpose,
+V01_Fork,51,X,YZ,141.0,-53.0,3.4,73.0,76.5,3.5,Plain cylinder. Verify purpose,
+V01_Fork,51,Y,XZ,51.12745,-100.3925,3.1,124.59649,130.59649,6.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,V02_Ear_A
+V01_Fork,51,Y,XZ,51.12745,-69.6075,3.1,124.59649,130.59649,6.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,V03_Ear_B
+V06_Shelf,52,Y,XZ,-36.31468,-84.22,3.8,201.265,203.415,2.15,Plain cylinder. Verify purpose,
+V06_Shelf,52,Y,XZ,-36.26768,-96.185,4.8,201.265,203.415,2.15,Plain cylinder. Verify purpose,
+V06_Shelf,52,Y,XZ,-36.17468,-120.25,3.1,201.265,204.265,3.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,V13_Stop_A
+V06_Shelf,52,Y,XZ,-36.17468,-96.0,28.8,203.415,204.265,0.85,Meter pocket,
+V06_Shelf,52,Y,XZ,-36.17468,-71.75,3.1,201.265,204.265,3.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,V14_Stop_B
+V06_Shelf,52,Z,XY,-55.0,169.5,3.1,-127.495,-124.495,3.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,V07_Shelf_A
+V06_Shelf,52,Z,XY,-20.0,169.5,3.1,-127.495,-124.495,3.0,M3 x 0.5 tap intent. See 07_Tap_map. Never drill at model diameter,V08_Shelf_B
+V09_Sleeve_A,53,Y,XZ,-36.17468,-120.25,3.4,204.365,224.065,19.7,Turned ID,
+V11_Tab_A,54,Y,XZ,-36.17468,-120.25,3.4,224.165,226.265,2.1,Plain cylinder. Verify purpose,
+V12_Tab_B,55,Y,XZ,-36.17468,-71.75,3.4,224.165,226.265,2.1,Plain cylinder. Verify purpose,

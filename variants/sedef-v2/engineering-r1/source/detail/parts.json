@@ -1,0 +1,1972 @@
+{
+  "S01_Mantle": {
+    "title": "Outer mantle",
+    "material": "PA12",
+    "process": "MJF fit trial",
+    "finish": "Pearl oat",
+    "features": [
+      "Wall 2.4. Nose R35, rear R13.",
+      "Bay R26 and edge R4. Roof Y187.",
+      "6 lugs 16 x 13 x 13, two R3.",
+      "Finish insert seats after printing."
+    ],
+    "hold": "Prove printed lug strength, fit, heat and insert pull-out.",
+    "datum": "Base Y1.5, X0 and back Z-139",
+    "tol": "Profile +/-0.50, seats +/-0.15"
+  },
+  "S02_Shadow": {
+    "title": "Crown separator",
+    "material": "Silicone sheet",
+    "process": "Die cut",
+    "finish": "Graphite",
+    "features": [
+      "Front R34.5, rear R12.5.",
+      "Window 122 x 206 R9 on Z-16.",
+      "1.2 installed thickness, 4 holes."
+    ],
+    "hold": "Confirm compression and edge profile on a sample.",
+    "flat": "Y",
+    "datum": "Lower face Y245, centre X0 Z-17",
+    "tol": "Outline +/-0.30"
+  },
+  "S03_Crown": {
+    "title": "Crown plate",
+    "material": "Al 6082-T6",
+    "process": "CNC mill",
+    "finish": "Pearl oat",
+    "features": [
+      "Front R34.5, rear R12.5. Rim R2.15.",
+      "4 counterbores from Y251, depth 3.4.",
+      "2 mock hose ports. No live use."
+    ],
+    "hold": "Confirm top retention and finish allowance.",
+    "flat": "Y",
+    "datum": "Lower face Y246.2, X0 and Z-17",
+    "tol": "Linear +/-0.15, centres +/-0.10"
+  },
+  "S04_Plinth": {
+    "title": "Recessed plinth",
+    "material": "Al 6082-T6",
+    "process": "CNC mill",
+    "finish": "Graphite",
+    "features": [
+      "Front R30, rear R16. Rim R2.4.",
+      "6 counterbores from Y-9, depth 3.5.",
+      "4 plain access holes for F05."
+    ],
+    "hold": "Confirm pad attachment and balance.",
+    "flat": "Y",
+    "datum": "Upper face Y-3, X0 and rear Z-189",
+    "tol": "Linear +/-0.15, centres +/-0.10"
+  },
+  "S05_Deck": {
+    "title": "Lower deck",
+    "material": "Al 6082-T6",
+    "process": "CNC mill",
+    "finish": "Pearl oat",
+    "features": [
+      "Front R35, rear R19. Rim R1.2.",
+      "9 M3x0.5 thru, major shown as 3.",
+      "Dowel seats depth 3.3 from top.",
+      "Post clearance 4.5, base 3.4."
+    ],
+    "hold": "Gauge taps and adhesive dowel seats. Check deck deflection.",
+    "flat": "Y",
+    "datum": "Top Y1.5, X0 and rear Z-195",
+    "tol": "Linear +/-0.15, centres +/-0.10"
+  },
+  "S06_Liner": {
+    "title": "Bay liner",
+    "material": "304 stainless",
+    "process": "Laser + edge form",
+    "finish": "Brushed",
+    "features": [
+      "Four R9 corners. Edge roll R0.55.",
+      "0.20 bond gap at rear to mantle.",
+      "Brush vertically before lamination."
+    ],
+    "hold": "Review edge finishing, retention and bonding.",
+    "flat": "Z",
+    "datum": "Rear Z-34.8, lower edge Y3, X0",
+    "tol": "Linear +/-0.15, centres +/-0.10"
+  },
+  "S07_Reservoir": {
+    "title": "Reservoir shell",
+    "material": "PP-H",
+    "process": "Bore + face + weld",
+    "finish": "Natural",
+    "features": [
+      "Wall 2.5, both ends open. R18 / R15.5.",
+      "Machine through from both ends.",
+      "Join S20 at Y6.5 around perimeter."
+    ],
+    "hold": "Qualify continuous PP weld, shrink, leak and cleaning before wet use.",
+    "datum": "Bottom Y6.5, X0, Z-168",
+    "tol": "Wall +/-0.20, profile +/-0.40",
+    "flat": "Y"
+  },
+  "S08_TankCap": {
+    "title": "Reservoir lid",
+    "material": "PP-H",
+    "process": "CNC mill",
+    "finish": "Graphite",
+    "features": [
+      "R18 corners. Rim R2.",
+      "4 keys 12 x 8 R2, project 4 below.",
+      "2 pickup mock ports at Z-168."
+    ],
+    "hold": "Lift off after disconnecting trial hose loops.",
+    "flat": "Y",
+    "datum": "Seat Y245, X0, Z-168",
+    "tol": "Profile +/-0.25, keys +/-0.15"
+  },
+  "S09_Collector": {
+    "title": "Collector tray",
+    "material": "PP-H",
+    "process": "CNC mill",
+    "finish": "Pearl oat",
+    "features": [
+      "Wall and floor 4. Draft 0.7 deg.",
+      "Front R35, rear R11. Heel R5.6.",
+      "2 sockets depth 2.4 from below."
+    ],
+    "hold": "Confirm location and lift clearance of tray and grille.",
+    "datum": "Rim Y17, X0, rear at rim Z-30",
+    "tol": "Outline +/-0.25, seats +/-0.10"
+  },
+  "S10_Grate": {
+    "title": "Slotted grate",
+    "material": "304 stainless",
+    "process": "Laser + edge mill",
+    "finish": "Linear brush",
+    "features": [
+      "13 slots 114 x 4 R1.94, pitch 8.",
+      "Centres X0, Z-11 through Z85.",
+      "Front R33.5, rear R9.5. Edge R0.75.",
+      "Fit S21 stops to underside."
+    ],
+    "hold": "Confirm kerf and finish all slot edges.",
+    "flat": "Y",
+    "datum": "Lower Y17, X0, rear Z-28.5",
+    "tol": "Linear +/-0.15, centres +/-0.10",
+    "slots": [
+      114,
+      8,
+      -11,
+      13
+    ]
+  },
+  "S11_Post_L": {
+    "title": "Left frame post",
+    "material": "Al 6082-T6",
+    "process": "CNC mill",
+    "finish": "Graphite",
+    "features": [
+      "Plan R2. End edges R0.6.",
+      "End pairs M4x0.7, major shown.",
+      "Bottom bore 12, top 10. See tap list.",
+      "2 cross holes for board carrier."
+    ],
+    "hold": "Keep web between cross and end holes. Gauge before assembly.",
+    "datum": "Base Y1.5, X-68 and Z-52.5",
+    "tol": "Linear +/-0.15, centres +/-0.10"
+  },
+  "S12_Arm_L": {
+    "title": "Frame arm",
+    "material": "Al 6082-T6",
+    "process": "CNC mill",
+    "finish": "Graphite",
+    "features": [
+      "Plan R3. Edge R0.7.",
+      "M3x0.5 blind at Z36, 9 deep.",
+      "Cross bores at Y208, Z0 and 54."
+    ],
+    "hold": "Inspect end spacing and sleeve contact on both sides.",
+    "same": [
+      "S12_Arm_R"
+    ],
+    "datum": "Lower Y205, X-68, rear Z-64",
+    "tol": "Linear +/-0.15, centres +/-0.10"
+  },
+  "S13_Bridge": {
+    "title": "Group bridge",
+    "material": "Al 6082-T6",
+    "process": "CNC mill",
+    "finish": "Satin",
+    "features": [
+      "R12 corners. Edge R0.9. Centre Ø52.",
+      "4 Ø3.4 on 88 x 88 at X0 Z32.",
+      "4 side M3, 10 deep. 2 front M3, 7 deep.",
+      "Tap at Y208. Pitch 0.5, major shown."
+    ],
+    "hold": "Gauge group inserts and front card standoffs on real parts.",
+    "datum": "Underside Y205, X0, bore Z32",
+    "tol": "Linear +/-0.15, centres +/-0.10"
+  },
+  "S14_Collar": {
+    "title": "Group collar",
+    "material": "304 stainless",
+    "process": "Turn",
+    "finish": "Satin",
+    "features": [
+      "Break four rims R0.35.",
+      "Radial adhesive gap 0.50.",
+      "Join S15 at Y187."
+    ],
+    "hold": "Trim bond, thermal growth and retention require qualification.",
+    "turn": "Y",
+    "datum": "Group Y axis X0 Z32",
+    "tol": "Diameters +/-0.05"
+  },
+  "S15_Lip": {
+    "title": "Lower trim ring",
+    "material": "304 stainless",
+    "process": "Turn",
+    "finish": "Polished",
+    "features": [
+      "Break four rims R0.55.",
+      "Constant section. Join S14.",
+      "Radial adhesive gap 0.50."
+    ],
+    "hold": "Gauge portafilter swing and qualify retention.",
+    "turn": "Y",
+    "datum": "Group Y axis X0 Z32",
+    "tol": "Diameters +/-0.05"
+  },
+  "S16_Seat_1": {
+    "title": "Key bezel",
+    "material": "POM-C",
+    "process": "Turn",
+    "finish": "Graphite",
+    "features": [
+      "Four profile edges R0.2.",
+      "Concentric seat. Axis along Z."
+    ],
+    "hold": "Measure key running clearance after finishing.",
+    "same": [
+      "S16_Seat_2",
+      "S16_Seat_3"
+    ],
+    "turn": "Z",
+    "tol": "Diameters +/-0.04",
+    "datum": "Axis Z, front rim face"
+  },
+  "S17_Key_1": {
+    "title": "Key cap",
+    "material": "POM-C",
+    "process": "Turn",
+    "finish": "Satin effect",
+    "features": [
+      "Both edges R0.85. Axis along Z.",
+      "Mark individually after fit review."
+    ],
+    "hold": "Allow switch travel and verify graphic orientation.",
+    "same": [
+      "S17_Key_2",
+      "S17_Key_3"
+    ],
+    "turn": "Z",
+    "tol": "Diameters +/-0.04",
+    "datum": "Axis Z, front rim face"
+  },
+  "S18_Beacon": {
+    "title": "Indicator lens",
+    "material": "PC",
+    "process": "Turn",
+    "finish": "Amber",
+    "features": [
+      "Both edges R0.35. Axis along Z."
+    ],
+    "hold": "Verify optical fit without live wiring.",
+    "turn": "Z",
+    "tol": "Diameters +/-0.04",
+    "datum": "Axis Z, front rim face"
+  },
+  "S19_Pad_1": {
+    "title": "Foot pad",
+    "material": "Silicone",
+    "process": "Form-cut silicone",
+    "finish": "Graphite",
+    "features": [
+      "Ø22 x 5 installed pad.",
+      "R1.15 edges. Bond to S04.",
+      "Bond layer included in height."
+    ],
+    "hold": "Test adhesion, creep and slip on a wet counter.",
+    "same": [
+      "S19_Pad_2",
+      "S19_Pad_3",
+      "S19_Pad_4"
+    ],
+    "turn": "Y",
+    "datum": "Y-9 bonding plane and axis",
+    "tol": "Height +/-0.15"
+  },
+  "S11_Post_R": {
+    "title": "Right frame post",
+    "material": "Al 6082-T6",
+    "process": "CNC mill",
+    "finish": "Graphite",
+    "features": [
+      "Plan R2. End edges R0.6.",
+      "End pairs M4x0.7, major shown.",
+      "Bottom bore 12, top 10. See tap list.",
+      "2 PCB thru. 2 valve M3x0.5, depth 8.5."
+    ],
+    "hold": "Keep web between cross and end holes. Gauge before assembly.",
+    "datum": "Base Y1.5, X68 and Z-52.5",
+    "tol": "Linear +/-0.15, centres +/-0.10"
+  },
+  "S20_TankFloor": {
+    "features": [
+      "Plan R18. Bottom edge R1.2.",
+      "Sockets Ø4.6 x 2.4 deep from base.",
+      "Plane weld to S07 after machining."
+    ],
+    "datum": "Bottom Y1.5, X0, Z-168",
+    "tol": "Linear +/-0.15, centres +/-0.10",
+    "title": "Tank foot plate",
+    "material": "PP-H",
+    "process": "CNC mill + weld",
+    "finish": "Natural",
+    "flat": "Y",
+    "hold": "Inspect base warp and remaining socket floor after welding."
+  },
+  "S21_Stop_1": {
+    "features": [
+      "Plan R2. All rims R0.25.",
+      "0.15 bonding allowance in height.",
+      "Centres X +/-69, Z-21 and 85."
+    ],
+    "datum": "Grate lower face Y17",
+    "tol": "Linear +/-0.15, centres +/-0.10",
+    "title": "Grille guide",
+    "material": "304 stainless",
+    "process": "CNC mill",
+    "finish": "Passivated",
+    "same": [
+      "S21_Stop_2",
+      "S21_Stop_3",
+      "S21_Stop_4"
+    ],
+    "hold": "Test removal, adhesive and cleaning."
+  },
+  "T01_Backstay": {
+    "title": "Thermoblock backstay",
+    "material": "EN 1.4301 stainless steel",
+    "process": "Laser cut and form",
+    "finish": "Satin passivated",
+    "datum": "Deck Y1.5, web front Z-127.495, S1 and S2 from OD-C04",
+    "tol": "Hole centres ±0.10 mm trial",
+    "features": [
+      "3 mm stock with R2.5 inside bend",
+      "Two 70 x 48 windows R7",
+      "Two Ø4 spacer bores and Ø3.4 shelf pair",
+      "Three Ø3.4 deck holes"
+    ],
+    "hold": "Confirm bend allowance, rigidity, bonding and the nominal 10.1 mm H11 clearance.",
+    "buy": false
+  },
+  "T02_Spacer_A": {
+    "title": "Thermoblock spacer A",
+    "material": "EN 1.4301 stainless steel",
+    "process": "Turn and face tube",
+    "finish": "Deburr and passivate",
+    "datum": "Axis X-37.404423 Y160.243502, +Z to seat -117.395",
+    "tol": "Length 0/+0.10 mm trial",
+    "features": [
+      "OD 7 mm through bore 4 mm",
+      "Length 10.1 mm",
+      "Break both rims"
+    ],
+    "hold": "Check seating contact, end squareness and retention on the actual donor.",
+    "buy": false,
+    "turn": "Z"
+  },
+  "T03_Spacer_B": {
+    "title": "Thermoblock spacer B",
+    "material": "EN 1.4301 stainless steel",
+    "process": "Turn and face tube",
+    "finish": "Deburr and passivate",
+    "datum": "Axis X7.225577 Y149.143502, +Z to seat -89.795",
+    "tol": "Length 0/+0.10 mm trial",
+    "features": [
+      "OD 7 mm through bore 4 mm",
+      "Length 37.7 mm",
+      "Break both rims"
+    ],
+    "hold": "Check seating contact, end squareness and retention on the actual donor.",
+    "buy": false,
+    "turn": "Z"
+  },
+  "T04_Retainer_A": {
+    "title": "H11 S1 clearance gauge",
+    "material": "A2 stainless steel",
+    "process": "Purchased socket head screw",
+    "finish": "Passivated",
+    "datum": "S1 along +Z from Z-130.495",
+    "tol": "Vendor limits pending",
+    "features": [
+      "M2.5 x 19 mm nominal envelope",
+      "Full bearing face",
+      "Thread and drive omitted"
+    ],
+    "hold": "S1 throat restricts the shaft. A 3 mm gauge interferes. Verify OD-F16 and donor thread before specifying hardware.",
+    "buy": true,
+    "skip": true
+  },
+  "T05_Retainer_B": {
+    "title": "H11 S2 clearance gauge",
+    "material": "A2 stainless steel",
+    "process": "Purchased socket head screw",
+    "finish": "Passivated",
+    "datum": "S2 along +Z from Z-130.495",
+    "tol": "Vendor limits pending",
+    "features": [
+      "M3 x 45 mm nominal envelope",
+      "Full bearing face",
+      "Thread and drive omitted"
+    ],
+    "hold": "Measure the original OD-F16 thread, seat and depth. Envelope only.",
+    "buy": true,
+    "skip": true
+  },
+  "T06_Cradle": {
+    "title": "Pump cradle",
+    "material": "EN AW-6082 T6 aluminium",
+    "process": "CNC mill and bore",
+    "finish": "Clear anodized",
+    "datum": "Foot Y1.5, coil axis +X through Y43.075 Z-84.025",
+    "tol": "Saddle centre ±0.10 mm trial",
+    "features": [
+      "52 x 63.5 x 4 base",
+      "Four Ø3.4 deck holes",
+      "Twin 6 mm ribs at 28 mm pitch",
+      "Ø53.3 saddle, 2 M3 taps. See list."
+    ],
+    "hold": "Verify rail clearance, vibration travel, stiffness, insulation and tower thread engagement.",
+    "buy": false
+  },
+  "T07_LowerPad": {
+    "title": "Lower pump isolator",
+    "material": "Elastomer, grade open",
+    "process": "Mould and trim",
+    "finish": "Uncoated",
+    "datum": "Coil Y43.075 Z-84.025, side flats at ±19 mm",
+    "tol": "No preload tolerance assigned",
+    "features": [
+      "Ø53.3 / Ø47.3 concentric seat",
+      "38 mm axial span",
+      "Two side reliefs"
+    ],
+    "hold": "OD-H02 substitute study. Confirm compound, compression, heat and vibration response.",
+    "buy": false
+  },
+  "T08_UpperPad": {
+    "title": "Upper pump isolator",
+    "material": "Elastomer, grade open",
+    "process": "Mould and trim",
+    "finish": "Uncoated",
+    "datum": "Coil Y43.075 Z-84.025, side flats at ±19 mm",
+    "tol": "No preload tolerance assigned",
+    "features": [
+      "Ø53.3 / Ø47.3 concentric seat",
+      "8 mm axial span",
+      "Two side reliefs"
+    ],
+    "hold": "OD-H02 substitute study. Confirm compound, compression, heat and vibration response.",
+    "buy": false
+  },
+  "T09_Yoke": {
+    "title": "Pump clamp yoke",
+    "material": "EN AW-6082 T6 aluminium",
+    "process": "CNC mill and bore",
+    "finish": "Clear anodized",
+    "datum": "Tower tops Y61.075, seat X25.475",
+    "tol": "Counterbore depth ±0.05 mm trial",
+    "features": [
+      "Ø53.3 concave seat",
+      "Two Ø3.4 through holes",
+      "Ø6 counterbores 3.4 deep"
+    ],
+    "hold": "Verify elastomer preload, fastener access and clearance to pump rails.",
+    "buy": false
+  },
+  "T10_Clamp_A": {
+    "title": "Pump clamp screw A",
+    "material": "A2 stainless steel",
+    "process": "Purchased socket head screw",
+    "finish": "Passivated",
+    "datum": "X25.475 Z-114.275, -Y from Y69.425",
+    "tol": "Vendor limits pending",
+    "features": [
+      "M3 x 16 mm nominal envelope",
+      "Full bearing face",
+      "Thread and drive omitted"
+    ],
+    "hold": "Verify tower thread depth, tightening load and vibration retention.",
+    "buy": true,
+    "skip": true
+  },
+  "T11_Clamp_B": {
+    "title": "Pump clamp screw B",
+    "material": "A2 stainless steel",
+    "process": "Purchased socket head screw",
+    "finish": "Passivated",
+    "datum": "X25.475 Z-53.775, -Y from Y69.425",
+    "tol": "Vendor limits pending",
+    "features": [
+      "M3 x 16 mm nominal envelope",
+      "Full bearing face",
+      "Thread and drive omitted"
+    ],
+    "hold": "Verify tower thread depth, tightening load and vibration retention.",
+    "buy": true,
+    "skip": true
+  },
+  "V01_Fork": {
+    "title": "Valve fork",
+    "material": "EN AW-6082 T6 aluminium",
+    "process": "CNC mill",
+    "finish": "Clear anodized",
+    "datum": "S11 right cheek X73, H22 flange Y130.596485",
+    "tol": "Ear centres ±0.10 mm trial",
+    "features": [
+      "3.5 mm cheek",
+      "Separate 6 mm support ears",
+      "Open central stem passage",
+      "2 M3 in ears, 2 Ø3.4 in cheek."
+    ],
+    "hold": "Confirm ear fit, valve access, hose movement and mounting load.",
+    "buy": false
+  },
+  "V02_Ear_A": {
+    "title": "Valve flange screw A",
+    "material": "A2 stainless steel",
+    "process": "Purchased socket head screw",
+    "finish": "Passivated",
+    "datum": "X51.127455 Z-100.3925, -Y from Y132.856485",
+    "tol": "Vendor limits pending",
+    "features": [
+      "M3 x 8 mm nominal envelope",
+      "Full bearing face",
+      "Thread and drive omitted"
+    ],
+    "hold": "Verify head seating in the donor recess and thread depth.",
+    "buy": true,
+    "skip": true
+  },
+  "V03_Ear_B": {
+    "title": "Valve flange screw B",
+    "material": "A2 stainless steel",
+    "process": "Purchased socket head screw",
+    "finish": "Passivated",
+    "datum": "X51.127455 Z-69.6075, -Y from Y132.856485",
+    "tol": "Vendor limits pending",
+    "features": [
+      "M3 x 8 mm nominal envelope",
+      "Full bearing face",
+      "Thread and drive omitted"
+    ],
+    "hold": "Verify head seating in the donor recess and thread depth.",
+    "buy": true,
+    "skip": true
+  },
+  "V04_Post_A": {
+    "title": "Valve post screw A",
+    "material": "A2 stainless steel",
+    "process": "Purchased socket head screw",
+    "finish": "Passivated",
+    "datum": "Y114 Z-53, -X from X76.5",
+    "tol": "Vendor limits pending",
+    "features": [
+      "M3 x 10 mm nominal envelope",
+      "Full bearing face",
+      "Thread and drive omitted"
+    ],
+    "hold": "Confirm side access with shell removed and right post thread engagement.",
+    "buy": true,
+    "skip": true
+  },
+  "V05_Post_B": {
+    "title": "Valve post screw B",
+    "material": "A2 stainless steel",
+    "process": "Purchased socket head screw",
+    "finish": "Passivated",
+    "datum": "Y141 Z-53, -X from X76.5",
+    "tol": "Vendor limits pending",
+    "features": [
+      "M3 x 10 mm nominal envelope",
+      "Full bearing face",
+      "Thread and drive omitted"
+    ],
+    "hold": "Confirm side access with shell removed and right post thread engagement.",
+    "buy": true,
+    "skip": true
+  },
+  "V06_Shelf": {
+    "title": "Flowmeter shelf",
+    "material": "EN 1.4301 stainless steel",
+    "process": "Form blank and machine locating features",
+    "finish": "Satin passivated",
+    "datum": "T01 front Z-127.495, H24 rim Y204.265",
+    "tol": "Seat depth ±0.05 mm trial",
+    "features": [
+      "3 mm return and ledge",
+      "Ø28.8 pocket 0.85 deep",
+      "Ø4.8 and Ø3.8 pin reliefs",
+      "2 M3 in return and 2 M3 on ledge."
+    ],
+    "hold": "Confirm pin fit, retained height, heat separation and access to meter ports.",
+    "buy": false
+  },
+  "V07_Shelf_A": {
+    "title": "Flowmeter shelf screw A",
+    "material": "A2 stainless steel",
+    "process": "Purchased socket head screw",
+    "finish": "Passivated",
+    "datum": "X-55 Y169.5, +Z from Z-130.495",
+    "tol": "Vendor limits pending",
+    "features": [
+      "M3 x 6 mm nominal envelope",
+      "Full bearing face",
+      "Thread and drive omitted"
+    ],
+    "hold": "Check engagement in the 3 mm return and rear tool access.",
+    "buy": true,
+    "skip": true
+  },
+  "V08_Shelf_B": {
+    "title": "Flowmeter shelf screw B",
+    "material": "A2 stainless steel",
+    "process": "Purchased socket head screw",
+    "finish": "Passivated",
+    "datum": "X-20 Y169.5, +Z from Z-130.495",
+    "tol": "Vendor limits pending",
+    "features": [
+      "M3 x 6 mm nominal envelope",
+      "Full bearing face",
+      "Thread and drive omitted"
+    ],
+    "hold": "Check engagement in the 3 mm return and rear tool access.",
+    "buy": true,
+    "skip": true
+  },
+  "V09_Sleeve_A": {
+    "title": "Flowmeter clamp spacer A",
+    "material": "EN 1.4301 stainless steel",
+    "process": "Turn and face tube",
+    "finish": "Deburr and passivate",
+    "datum": "X-36.174678 Z-120.25, +Y from Y204.265",
+    "tol": "Length ±0.05 mm trial",
+    "features": [
+      "OD 6 mm through bore 3.4 mm",
+      "Length 19.9 mm",
+      "Break both rims"
+    ],
+    "hold": "Check seating contact, end squareness and retention on the actual donor.",
+    "buy": false,
+    "same": [
+      "V10_Sleeve_B"
+    ],
+    "turn": "Y"
+  },
+  "V10_Sleeve_B": {
+    "title": "Flowmeter clamp spacer B",
+    "material": "EN 1.4301 stainless steel",
+    "process": "Turn and face tube",
+    "finish": "Deburr and passivate",
+    "datum": "X-36.174678 Z-71.75, +Y from Y204.265",
+    "tol": "Length ±0.05 mm trial",
+    "features": [
+      "OD 6 mm through bore 3.4 mm",
+      "Length 19.9 mm",
+      "Break both rims"
+    ],
+    "hold": "Check seating contact, end squareness and retention on the actual donor.",
+    "buy": false,
+    "representative": "V09_Sleeve_A"
+  },
+  "V11_Tab_A": {
+    "title": "Flowmeter flange tab A",
+    "material": "EN 1.4301 stainless steel",
+    "process": "Laser cut and edge finish",
+    "finish": "Satin passivated",
+    "datum": "X-36.174678 Z-120.25, bearing Y224.165",
+    "tol": "Flatness 0.10 mm trial",
+    "features": [
+      "2.1 mm tab",
+      "Ø3.4 clamp clearance",
+      "R2 corners"
+    ],
+    "hold": "Confirm tab contact, restraint, polymer stress and outlet clearance.",
+    "buy": false,
+    "flat": "Y"
+  },
+  "V12_Tab_B": {
+    "title": "Flowmeter flange tab B",
+    "material": "EN 1.4301 stainless steel",
+    "process": "Laser cut and edge finish",
+    "finish": "Satin passivated",
+    "datum": "X-36.174678 Z-71.75, bearing Y224.165",
+    "tol": "Flatness 0.10 mm trial",
+    "features": [
+      "2.1 mm tab",
+      "Ø3.4 clamp clearance",
+      "R2 corners"
+    ],
+    "hold": "Confirm tab contact, restraint, polymer stress and outlet clearance.",
+    "buy": false,
+    "flat": "Y"
+  },
+  "V13_Stop_A": {
+    "title": "Flowmeter clamp screw A",
+    "material": "A2 stainless steel",
+    "process": "Purchased socket head screw",
+    "finish": "Passivated",
+    "datum": "X-36.174678 Z-120.25, -Y from Y226.265",
+    "tol": "Vendor limits pending",
+    "features": [
+      "M3 x 24 mm nominal envelope",
+      "Full bearing face",
+      "Thread and drive omitted"
+    ],
+    "hold": "Check thread engagement and tab clamping without distorting the flange.",
+    "buy": true,
+    "skip": true
+  },
+  "V14_Stop_B": {
+    "title": "Flowmeter clamp screw B",
+    "material": "A2 stainless steel",
+    "process": "Purchased socket head screw",
+    "finish": "Passivated",
+    "datum": "X-36.174678 Z-71.75, -Y from Y226.265",
+    "tol": "Vendor limits pending",
+    "features": [
+      "M3 x 24 mm nominal envelope",
+      "Full bearing face",
+      "Thread and drive omitted"
+    ],
+    "hold": "Check thread engagement and tab clamping without distorting the flange.",
+    "buy": true,
+    "skip": true
+  },
+  "E01_Cradle": {
+    "title": "Power board cradle",
+    "material": "PPS candidate",
+    "process": "Machine mock-up from billet",
+    "finish": "Deburred",
+    "datum": "X centre, PCB Z -34.588, posts X +/-63",
+    "tol": "Check seats within 0.10 mm",
+    "features": [
+      "126 x 62.5, rear pocket width 109",
+      "H1/H2 and H5/H6 standoffs 2.788 high",
+      "Post axes Y188,199 Z-52.5",
+      "Tap per list. CAD shows shank limits."
+    ],
+    "hold": "Confirm H5/H6 are permitted mechanical supports and review material, heat and shielding",
+    "buy": false
+  },
+  "E02_Screw_H1": {
+    "title": "M3 x 6 socket cap screw",
+    "material": "Stainless steel candidate",
+    "process": "Purchased fastener reference",
+    "finish": "Plain",
+    "datum": "Head bearing plane X 44.917 Y 237.0665 Z -36.15",
+    "tol": "Supplier envelope pending",
+    "features": [
+      "M3 nominal, 6 mm under head",
+      "Socket and thread detail omitted"
+    ],
+    "hold": "Verify PCB bearing annulus and receiver",
+    "buy": true,
+    "skip": true
+  },
+  "E02_Screw_H2": {
+    "title": "M3 x 6 socket cap screw",
+    "material": "Stainless steel candidate",
+    "process": "Purchased fastener reference",
+    "finish": "Plain",
+    "datum": "Head bearing plane X 44.907 Y 185.0565 Z -36.15",
+    "tol": "Supplier envelope pending",
+    "features": [
+      "M3 nominal, 6 mm under head",
+      "Socket and thread detail omitted"
+    ],
+    "hold": "Verify PCB bearing annulus and receiver",
+    "buy": true,
+    "skip": true
+  },
+  "E02_Screw_H5": {
+    "title": "M2 x 6 socket cap screw",
+    "material": "Stainless steel candidate",
+    "process": "Purchased fastener reference",
+    "finish": "Plain",
+    "datum": "Head bearing plane X -12.599 Y 239.0415 Z -36.15",
+    "tol": "Supplier envelope pending",
+    "features": [
+      "M2 nominal, 6 mm under head",
+      "Socket and thread detail omitted"
+    ],
+    "hold": "Unconfirmed use of donor opening, inspect before any fastener choice",
+    "buy": true,
+    "skip": true
+  },
+  "E02_Screw_H6": {
+    "title": "M2 x 6 socket cap screw",
+    "material": "Stainless steel candidate",
+    "process": "Purchased fastener reference",
+    "finish": "Plain",
+    "datum": "Head bearing plane X -12.591 Y 188.0575 Z -36.15",
+    "tol": "Supplier envelope pending",
+    "features": [
+      "M2 nominal, 6 mm under head",
+      "Socket and thread detail omitted"
+    ],
+    "hold": "Unconfirmed use of donor opening, inspect before any fastener choice",
+    "buy": true,
+    "skip": true
+  },
+  "E03_Divider": {
+    "title": "Rear compartment divider",
+    "material": "PPS sheet candidate",
+    "process": "Profile cut and drill",
+    "finish": "Deburred",
+    "datum": "Front face Z -62",
+    "tol": "Check hole position within 0.10 mm",
+    "features": [
+      "124 x 62.5 x 1.6",
+      "Four clearance holes diameter 2.9",
+      "Centres X +/-58.75, Y195 and 232"
+    ],
+    "hold": "Open bottom, review splash exposure and heat. No insulation or sealing rating",
+    "buy": false,
+    "flat": "Z"
+  },
+  "E04_Screw_1": {
+    "title": "M2.5 x 8 socket cap screw",
+    "material": "Stainless steel candidate",
+    "process": "Purchased fastener reference",
+    "finish": "Plain",
+    "datum": "Head bearing plane X -58.75 Y 195 Z -63.6",
+    "tol": "Supplier envelope pending",
+    "features": [
+      "M2.5 nominal, 8 mm under head",
+      "Socket and thread detail omitted"
+    ],
+    "hold": "Review receiving feature and rear service tool clearance",
+    "buy": true,
+    "skip": true
+  },
+  "E04_Screw_2": {
+    "title": "M2.5 x 8 socket cap screw",
+    "material": "Stainless steel candidate",
+    "process": "Purchased fastener reference",
+    "finish": "Plain",
+    "datum": "Head bearing plane X -58.75 Y 232 Z -63.6",
+    "tol": "Supplier envelope pending",
+    "features": [
+      "M2.5 nominal, 8 mm under head",
+      "Socket and thread detail omitted"
+    ],
+    "hold": "Review receiving feature and rear service tool clearance",
+    "buy": true,
+    "skip": true
+  },
+  "E04_Screw_3": {
+    "title": "M2.5 x 8 socket cap screw",
+    "material": "Stainless steel candidate",
+    "process": "Purchased fastener reference",
+    "finish": "Plain",
+    "datum": "Head bearing plane X 58.75 Y 195 Z -63.6",
+    "tol": "Supplier envelope pending",
+    "features": [
+      "M2.5 nominal, 8 mm under head",
+      "Socket and thread detail omitted"
+    ],
+    "hold": "Review receiving feature and rear service tool clearance",
+    "buy": true,
+    "skip": true
+  },
+  "E04_Screw_4": {
+    "title": "M2.5 x 8 socket cap screw",
+    "material": "Stainless steel candidate",
+    "process": "Purchased fastener reference",
+    "finish": "Plain",
+    "datum": "Head bearing plane X 58.75 Y 232 Z -63.6",
+    "tol": "Supplier envelope pending",
+    "features": [
+      "M2.5 nominal, 8 mm under head",
+      "Socket and thread detail omitted"
+    ],
+    "hold": "Review receiving feature and rear service tool clearance",
+    "buy": true,
+    "skip": true
+  },
+  "E05_Card": {
+    "title": "Three-key fit coupon",
+    "material": "Blank laminate candidate",
+    "process": "Profile cut and drill",
+    "finish": "Unpopulated",
+    "datum": "Front face Z92.6, X centre",
+    "tol": "Check hole position within 0.10 mm",
+    "features": [
+      "114 x 27.5 x 1.6",
+      "Two diameter 3.3 holes, X +/-43 at Y208",
+      "Mechanical substitute for OD-E02"
+    ],
+    "hold": "Custom concept only. No circuit, switching logic or live compatibility",
+    "buy": false,
+    "flat": "Z"
+  },
+  "E06_Sleeve_L": {
+    "title": "Switch card spacer",
+    "material": "PEEK candidate",
+    "process": "Turn and bore",
+    "finish": "Deburred",
+    "datum": "X -43 Y208 Z86",
+    "tol": "Match height within 0.05 mm",
+    "features": [
+      "OD 7.2, ID 3.3, height 5",
+      "End radius 0.18"
+    ],
+    "hold": "Check card stiffness and flatness",
+    "buy": false,
+    "same": [
+      "E06_Sleeve_R"
+    ],
+    "turn": "Z"
+  },
+  "E07_Screw_L": {
+    "title": "M3 x 12 socket cap screw",
+    "material": "Stainless steel candidate",
+    "process": "Purchased fastener reference",
+    "finish": "Plain",
+    "datum": "Head bearing plane X -43 Y208 Z92.6",
+    "tol": "Supplier envelope pending",
+    "features": [
+      "M3 nominal, 12 mm under head",
+      "Socket and thread detail omitted"
+    ],
+    "hold": "Verify S13 receiving bore before skin installation",
+    "buy": true,
+    "skip": true
+  },
+  "E06_Sleeve_R": {
+    "title": "Switch card spacer",
+    "material": "PEEK candidate",
+    "process": "Turn and bore",
+    "finish": "Deburred",
+    "datum": "X 43 Y208 Z86",
+    "tol": "Match height within 0.05 mm",
+    "features": [
+      "OD 7.2, ID 3.3, height 5",
+      "End radius 0.18"
+    ],
+    "hold": "Check card stiffness and flatness",
+    "buy": false,
+    "representative": "E06_Sleeve_L"
+  },
+  "E07_Screw_R": {
+    "title": "M3 x 12 socket cap screw",
+    "material": "Stainless steel candidate",
+    "process": "Purchased fastener reference",
+    "finish": "Plain",
+    "datum": "Head bearing plane X 43 Y208 Z92.6",
+    "tol": "Supplier envelope pending",
+    "features": [
+      "M3 nominal, 12 mm under head",
+      "Socket and thread detail omitted"
+    ],
+    "hold": "Verify S13 receiving bore before skin installation",
+    "buy": true,
+    "skip": true
+  },
+  "E08_Switch_1": {
+    "title": "Switch body reference",
+    "material": "Polymer candidate",
+    "process": "Modelled package envelope",
+    "finish": "As supplied",
+    "datum": "X -26.6121 Y 218.743 Z92.6",
+    "tol": "Vendor data required",
+    "features": [
+      "9.6 square, height 3.6",
+      "Corner radius 1"
+    ],
+    "hold": "No switch selected. Body and plunger represent one unit",
+    "buy": true,
+    "skip": true
+  },
+  "E09_Plunger_1": {
+    "title": "Switch plunger reference",
+    "material": "Polymer candidate",
+    "process": "Included in switch body",
+    "finish": "As supplied",
+    "datum": "X -26.6121 Y 218.743 Z96.2",
+    "tol": "Vendor data required",
+    "features": [
+      "OD 4.4 x 4.1",
+      "End radius 0.25"
+    ],
+    "hold": "Not a separate purchase. Confirm travel and return force",
+    "buy": false,
+    "turn": "Z",
+    "same": [
+      "E09_Plunger_2",
+      "E09_Plunger_3"
+    ]
+  },
+  "E10_Stop_1": {
+    "title": "Button retention flange",
+    "material": "POM candidate",
+    "process": "Turn from stock",
+    "finish": "Fine matte",
+    "datum": "X -26.6121 Y 218.743 Z101.5",
+    "tol": "Check axial stack within 0.05 mm",
+    "features": [
+      "OD 22.6 x 1.2",
+      "Bond plane on S17 tail",
+      "Front stop against S16"
+    ],
+    "hold": "Bond compatibility and mechanical retention untested. No adhesive thickness modelled",
+    "buy": false,
+    "same": [
+      "E10_Stop_2",
+      "E10_Stop_3"
+    ],
+    "turn": "Z"
+  },
+  "E08_Switch_2": {
+    "title": "Switch body reference",
+    "material": "Polymer candidate",
+    "process": "Modelled package envelope",
+    "finish": "As supplied",
+    "datum": "X 0 Y 214 Z92.6",
+    "tol": "Vendor data required",
+    "features": [
+      "9.6 square, height 3.6",
+      "Corner radius 1"
+    ],
+    "hold": "No switch selected. Body and plunger represent one unit",
+    "buy": true,
+    "skip": true
+  },
+  "E09_Plunger_2": {
+    "title": "Switch plunger reference",
+    "material": "Polymer candidate",
+    "process": "Included in switch body",
+    "finish": "As supplied",
+    "datum": "X 0 Y 214 Z96.2",
+    "tol": "Vendor data required",
+    "features": [
+      "OD 4.4 x 4.1",
+      "End radius 0.25"
+    ],
+    "hold": "Not a separate purchase. Confirm travel and return force",
+    "buy": false,
+    "representative": "E09_Plunger_1"
+  },
+  "E10_Stop_2": {
+    "title": "Button retention flange",
+    "material": "POM candidate",
+    "process": "Turn from stock",
+    "finish": "Fine matte",
+    "datum": "X 0 Y 214 Z101.5",
+    "tol": "Check axial stack within 0.05 mm",
+    "features": [
+      "OD 22.6 x 1.2",
+      "Bond plane on S17 tail",
+      "Front stop against S16"
+    ],
+    "hold": "Bond compatibility and mechanical retention untested. No adhesive thickness modelled",
+    "buy": false,
+    "representative": "E10_Stop_1"
+  },
+  "E08_Switch_3": {
+    "title": "Switch body reference",
+    "material": "Polymer candidate",
+    "process": "Modelled package envelope",
+    "finish": "As supplied",
+    "datum": "X 26.4751 Y 219.2256 Z92.6",
+    "tol": "Vendor data required",
+    "features": [
+      "9.6 square, height 3.6",
+      "Corner radius 1"
+    ],
+    "hold": "No switch selected. Body and plunger represent one unit",
+    "buy": true,
+    "skip": true
+  },
+  "E09_Plunger_3": {
+    "title": "Switch plunger reference",
+    "material": "Polymer candidate",
+    "process": "Included in switch body",
+    "finish": "As supplied",
+    "datum": "X 26.4751 Y 219.2256 Z96.2",
+    "tol": "Vendor data required",
+    "features": [
+      "OD 4.4 x 4.1",
+      "End radius 0.25"
+    ],
+    "hold": "Not a separate purchase. Confirm travel and return force",
+    "buy": false,
+    "representative": "E09_Plunger_1"
+  },
+  "E10_Stop_3": {
+    "title": "Button retention flange",
+    "material": "POM candidate",
+    "process": "Turn from stock",
+    "finish": "Fine matte",
+    "datum": "X 26.4751 Y 219.2256 Z101.5",
+    "tol": "Check axial stack within 0.05 mm",
+    "features": [
+      "OD 22.6 x 1.2",
+      "Bond plane on S17 tail",
+      "Front stop against S16"
+    ],
+    "hold": "Bond compatibility and mechanical retention untested. No adhesive thickness modelled",
+    "buy": false,
+    "representative": "E10_Stop_1"
+  },
+  "E11_Indicator": {
+    "title": "Indicator package reference",
+    "material": "Polymer candidate",
+    "process": "Provisional purchased envelope",
+    "finish": "As supplied",
+    "datum": "X51 Y216 Z92.6",
+    "tol": "Vendor data required",
+    "features": [
+      "5.2 square, height 3.0"
+    ],
+    "hold": "Mechanical package only, specification open",
+    "buy": true,
+    "skip": true
+  },
+  "E12_Guide": {
+    "title": "Indicator guide",
+    "material": "Clear polycarbonate candidate",
+    "process": "Turn and face",
+    "finish": "Polish ends",
+    "datum": "X51 Y216 Z95.6",
+    "tol": "Check axial stack within 0.05 mm",
+    "features": [
+      "OD 3.5 x 6.4",
+      "Meets S18 at Z102"
+    ],
+    "hold": "Review alignment and attachment to lens",
+    "buy": false,
+    "turn": "Z"
+  },
+  "M02_CrownTube_1": {
+    "title": "Crown stand-off",
+    "material": "Al 6082-T6",
+    "process": "Turn and face",
+    "finish": "Clear anodized",
+    "datum": "Axis Y, lower Y215",
+    "features": [
+      "OD 9 / ID 3.5. Length 30.",
+      "R0.2 on all rims."
+    ],
+    "tol": "Length +/-0.05",
+    "hold": "Check lid seating and full screw grip.",
+    "same": [
+      "M02_CrownTube_2"
+    ],
+    "turn": "Y"
+  },
+  "S12_Arm_R": {
+    "title": "Frame arm",
+    "material": "Al 6082-T6",
+    "process": "CNC mill",
+    "finish": "Graphite",
+    "features": [
+      "Plan R3. Edge R0.7.",
+      "M3x0.5 blind at Z36, 9 deep.",
+      "Cross bores at Y208, Z0 and 54."
+    ],
+    "hold": "Inspect end spacing and sleeve contact on both sides.",
+    "datum": "Lower Y205, X-68, rear Z-64",
+    "tol": "Linear +/-0.15, centres +/-0.10",
+    "representative": "S12_Arm_L"
+  },
+  "S16_Seat_2": {
+    "title": "Key bezel",
+    "material": "POM-C",
+    "process": "Turn",
+    "finish": "Graphite",
+    "features": [
+      "Four profile edges R0.2.",
+      "Concentric seat. Axis along Z."
+    ],
+    "hold": "Measure key running clearance after finishing.",
+    "turn": "Z",
+    "tol": "Diameters +/-0.04",
+    "datum": "Axis Z, front rim face",
+    "representative": "S16_Seat_1"
+  },
+  "S16_Seat_3": {
+    "title": "Key bezel",
+    "material": "POM-C",
+    "process": "Turn",
+    "finish": "Graphite",
+    "features": [
+      "Four profile edges R0.2.",
+      "Concentric seat. Axis along Z."
+    ],
+    "hold": "Measure key running clearance after finishing.",
+    "turn": "Z",
+    "tol": "Diameters +/-0.04",
+    "datum": "Axis Z, front rim face",
+    "representative": "S16_Seat_1"
+  },
+  "S17_Key_2": {
+    "title": "Key cap",
+    "material": "POM-C",
+    "process": "Turn",
+    "finish": "Satin effect",
+    "features": [
+      "Both edges R0.85. Axis along Z.",
+      "Mark individually after fit review."
+    ],
+    "hold": "Allow switch travel and verify graphic orientation.",
+    "turn": "Z",
+    "tol": "Diameters +/-0.04",
+    "datum": "Axis Z, front rim face",
+    "representative": "S17_Key_1"
+  },
+  "S17_Key_3": {
+    "title": "Key cap",
+    "material": "POM-C",
+    "process": "Turn",
+    "finish": "Satin effect",
+    "features": [
+      "Both edges R0.85. Axis along Z.",
+      "Mark individually after fit review."
+    ],
+    "hold": "Allow switch travel and verify graphic orientation.",
+    "turn": "Z",
+    "tol": "Diameters +/-0.04",
+    "datum": "Axis Z, front rim face",
+    "representative": "S17_Key_1"
+  },
+  "S19_Pad_2": {
+    "title": "Foot pad",
+    "material": "Silicone",
+    "process": "Form-cut silicone",
+    "finish": "Graphite",
+    "features": [
+      "Ø22 x 5 installed pad.",
+      "R1.15 edges. Bond to S04.",
+      "Bond layer included in height."
+    ],
+    "hold": "Test adhesion, creep and slip on a wet counter.",
+    "turn": "Y",
+    "datum": "Y-9 bonding plane and axis",
+    "tol": "Height +/-0.15",
+    "representative": "S19_Pad_1"
+  },
+  "S19_Pad_3": {
+    "title": "Foot pad",
+    "material": "Silicone",
+    "process": "Form-cut silicone",
+    "finish": "Graphite",
+    "features": [
+      "Ø22 x 5 installed pad.",
+      "R1.15 edges. Bond to S04.",
+      "Bond layer included in height."
+    ],
+    "hold": "Test adhesion, creep and slip on a wet counter.",
+    "turn": "Y",
+    "datum": "Y-9 bonding plane and axis",
+    "tol": "Height +/-0.15",
+    "representative": "S19_Pad_1"
+  },
+  "S19_Pad_4": {
+    "title": "Foot pad",
+    "material": "Silicone",
+    "process": "Form-cut silicone",
+    "finish": "Graphite",
+    "features": [
+      "Ø22 x 5 installed pad.",
+      "R1.15 edges. Bond to S04.",
+      "Bond layer included in height."
+    ],
+    "hold": "Test adhesion, creep and slip on a wet counter.",
+    "turn": "Y",
+    "datum": "Y-9 bonding plane and axis",
+    "tol": "Height +/-0.15",
+    "representative": "S19_Pad_1"
+  },
+  "S21_Stop_2": {
+    "features": [
+      "Plan R2. All rims R0.25.",
+      "0.15 bonding allowance in height.",
+      "Centres X +/-69, Z-21 and 85."
+    ],
+    "datum": "Grate lower face Y17",
+    "tol": "Linear +/-0.15, centres +/-0.10",
+    "title": "Grille guide",
+    "material": "304 stainless",
+    "process": "CNC mill",
+    "finish": "Passivated",
+    "hold": "Test removal, adhesive and cleaning.",
+    "representative": "S21_Stop_1"
+  },
+  "S21_Stop_3": {
+    "features": [
+      "Plan R2. All rims R0.25.",
+      "0.15 bonding allowance in height.",
+      "Centres X +/-69, Z-21 and 85."
+    ],
+    "datum": "Grate lower face Y17",
+    "tol": "Linear +/-0.15, centres +/-0.10",
+    "title": "Grille guide",
+    "material": "304 stainless",
+    "process": "CNC mill",
+    "finish": "Passivated",
+    "hold": "Test removal, adhesive and cleaning.",
+    "representative": "S21_Stop_1"
+  },
+  "S21_Stop_4": {
+    "features": [
+      "Plan R2. All rims R0.25.",
+      "0.15 bonding allowance in height.",
+      "Centres X +/-69, Z-21 and 85."
+    ],
+    "datum": "Grate lower face Y17",
+    "tol": "Linear +/-0.15, centres +/-0.10",
+    "title": "Grille guide",
+    "material": "304 stainless",
+    "process": "CNC mill",
+    "finish": "Passivated",
+    "hold": "Test removal, adhesive and cleaning.",
+    "representative": "S21_Stop_1"
+  },
+  "M02_CrownTube_2": {
+    "title": "Crown stand-off",
+    "material": "Al 6082-T6",
+    "process": "Turn and face",
+    "finish": "Clear anodized",
+    "datum": "Axis Y, lower Y215",
+    "features": [
+      "OD 9 / ID 3.5. Length 30.",
+      "R0.2 on all rims."
+    ],
+    "tol": "Length +/-0.05",
+    "hold": "Check lid seating and full screw grip.",
+    "turn": "Y",
+    "representative": "M02_CrownTube_1"
+  },
+  "F01_Base_1": {
+    "title": "M3 x 12 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Base to mantle"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F01_Base_2": {
+    "title": "M3 x 12 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Base to mantle"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F01_Base_3": {
+    "title": "M3 x 12 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Base to mantle"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F01_Base_4": {
+    "title": "M3 x 12 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Base to mantle"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F02_Rear_1": {
+    "title": "M3 x 8 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Crown to mantle"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F02_Rear_2": {
+    "title": "M3 x 8 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Crown to mantle"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F03_Front_1": {
+    "title": "M3 x 40 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Crown to arms"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F03_Front_2": {
+    "title": "M3 x 40 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Crown to arms"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F04_Toe_1": {
+    "title": "M3 x 6 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Toe to deck"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F04_Toe_2": {
+    "title": "M3 x 6 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Toe to deck"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F05_Heel_L1": {
+    "title": "M4 x 12 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Deck to posts"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F05_Heel_L2": {
+    "title": "M4 x 12 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Deck to posts"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F05_Heel_R1": {
+    "title": "M4 x 12 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Deck to posts"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F05_Heel_R2": {
+    "title": "M4 x 12 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Deck to posts"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F06_Arm_L1": {
+    "title": "M4 x 16 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Arms to posts"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F06_Arm_L2": {
+    "title": "M4 x 16 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Arms to posts"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F06_Arm_R1": {
+    "title": "M4 x 16 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Arms to posts"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F06_Arm_R2": {
+    "title": "M4 x 16 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Arms to posts"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F07_Bridge_L1": {
+    "title": "M3 x 16 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Bridge to arms"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F07_Bridge_L2": {
+    "title": "M3 x 16 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Bridge to arms"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F07_Bridge_R1": {
+    "title": "M3 x 16 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Bridge to arms"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F07_Bridge_R2": {
+    "title": "M3 x 16 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Bridge to arms"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F08_Bay_L1": {
+    "title": "M3 x 16 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Cradle to posts"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F08_Bay_L2": {
+    "title": "M3 x 16 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Cradle to posts"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F08_Bay_R1": {
+    "title": "M3 x 16 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Cradle to posts"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F08_Bay_R2": {
+    "title": "M3 x 16 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Cradle to posts"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F09_Group_1": {
+    "title": "M3 x 10 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Group to bridge"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F09_Group_2": {
+    "title": "M3 x 10 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Group to bridge"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F09_Group_3": {
+    "title": "M3 x 10 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Group to bridge"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F09_Group_4": {
+    "title": "M3 x 10 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Group to bridge"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F10_Heat_1": {
+    "title": "M3 x 6 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Backstay to deck"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F10_Heat_2": {
+    "title": "M3 x 6 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Backstay to deck"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F10_Heat_3": {
+    "title": "M3 x 6 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Backstay to deck"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F11_Pump_1": {
+    "title": "M3 x 8 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Pump to deck"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F11_Pump_2": {
+    "title": "M3 x 8 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Pump to deck"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F11_Pump_3": {
+    "title": "M3 x 8 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Pump to deck"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "F11_Pump_4": {
+    "title": "M3 x 8 socket cap",
+    "material": "Stainless candidate",
+    "process": "Purchased",
+    "finish": "Plain",
+    "features": [
+      "Pump to deck"
+    ],
+    "hold": "Confirm head dimensions, torque and thread engagement",
+    "buy": true,
+    "skip": true
+  },
+  "M01_Insert_1": {
+    "title": "M3 insert 4.6 OD x 6",
+    "material": "Brass",
+    "process": "Purchased",
+    "finish": "Per supplier",
+    "features": [
+      "Select insert and determine pilot from pull tests"
+    ],
+    "hold": "Select insert and determine pilot from pull tests",
+    "buy": true,
+    "skip": true
+  },
+  "M01_Insert_2": {
+    "title": "M3 insert 4.6 OD x 6",
+    "material": "Brass",
+    "process": "Purchased",
+    "finish": "Per supplier",
+    "features": [
+      "Select insert and determine pilot from pull tests"
+    ],
+    "hold": "Select insert and determine pilot from pull tests",
+    "buy": true,
+    "skip": true
+  },
+  "M01_Insert_3": {
+    "title": "M3 insert 4.6 OD x 6",
+    "material": "Brass",
+    "process": "Purchased",
+    "finish": "Per supplier",
+    "features": [
+      "Select insert and determine pilot from pull tests"
+    ],
+    "hold": "Select insert and determine pilot from pull tests",
+    "buy": true,
+    "skip": true
+  },
+  "M01_Insert_4": {
+    "title": "M3 insert 4.6 OD x 6",
+    "material": "Brass",
+    "process": "Purchased",
+    "finish": "Per supplier",
+    "features": [
+      "Select insert and determine pilot from pull tests"
+    ],
+    "hold": "Select insert and determine pilot from pull tests",
+    "buy": true,
+    "skip": true
+  },
+  "M01_Insert_5": {
+    "title": "M3 insert 4.6 OD x 6",
+    "material": "Brass",
+    "process": "Purchased",
+    "finish": "Per supplier",
+    "features": [
+      "Select insert and determine pilot from pull tests"
+    ],
+    "hold": "Select insert and determine pilot from pull tests",
+    "buy": true,
+    "skip": true
+  },
+  "M01_Insert_6": {
+    "title": "M3 insert 4.6 OD x 6",
+    "material": "Brass",
+    "process": "Purchased",
+    "finish": "Per supplier",
+    "features": [
+      "Select insert and determine pilot from pull tests"
+    ],
+    "hold": "Select insert and determine pilot from pull tests",
+    "buy": true,
+    "skip": true
+  },
+  "M03_GroupInsert_1": {
+    "title": "Group insert 4 OD x 5 M3",
+    "material": "Brass",
+    "process": "Purchased",
+    "finish": "Per supplier",
+    "features": [
+      "Prove group load capacity, pilot and actual insert"
+    ],
+    "hold": "Prove group load capacity, pilot and actual insert",
+    "buy": true,
+    "skip": true
+  },
+  "M03_GroupInsert_2": {
+    "title": "Group insert 4 OD x 5 M3",
+    "material": "Brass",
+    "process": "Purchased",
+    "finish": "Per supplier",
+    "features": [
+      "Prove group load capacity, pilot and actual insert"
+    ],
+    "hold": "Prove group load capacity, pilot and actual insert",
+    "buy": true,
+    "skip": true
+  },
+  "M03_GroupInsert_3": {
+    "title": "Group insert 4 OD x 5 M3",
+    "material": "Brass",
+    "process": "Purchased",
+    "finish": "Per supplier",
+    "features": [
+      "Prove group load capacity, pilot and actual insert"
+    ],
+    "hold": "Prove group load capacity, pilot and actual insert",
+    "buy": true,
+    "skip": true
+  },
+  "M03_GroupInsert_4": {
+    "title": "Group insert 4 OD x 5 M3",
+    "material": "Brass",
+    "process": "Purchased",
+    "finish": "Per supplier",
+    "features": [
+      "Prove group load capacity, pilot and actual insert"
+    ],
+    "hold": "Prove group load capacity, pilot and actual insert",
+    "buy": true,
+    "skip": true
+  },
+  "M04_Dowel_Tank1": {
+    "title": "Locating pin 4 x 5",
+    "material": "304 stainless",
+    "process": "Purchased",
+    "finish": "Per supplier",
+    "features": [
+      "Seat 3 deep, verify 2 projection. Select fit and retaining method"
+    ],
+    "hold": "Seat 3 deep, verify 2 projection. Select fit and retaining method",
+    "buy": true,
+    "skip": true
+  },
+  "M04_Dowel_Tank2": {
+    "title": "Locating pin 4 x 5",
+    "material": "304 stainless",
+    "process": "Purchased",
+    "finish": "Per supplier",
+    "features": [
+      "Seat 3 deep, verify 2 projection. Select fit and retaining method"
+    ],
+    "hold": "Seat 3 deep, verify 2 projection. Select fit and retaining method",
+    "buy": true,
+    "skip": true
+  },
+  "M04_Dowel_Tray1": {
+    "title": "Locating pin 4 x 5",
+    "material": "304 stainless",
+    "process": "Purchased",
+    "finish": "Per supplier",
+    "features": [
+      "Seat 3 deep, verify 2 projection. Select fit and retaining method"
+    ],
+    "hold": "Seat 3 deep, verify 2 projection. Select fit and retaining method",
+    "buy": true,
+    "skip": true
+  },
+  "M04_Dowel_Tray2": {
+    "title": "Locating pin 4 x 5",
+    "material": "304 stainless",
+    "process": "Purchased",
+    "finish": "Per supplier",
+    "features": [
+      "Seat 3 deep, verify 2 projection. Select fit and retaining method"
+    ],
+    "hold": "Seat 3 deep, verify 2 projection. Select fit and retaining method",
+    "buy": true,
+    "skip": true
+  }
+}

@@ -1,0 +1,11 @@
+*.dxf binary
+*.pdf binary
+*.csv binary
+checks/*.json binary
+*.step binary
+*.json -text
+*.md -text
+*.py text eol=lf
+SHA256SUMS.txt -text
+.gitattributes text eol=lf
+LICENSE text eol=lf

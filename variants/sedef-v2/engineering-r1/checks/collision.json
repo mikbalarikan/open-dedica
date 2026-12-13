@@ -1,0 +1,1398 @@
+{
+  "failures": [],
+  "collision_check": {
+    "pairs": 10440,
+    "bbox_candidates": 399,
+    "boolean_checks": 399,
+    "contacts": [
+      {
+        "pair": [
+          "S01_Mantle",
+          "S02_Shadow"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S01_Mantle",
+          "S05_Deck"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S01_Mantle",
+          "M01_Insert_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S01_Mantle",
+          "M01_Insert_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S01_Mantle",
+          "M01_Insert_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S01_Mantle",
+          "M01_Insert_4"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S01_Mantle",
+          "M01_Insert_5"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S01_Mantle",
+          "M01_Insert_6"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S02_Shadow",
+          "S03_Crown"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S02_Shadow",
+          "M01_Insert_5"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S02_Shadow",
+          "M01_Insert_6"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S02_Shadow",
+          "M02_CrownTube_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S02_Shadow",
+          "M02_CrownTube_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S03_Crown",
+          "F02_Rear_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S03_Crown",
+          "F02_Rear_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S03_Crown",
+          "F03_Front_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S03_Crown",
+          "F03_Front_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "S05_Deck"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "S19_Pad_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "S19_Pad_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "S19_Pad_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "S19_Pad_4"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "F01_Base_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "F01_Base_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "F01_Base_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "F01_Base_4"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "F04_Toe_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "F04_Toe_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "S09_Collector"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "S11_Post_L"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "S11_Post_R"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "F05_Heel_L1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "F05_Heel_L2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "F05_Heel_R1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "F05_Heel_R2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "F10_Heat_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "F10_Heat_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "F10_Heat_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "F11_Pump_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "F11_Pump_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "F11_Pump_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "F11_Pump_4"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "M01_Insert_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "M01_Insert_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "M01_Insert_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "M01_Insert_4"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "F04_Toe_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "F04_Toe_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "S20_TankFloor"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "M04_Dowel_Tank1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "M04_Dowel_Tank2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "M04_Dowel_Tray1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "M04_Dowel_Tray2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "T01_Backstay"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "T06_Cradle"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S07_Reservoir",
+          "S08_TankCap"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S07_Reservoir",
+          "S20_TankFloor"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S09_Collector",
+          "S10_Grate"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S10_Grate",
+          "S21_Stop_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S10_Grate",
+          "S21_Stop_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S10_Grate",
+          "S21_Stop_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S10_Grate",
+          "S21_Stop_4"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_L",
+          "S12_Arm_L"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_L",
+          "F05_Heel_L1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_L",
+          "F06_Arm_L1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_L",
+          "F08_Bay_L1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_L",
+          "F05_Heel_L2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_L",
+          "F06_Arm_L2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_L",
+          "F08_Bay_L2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_L",
+          "E01_Cradle"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_L",
+          "S13_Bridge"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_L",
+          "F06_Arm_L1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_L",
+          "F07_Bridge_L1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_L",
+          "F06_Arm_L2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_L",
+          "F07_Bridge_L2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_L",
+          "M02_CrownTube_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_L",
+          "F03_Front_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_L",
+          "E01_Cradle"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_R",
+          "S12_Arm_R"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_R",
+          "F05_Heel_R1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_R",
+          "F06_Arm_R1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_R",
+          "F08_Bay_R1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_R",
+          "F05_Heel_R2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_R",
+          "F06_Arm_R2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_R",
+          "F08_Bay_R2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_R",
+          "E01_Cradle"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_R",
+          "V01_Fork"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_R",
+          "S13_Bridge"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_R",
+          "F06_Arm_R1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_R",
+          "F07_Bridge_R1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_R",
+          "F06_Arm_R2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_R",
+          "F07_Bridge_R2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_R",
+          "M02_CrownTube_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_R",
+          "F03_Front_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_R",
+          "E01_Cradle"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "F07_Bridge_L1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "F07_Bridge_L2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "F07_Bridge_R1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "F07_Bridge_R2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "M03_GroupInsert_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "F09_Group_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "M03_GroupInsert_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "F09_Group_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "M03_GroupInsert_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "F09_Group_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "M03_GroupInsert_4"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "F09_Group_4"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "E06_Sleeve_L"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "E07_Screw_L"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "E06_Sleeve_R"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "E07_Screw_R"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "OD-G01"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S14_Collar",
+          "S15_Lip"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S16_Seat_1",
+          "E10_Stop_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S17_Key_1",
+          "E10_Stop_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S16_Seat_2",
+          "E10_Stop_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S17_Key_2",
+          "E10_Stop_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S16_Seat_3",
+          "E10_Stop_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S17_Key_3",
+          "E10_Stop_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S18_Beacon",
+          "E12_Guide"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "M03_GroupInsert_1",
+          "F09_Group_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "M03_GroupInsert_1",
+          "OD-G01"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "M03_GroupInsert_2",
+          "F09_Group_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "M03_GroupInsert_2",
+          "OD-G01"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "M03_GroupInsert_3",
+          "F09_Group_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "M03_GroupInsert_3",
+          "OD-G01"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "M03_GroupInsert_4",
+          "F09_Group_4"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "M03_GroupInsert_4",
+          "OD-G01"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "F10_Heat_1",
+          "T01_Backstay"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "F10_Heat_2",
+          "T01_Backstay"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "F10_Heat_3",
+          "T01_Backstay"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "F11_Pump_1",
+          "T06_Cradle"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "F11_Pump_2",
+          "T06_Cradle"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "F11_Pump_3",
+          "T06_Cradle"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "F11_Pump_4",
+          "T06_Cradle"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "M01_Insert_1",
+          "F01_Base_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "M01_Insert_2",
+          "F01_Base_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "M01_Insert_3",
+          "F01_Base_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "M01_Insert_4",
+          "F01_Base_4"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "M01_Insert_5",
+          "F02_Rear_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "M01_Insert_6",
+          "F02_Rear_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T01_Backstay",
+          "T02_Spacer_A"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T01_Backstay",
+          "T04_Retainer_A"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T01_Backstay",
+          "T03_Spacer_B"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T01_Backstay",
+          "T05_Retainer_B"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T01_Backstay",
+          "V06_Shelf"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T01_Backstay",
+          "V07_Shelf_A"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T01_Backstay",
+          "V08_Shelf_B"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T02_Spacer_A",
+          "OD-H11"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T03_Spacer_B",
+          "OD-H11"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T06_Cradle",
+          "T07_LowerPad"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T06_Cradle",
+          "T09_Yoke"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T07_LowerPad",
+          "OD-H01"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T08_UpperPad",
+          "T09_Yoke"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T08_UpperPad",
+          "OD-H01"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T09_Yoke",
+          "T10_Clamp_A"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "T09_Yoke",
+          "T11_Clamp_B"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E01_Cradle",
+          "E03_Divider"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E01_Cradle",
+          "OD-E01"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E02_Screw_H1",
+          "OD-E01"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E02_Screw_H2",
+          "OD-E01"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E02_Screw_H5",
+          "OD-E01"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E02_Screw_H6",
+          "OD-E01"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E03_Divider",
+          "E04_Screw_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E03_Divider",
+          "E04_Screw_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E03_Divider",
+          "E04_Screw_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E03_Divider",
+          "E04_Screw_4"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E05_Card",
+          "E06_Sleeve_L"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E05_Card",
+          "E07_Screw_L"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E05_Card",
+          "E06_Sleeve_R"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E05_Card",
+          "E07_Screw_R"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E05_Card",
+          "E08_Switch_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E05_Card",
+          "E08_Switch_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E05_Card",
+          "E08_Switch_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E05_Card",
+          "E11_Indicator"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E08_Switch_1",
+          "E09_Plunger_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E09_Plunger_1",
+          "E10_Stop_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E08_Switch_2",
+          "E09_Plunger_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E09_Plunger_2",
+          "E10_Stop_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E08_Switch_3",
+          "E09_Plunger_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E09_Plunger_3",
+          "E10_Stop_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "E11_Indicator",
+          "E12_Guide"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "V01_Fork",
+          "V04_Post_A"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "V01_Fork",
+          "V05_Post_B"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "V01_Fork",
+          "OD-H22"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "V02_Ear_A",
+          "OD-H22"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "V03_Ear_B",
+          "OD-H22"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "V06_Shelf",
+          "V09_Sleeve_A"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "V06_Shelf",
+          "V10_Sleeve_B"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "V06_Shelf",
+          "OD-H24"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "V09_Sleeve_A",
+          "V11_Tab_A"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "V11_Tab_A",
+          "V13_Stop_A"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "V11_Tab_A",
+          "OD-H24"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "V10_Sleeve_B",
+          "V12_Tab_B"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "V12_Tab_B",
+          "V14_Stop_B"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "V12_Tab_B",
+          "OD-H24"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "OD-G01",
+          "OD-G04"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "OD-G01",
+          "OD-G10"
+        ],
+        "volume_mm3": 0.0
+      }
+    ],
+    "penetrations": [],
+    "errors": []
+  }
+}
