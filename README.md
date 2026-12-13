@@ -8,6 +8,16 @@ Open Dedica is an open hardware project for DIY espresso machines built around D
 
 > ⚠️ **Safety:** this machine runs on mains voltage (230 V / 120 V), heats water to ~125 °C and pressurizes it to 15 bar. Keep the wet side separated from the electric side, keep the 192 °C thermal cutoff (TCO) in circuit, test behind an RCD/GFCI, and never print load-bearing or heat-adjacent parts in PLA.
 
+## Open Dedica v2 · Sedef 02
+
+[Sedef 02](variants/sedef-v2/) fits the original brew group into a warm ivory shell on a **168 × 300 mm** base. Its removable tray leaves 112.8 mm under the locked portafilter. This is a dry, unpowered design study.
+
+| Assembled view | Assembly film · 6 s |
+|---|---|
+| [![Sedef 02 in ivory and walnut](variants/sedef-v2/media/hero.png)](variants/sedef-v2/media/hero.png) | [![Sedef 02 exploded assembly](variants/sedef-v2/media/assembly.gif)](variants/sedef-v2/media/Sedef-02.mp4) |
+
+[1080p film with sound](variants/sedef-v2/media/Sedef-02.mp4) · [Blender scene](variants/sedef-v2/media/Sedef-02.blend) · [Animated GLB](variants/sedef-v2/media/Sedef-02.glb) · [STEP](variants/sedef-v2/cad/Sedef-02.step) · [Geometry and motion checks](variants/sedef-v2/REVIEW.md)
+
 ## KARDAG Espresso · White 01
 
 [Open Dedica v1 · KARDAG](opendedica_v1_KARDAG/) pairs a compact white enclosure with a removable rear tank and a front-access spill drawer. The body measures **256 × 450 × 283 mm** before the portafilter.

@@ -1,0 +1,1494 @@
+{
+ "result": "PASS",
+ "sketches": {
+  "S01_Mantle": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p3=(case_w)/2",
+    "p4=(case_w)/2",
+    "p5=(244)/2",
+    "p6=(244)/2"
+   ]
+  },
+  "S02_Shadow": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p231=(case_w-6)/2",
+    "p232=(case_w-6)/2",
+    "p233=(238)/2",
+    "p234=(238)/2"
+   ]
+  },
+  "S03_Crown": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p243=(case_w-1)/2",
+    "p244=(case_w-1)/2",
+    "p245=(243.0)/2",
+    "p246=(243.0)/2"
+   ]
+  },
+  "S04_Plinth": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p255=(case_w-13)/2",
+    "p256=(case_w-13)/2",
+    "p257=(287.5)/2",
+    "p258=(287.5)/2"
+   ]
+  },
+  "S05_Deck": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p267=(case_w)/2",
+    "p268=(case_w)/2",
+    "p269=(300)/2",
+    "p270=(300)/2"
+   ]
+  },
+  "S06_Liner": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p279=(case_w-12)/2",
+    "p280=(case_w-12)/2",
+    "p281=(148)/2",
+    "p282=(148)/2"
+   ]
+  },
+  "S07_Reservoir": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p290=(case_w-2)/2",
+    "p291=(case_w-2)/2",
+    "p292=(54)/2",
+    "p293=(54)/2"
+   ]
+  },
+  "S08_TankCap": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p302=(case_w-2)/2",
+    "p303=(case_w-2)/2",
+    "p304=(54)/2",
+    "p305=(54)/2"
+   ]
+  },
+  "S09_Collector": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p313=(case_w)/2",
+    "p314=(case_w)/2",
+    "p315=(135)/2",
+    "p316=(135)/2"
+   ]
+  },
+  "S10_Grate": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p327=(case_w-3)/2",
+    "p328=(case_w-3)/2",
+    "p329=(132.0)/2",
+    "p330=(132.0)/2"
+   ]
+  },
+  "Drain": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p339=(114)/2",
+    "p340=(114)/2",
+    "p341=(slot_w)/2",
+    "p342=(slot_w)/2"
+   ]
+  },
+  "S11_Post_L": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p356=(10)/2",
+    "p357=(10)/2",
+    "p358=(23)/2",
+    "p359=(23)/2"
+   ]
+  },
+  "S12_Arm_L": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p367=(10)/2",
+    "p368=(10)/2",
+    "p369=(134)/2",
+    "p370=(134)/2"
+   ]
+  },
+  "S11_Post_R": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p378=(10)/2",
+    "p379=(10)/2",
+    "p380=(23)/2",
+    "p381=(23)/2"
+   ]
+  },
+  "S12_Arm_R": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p389=(10)/2",
+    "p390=(10)/2",
+    "p391=(134)/2",
+    "p392=(134)/2"
+   ]
+  },
+  "S13_Bridge": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p400=(126)/2",
+    "p401=(126)/2",
+    "p402=(109)/2",
+    "p403=(109)/2"
+   ]
+  },
+  "S14_Collar": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p620=((55)-(50.5))/2",
+    "p621=((55)-(50.5))/2",
+    "p622=(11.900000000000006)/2",
+    "p623=(11.900000000000006)/2"
+   ]
+  },
+  "S15_Lip": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p630=((54.5)-(51))/2",
+    "p631=((54.5)-(51))/2",
+    "p632=(2.799999999999983)/2",
+    "p633=(2.799999999999983)/2"
+   ]
+  },
+  "S16_Seat_1": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p640=((10.5)-(key_d/2+0.2))/2",
+    "p641=((10.5)-(key_d/2+0.2))/2",
+    "p642=(3.6500000000000057)/2",
+    "p643=(3.6500000000000057)/2"
+   ]
+  },
+  "S17_Key_1": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p650=((key_d/2)-(0))/2",
+    "p651=((key_d/2)-(0))/2",
+    "p652=(5.700000000000003)/2",
+    "p653=(5.700000000000003)/2"
+   ]
+  },
+  "S16_Seat_2": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p660=((10.5)-(key_d/2+0.2))/2",
+    "p661=((10.5)-(key_d/2+0.2))/2",
+    "p662=(3.6500000000000057)/2",
+    "p663=(3.6500000000000057)/2"
+   ]
+  },
+  "S17_Key_2": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p670=((key_d/2)-(0))/2",
+    "p671=((key_d/2)-(0))/2",
+    "p672=(5.700000000000003)/2",
+    "p673=(5.700000000000003)/2"
+   ]
+  },
+  "S16_Seat_3": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p680=((10.5)-(key_d/2+0.2))/2",
+    "p681=((10.5)-(key_d/2+0.2))/2",
+    "p682=(3.6500000000000057)/2",
+    "p683=(3.6500000000000057)/2"
+   ]
+  },
+  "S17_Key_3": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p690=((key_d/2)-(0))/2",
+    "p691=((key_d/2)-(0))/2",
+    "p692=(5.700000000000003)/2",
+    "p693=(5.700000000000003)/2"
+   ]
+  },
+  "S18_Beacon": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p700=((1.75)-(0))/2",
+    "p701=((1.75)-(0))/2",
+    "p702=(3.450000000000003)/2",
+    "p703=(3.450000000000003)/2"
+   ]
+  },
+  "S19_Pad_1": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p710=((11)-(0))/2",
+    "p711=((11)-(0))/2",
+    "p712=(5)/2",
+    "p713=(5)/2"
+   ]
+  },
+  "S19_Pad_2": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p720=((11)-(0))/2",
+    "p721=((11)-(0))/2",
+    "p722=(5)/2",
+    "p723=(5)/2"
+   ]
+  },
+  "S19_Pad_3": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p730=((11)-(0))/2",
+    "p731=((11)-(0))/2",
+    "p732=(5)/2",
+    "p733=(5)/2"
+   ]
+  },
+  "S19_Pad_4": {
+   "status": "WellConstrained",
+   "dof": 0,
+   "auto_dims": 0,
+   "n_geom": 5,
+   "dims": [
+    "p740=((11)-(0))/2",
+    "p741=((11)-(0))/2",
+    "p742=(5)/2",
+    "p743=(5)/2"
+   ]
+  }
+ },
+ "bodies": [
+  {
+   "name": "S01_Mantle",
+   "bbox": [
+    -84.0,
+    1.5,
+    -139.0,
+    84.0,
+    245.0,
+    105.0
+   ],
+   "volume": 363066.04612563393,
+   "healthy": true
+  },
+  {
+   "name": "S02_Shadow",
+   "bbox": [
+    -81.0,
+    245.0,
+    -136.0,
+    81.0,
+    246.2,
+    102.0
+   ],
+   "volume": 45651.80977844581,
+   "healthy": true
+  },
+  {
+   "name": "S03_Crown",
+   "bbox": [
+    -83.5,
+    246.2,
+    -138.5,
+    83.5,
+    251.0,
+    104.5
+   ],
+   "volume": 190473.9268715644,
+   "healthy": true
+  },
+  {
+   "name": "S04_Plinth",
+   "bbox": [
+    -77.5,
+    -9.0,
+    -189.0,
+    77.5,
+    -3.0,
+    98.5
+   ],
+   "volume": 262316.0814894315,
+   "healthy": true
+  },
+  {
+   "name": "S05_Deck",
+   "bbox": [
+    -84.0,
+    -3.0,
+    -195.0,
+    84.0,
+    1.5,
+    105.0
+   ],
+   "volume": 223187.96564286377,
+   "healthy": true
+  },
+  {
+   "name": "S06_Liner",
+   "bbox": [
+    -78.0,
+    3.0,
+    -35.0,
+    78.0,
+    151.0,
+    -33.5
+   ],
+   "volume": 34450.87069731559,
+   "healthy": true
+  },
+  {
+   "name": "S07_Reservoir",
+   "bbox": [
+    -83.0,
+    1.5,
+    -195.0,
+    83.0,
+    245.0,
+    -141.0
+   ],
+   "volume": 262267.33119675884,
+   "healthy": true
+  },
+  {
+   "name": "S08_TankCap",
+   "bbox": [
+    -83.0,
+    245.0,
+    -195.0,
+    83.0,
+    250.5,
+    -141.0
+   ],
+   "volume": 47074.792761153774,
+   "healthy": true
+  },
+  {
+   "name": "S09_Collector",
+   "bbox": [
+    -84.0,
+    1.5,
+    -30.0,
+    84.0,
+    17.0,
+    105.0
+   ],
+   "volume": 72049.28068355261,
+   "healthy": true
+  },
+  {
+   "name": "S10_Grate",
+   "bbox": [
+    -82.5,
+    17.0,
+    -28.5,
+    82.5,
+    19.5,
+    103.5
+   ],
+   "volume": 38299.732063981486,
+   "healthy": true
+  },
+  {
+   "name": "S11_Post_L",
+   "bbox": [
+    -73.0,
+    1.5,
+    -64.0,
+    -63.0,
+    205.0,
+    -41.0
+   ],
+   "volume": 46096.719194390746,
+   "healthy": true
+  },
+  {
+   "name": "S12_Arm_L",
+   "bbox": [
+    -73.0,
+    205.0,
+    -64.0,
+    -63.0,
+    215.0,
+    70.0
+   ],
+   "volume": 13263.463918614789,
+   "healthy": true
+  },
+  {
+   "name": "S11_Post_R",
+   "bbox": [
+    63.0,
+    1.5,
+    -64.0,
+    73.0,
+    205.0,
+    -41.0
+   ],
+   "volume": 46096.719194390746,
+   "healthy": true
+  },
+  {
+   "name": "S12_Arm_R",
+   "bbox": [
+    63.0,
+    205.0,
+    -64.0,
+    73.0,
+    215.0,
+    70.0
+   ],
+   "volume": 13263.463918614789,
+   "healthy": true
+  },
+  {
+   "name": "S13_Bridge",
+   "bbox": [
+    -63.0,
+    205.0,
+    -23.0,
+    63.0,
+    211.0,
+    86.0
+   ],
+   "volume": 68382.53634251618,
+   "healthy": true
+  },
+  {
+   "name": "S14_Collar",
+   "bbox": [
+    -55.0,
+    178.1,
+    -23.0,
+    55.0,
+    190.0,
+    87.0
+   ],
+   "volume": 17588.470016303054,
+   "healthy": true
+  },
+  {
+   "name": "S15_Lip",
+   "bbox": [
+    -54.5,
+    175.3,
+    -22.5,
+    54.5,
+    178.1,
+    86.5
+   ],
+   "volume": 3108.6833151513174,
+   "healthy": true
+  },
+  {
+   "name": "S16_Seat_1",
+   "bbox": [
+    -37.1121,
+    208.243,
+    101.5,
+    -16.1121,
+    229.243,
+    105.15
+   ],
+   "volume": 183.12471397901723,
+   "healthy": true
+  },
+  {
+   "name": "S17_Key_1",
+   "bbox": [
+    -36.1121,
+    209.243,
+    101.5,
+    -17.1121,
+    228.243,
+    107.2
+   ],
+   "volume": 1597.9738028850581,
+   "healthy": true
+  },
+  {
+   "name": "S16_Seat_2",
+   "bbox": [
+    -10.5,
+    203.5,
+    101.5,
+    10.5,
+    224.5,
+    105.15
+   ],
+   "volume": 183.12471397901712,
+   "healthy": true
+  },
+  {
+   "name": "S17_Key_2",
+   "bbox": [
+    -9.5,
+    204.5,
+    101.5,
+    9.5,
+    223.5,
+    107.2
+   ],
+   "volume": 1597.9738028850584,
+   "healthy": true
+  },
+  {
+   "name": "S16_Seat_3",
+   "bbox": [
+    15.9751,
+    208.7256,
+    101.5,
+    36.9751,
+    229.7256,
+    105.15
+   ],
+   "volume": 183.12471397901695,
+   "healthy": true
+  },
+  {
+   "name": "S17_Key_3",
+   "bbox": [
+    16.9751,
+    209.7256,
+    101.5,
+    35.9751,
+    228.7256,
+    107.2
+   ],
+   "volume": 1597.9738028850581,
+   "healthy": true
+  },
+  {
+   "name": "S18_Beacon",
+   "bbox": [
+    49.25,
+    214.25,
+    102.0,
+    52.75,
+    217.75,
+    105.45
+   ],
+   "volume": 32.64059728499356,
+   "healthy": true
+  },
+  {
+   "name": "S19_Pad_1",
+   "bbox": [
+    -68.0,
+    -14.0,
+    -175.0,
+    -46.0,
+    -9.0,
+    -153.0
+   ],
+   "volume": 1862.3484800975361,
+   "healthy": true
+  },
+  {
+   "name": "S19_Pad_2",
+   "bbox": [
+    46.0,
+    -14.0,
+    -175.0,
+    68.0,
+    -9.0,
+    -153.0
+   ],
+   "volume": 1862.3484800975364,
+   "healthy": true
+  },
+  {
+   "name": "S19_Pad_3",
+   "bbox": [
+    -68.0,
+    -14.0,
+    56.0,
+    -46.0,
+    -9.0,
+    78.0
+   ],
+   "volume": 1862.3484800975364,
+   "healthy": true
+  },
+  {
+   "name": "S19_Pad_4",
+   "bbox": [
+    46.0,
+    -14.0,
+    56.0,
+    68.0,
+    -9.0,
+    78.0
+   ],
+   "volume": 1862.3484800975364,
+   "healthy": true
+  },
+  {
+   "name": "OD-G01",
+   "bbox": [
+    -50.0025,
+    176.7575,
+    -18.0025,
+    50.0025,
+    205.0025,
+    82.0025
+   ],
+   "volume": 90216.79135783856,
+   "healthy": true,
+   "optimal_bbox": [
+    -50.0,
+    176.76,
+    -18.0,
+    50.0,
+    205.0,
+    82.0
+   ]
+  },
+  {
+   "name": "OD-G04",
+   "bbox": [
+    -31.1763,
+    185.79,
+    -2.52,
+    34.52,
+    203.0025,
+    66.4943
+   ],
+   "volume": 17086.243927188312,
+   "healthy": true,
+   "optimal_bbox": [
+    -31.176337,
+    185.79,
+    -2.52,
+    34.52,
+    203.0,
+    66.494324
+   ]
+  },
+  {
+   "name": "OD-G10",
+   "bbox": [
+    -32.1758,
+    132.2931,
+    -3.0275,
+    92.0424,
+    191.3135,
+    182.0834
+   ],
+   "volume": 137692.37206308724,
+   "healthy": true,
+   "optimal_bbox": [
+    -30.571398,
+    132.295552,
+    -3.025013,
+    92.039999,
+    191.311029,
+    182.083404
+   ]
+  },
+  {
+   "name": "OD-H01",
+   "bbox": [
+    -60.9775,
+    19.425,
+    -111.0275,
+    60.9775,
+    74.5775,
+    -56.9725
+   ],
+   "volume": 114903.26893497376,
+   "healthy": true,
+   "optimal_bbox": [
+    -60.975,
+    19.425,
+    -111.025,
+    60.975,
+    74.575,
+    -56.975
+   ]
+  },
+  {
+   "name": "OD-H11",
+   "bbox": [
+    -61.0546,
+    86.5524,
+    -117.3975,
+    25.0546,
+    193.444,
+    -66.6025
+   ],
+   "volume": 158461.22736603723,
+   "healthy": true,
+   "optimal_bbox": [
+    -61.054599,
+    86.555996,
+    -117.395,
+    25.054599,
+    193.444004,
+    -66.605
+   ]
+  },
+  {
+   "name": "OD-H22",
+   "bbox": [
+    31.0625,
+    99.7235,
+    -105.8765,
+    70.9375,
+    144.279,
+    -64.1235
+   ],
+   "volume": 6395.590423037257,
+   "healthy": true,
+   "optimal_bbox": [
+    31.062487,
+    99.723515,
+    -105.8765,
+    70.937513,
+    144.276485,
+    -64.1235
+   ]
+  },
+  {
+   "name": "OD-E01",
+   "bbox": [
+    -50.0845,
+    181.063,
+    -57.4145,
+    50.0845,
+    240.937,
+    -30.5855
+   ],
+   "volume": 20609.894637424808,
+   "healthy": true,
+   "optimal_bbox": [
+    -50.082,
+    181.0655,
+    -57.412,
+    50.082,
+    240.9345,
+    -30.588
+   ]
+  }
+ ],
+ "checks": {
+  "S01_MANTLE shell": [
+   5592174.257587377,
+   388974.1045800732
+  ],
+  "case width": [
+   -84.0,
+   1.5,
+   -139.0,
+   84.0,
+   245.0,
+   105.0
+  ],
+  "S07_RESERVOIR shell": [
+   2113625.398055,
+   262267.33119675936
+  ],
+  "S09_COLLECTOR shell": [
+   340576.79463463207,
+   72049.28068355266
+  ],
+  "grate repeated volume": 12.999999999999872,
+  "S14_Collar radial volume": 17748.506236271758,
+  "S15_Lip radial volume": 3248.092644546357,
+  "S16_Seat_1 radial volume": 185.3037010793408,
+  "S17_Key_1 radial volume": 1616.1138008229232,
+  "S16_Seat_2 radial volume": 185.30370107934075,
+  "S17_Key_2 radial volume": 1616.113800822923,
+  "S16_Seat_3 radial volume": 185.3037010793408,
+  "S17_Key_3 radial volume": 1616.1138008229232,
+  "S18_Beacon radial volume": 33.19288988058442,
+  "S19_Pad_1 radial volume": 1900.6635554218244,
+  "S19_Pad_2 radial volume": 1900.6635554218244,
+  "S19_Pad_3 radial volume": 1900.6635554218244,
+  "S19_Pad_4 radial volume": 1900.6635554218242,
+  "tank wall regeneration": [
+   262267.33119675925,
+   292842.28340145963,
+   262267.3311967591
+  ],
+  "donor solid count": 7,
+  "OD-G01 import volume": 7.893889875099092e-09,
+  "OD-G04 import volume": 2.2308521696601247e-10,
+  "OD-G10 import volume": 1.4449139218442042e-06,
+  "OD-H01 import volume": 8.931411166201997e-12,
+  "OD-H11 import volume": 4.3220111706099296e-05,
+  "OD-H22 import volume": 1.5053225332906095e-10,
+  "OD-E01 import volume": 9.052700034040129e-09,
+  "solid count": 35,
+  "feature errors": {}
+ },
+ "untranslated": [
+  "OD-H24"
+ ],
+ "features": [
+  {
+   "type": "DATUM_CSYS",
+   "name": "Datum Coordinate System(0)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S01_Mantle_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S01_Mantle_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(3)"
+  },
+  {
+   "type": "BLOCK",
+   "name": "Block(4)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(5)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(6)"
+  },
+  {
+   "type": "SHELL",
+   "name": "Shell(7)"
+  },
+  {
+   "type": "CYLINDER",
+   "name": "Cylinder(8)"
+  },
+  {
+   "type": "HOLE PACKAGE",
+   "name": "\u00d821.4 Hole(9)"
+  },
+  {
+   "type": "HOLE PACKAGE",
+   "name": "\u00d83.8 Hole(10)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S02_Shadow_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S02_Shadow_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(13)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(14)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S03_Crown_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S03_Crown_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(17)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(18)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S04_Plinth_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S04_Plinth_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(21)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(22)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S05_Deck_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S05_Deck_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(25)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(26)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S06_Liner_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S06_Liner_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(29)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(30)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S07_Reservoir_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S07_Reservoir_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(33)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(34)"
+  },
+  {
+   "type": "SHELL",
+   "name": "Shell(35)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S08_TankCap_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S08_TankCap_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(38)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(39)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S09_Collector_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S09_Collector_extrude"
+  },
+  {
+   "type": "DRAFT",
+   "name": "Draft(42)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(43)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(44)"
+  },
+  {
+   "type": "SHELL",
+   "name": "Shell(45)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S10_Grate_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S10_Grate_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(48)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(49)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "Drain_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "Drain_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(52)"
+  },
+  {
+   "type": "Pattern Feature",
+   "name": "Pattern Feature [Linear](53)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S11_Post_L_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S11_Post_L_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(56)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(57)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S12_Arm_L_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S12_Arm_L_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(60)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(61)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S11_Post_R_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S11_Post_R_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(64)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(65)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S12_Arm_R_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S12_Arm_R_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(68)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(69)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S13_Bridge_section"
+  },
+  {
+   "type": "EXTRUDE",
+   "name": "S13_Bridge_extrude"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(72)"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(73)"
+  },
+  {
+   "type": "HOLE PACKAGE",
+   "name": "\u00d852 Hole(74)"
+  },
+  {
+   "type": "HOLE PACKAGE",
+   "name": "\u00d84.5 Hole(75)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S14_Collar_section"
+  },
+  {
+   "type": "SWP104",
+   "name": "S14_Collar_turn"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(78)"
+  },
+  {
+   "type": "MOVE_OBJECT",
+   "name": "Move Object(79)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S15_Lip_section"
+  },
+  {
+   "type": "SWP104",
+   "name": "S15_Lip_turn"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(82)"
+  },
+  {
+   "type": "MOVE_OBJECT",
+   "name": "Move Object(83)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S16_Seat_1_section"
+  },
+  {
+   "type": "SWP104",
+   "name": "S16_Seat_1_turn"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(86)"
+  },
+  {
+   "type": "MOVE_OBJECT",
+   "name": "Move Object(87)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S17_Key_1_section"
+  },
+  {
+   "type": "SWP104",
+   "name": "S17_Key_1_turn"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(90)"
+  },
+  {
+   "type": "MOVE_OBJECT",
+   "name": "Move Object(91)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S16_Seat_2_section"
+  },
+  {
+   "type": "SWP104",
+   "name": "S16_Seat_2_turn"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(94)"
+  },
+  {
+   "type": "MOVE_OBJECT",
+   "name": "Move Object(95)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S17_Key_2_section"
+  },
+  {
+   "type": "SWP104",
+   "name": "S17_Key_2_turn"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(98)"
+  },
+  {
+   "type": "MOVE_OBJECT",
+   "name": "Move Object(99)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S16_Seat_3_section"
+  },
+  {
+   "type": "SWP104",
+   "name": "S16_Seat_3_turn"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(102)"
+  },
+  {
+   "type": "MOVE_OBJECT",
+   "name": "Move Object(103)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S17_Key_3_section"
+  },
+  {
+   "type": "SWP104",
+   "name": "S17_Key_3_turn"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(106)"
+  },
+  {
+   "type": "MOVE_OBJECT",
+   "name": "Move Object(107)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S18_Beacon_section"
+  },
+  {
+   "type": "SWP104",
+   "name": "S18_Beacon_turn"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(110)"
+  },
+  {
+   "type": "MOVE_OBJECT",
+   "name": "Move Object(111)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S19_Pad_1_section"
+  },
+  {
+   "type": "SWP104",
+   "name": "S19_Pad_1_turn"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(114)"
+  },
+  {
+   "type": "MOVE_OBJECT",
+   "name": "Move Object(115)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S19_Pad_2_section"
+  },
+  {
+   "type": "SWP104",
+   "name": "S19_Pad_2_turn"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(118)"
+  },
+  {
+   "type": "MOVE_OBJECT",
+   "name": "Move Object(119)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S19_Pad_3_section"
+  },
+  {
+   "type": "SWP104",
+   "name": "S19_Pad_3_turn"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(122)"
+  },
+  {
+   "type": "MOVE_OBJECT",
+   "name": "Move Object(123)"
+  },
+  {
+   "type": "SKETCH",
+   "name": "S19_Pad_4_section"
+  },
+  {
+   "type": "SWP104",
+   "name": "S19_Pad_4_turn"
+  },
+  {
+   "type": "BLEND",
+   "name": "Edge Blend(126)"
+  },
+  {
+   "type": "MOVE_OBJECT",
+   "name": "Move Object(127)"
+  },
+  {
+   "type": "BREP",
+   "name": "Body(128)"
+  },
+  {
+   "type": "BREP",
+   "name": "Body(129)"
+  },
+  {
+   "type": "BREP",
+   "name": "Body(130)"
+  },
+  {
+   "type": "BREP",
+   "name": "Body(131)"
+  },
+  {
+   "type": "BREP",
+   "name": "Body(132)"
+  },
+  {
+   "type": "BREP",
+   "name": "Body(133)"
+  },
+  {
+   "type": "BREP",
+   "name": "Body(134)"
+  }
+ ],
+ "counts": {
+  "DATUM_CSYS": 1,
+  "SKETCH": 29,
+  "EXTRUDE": 16,
+  "BLEND": 45,
+  "BLOCK": 1,
+  "SHELL": 3,
+  "CYLINDER": 1,
+  "HOLE PACKAGE": 4,
+  "DRAFT": 1,
+  "Pattern Feature": 1,
+  "SWP104": 13,
+  "MOVE_OBJECT": 13,
+  "BREP": 7
+ },
+ "internal": 75,
+ "readback": {
+  "schema": "AP214",
+  "solids": 35,
+  "bbox": [
+   -84.0025,
+   1.4975,
+   -139.0025,
+   84.0025,
+   245.0025,
+   105.0025
+  ],
+  "volume": 2304823.6742007546,
+  "healthy": true,
+  "match": true,
+  "max_rel": 3.569720321466502e-05
+ }
+}

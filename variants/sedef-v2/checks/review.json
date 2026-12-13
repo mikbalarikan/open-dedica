@@ -1,0 +1,831 @@
+{
+  "result": "PASS",
+  "ocp": "8.0.1.1",
+  "failures": [],
+  "limits": {
+    "bbox_mm": 0.01,
+    "volume_rel": 0.0001,
+    "bbox_prefilter_mm": 1e-06,
+    "common_mm3": 1e-05
+  },
+  "untranslated": [
+    "OD-H24"
+  ],
+  "units": "mm",
+  "import_precision_mm": 1e-06,
+  "solids": 35,
+  "expected": 35,
+  "breps": 35,
+  "bbox_mm": [
+    -84.0,
+    -14.0,
+    -195.0,
+    92.039999,
+    251.0,
+    182.083404
+  ],
+  "bodies": [
+    {
+      "name": "S01_Mantle",
+      "valid": true,
+      "volume_mm3": 363066.0362791,
+      "bbox_mm": [
+        -84.0,
+        1.5,
+        -139.0,
+        84.0,
+        245.0,
+        105.0
+      ],
+      "volume_rel_error": 2.71e-08,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#993"
+    },
+    {
+      "name": "S02_Shadow",
+      "valid": true,
+      "volume_mm3": 45651.8097784,
+      "bbox_mm": [
+        -81.0,
+        245.0,
+        -136.0,
+        81.0,
+        246.2,
+        102.0
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#994"
+    },
+    {
+      "name": "S03_Crown",
+      "valid": true,
+      "volume_mm3": 190473.9268716,
+      "bbox_mm": [
+        -83.5,
+        246.2,
+        -138.5,
+        83.5,
+        251.0,
+        104.5
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 0.0,
+      "entity": "#995"
+    },
+    {
+      "name": "S04_Plinth",
+      "valid": true,
+      "volume_mm3": 262316.0814894,
+      "bbox_mm": [
+        -77.5,
+        -9.0,
+        -189.0,
+        77.5,
+        -3.0,
+        98.5
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 0.0,
+      "entity": "#996"
+    },
+    {
+      "name": "S05_Deck",
+      "valid": true,
+      "volume_mm3": 223187.9656429,
+      "bbox_mm": [
+        -84.0,
+        -3.0,
+        -195.0,
+        84.0,
+        1.5,
+        105.0
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 0.0,
+      "entity": "#997"
+    },
+    {
+      "name": "S06_Liner",
+      "valid": true,
+      "volume_mm3": 34450.8706973,
+      "bbox_mm": [
+        -78.0,
+        3.0,
+        -35.0,
+        78.0,
+        151.0,
+        -33.5
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 0.0,
+      "entity": "#998"
+    },
+    {
+      "name": "S07_Reservoir",
+      "valid": true,
+      "volume_mm3": 262267.3311968,
+      "bbox_mm": [
+        -83.0,
+        1.5,
+        -195.0,
+        83.0,
+        245.0,
+        -141.0
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 0.0,
+      "entity": "#999"
+    },
+    {
+      "name": "S08_TankCap",
+      "valid": true,
+      "volume_mm3": 47074.7927612,
+      "bbox_mm": [
+        -83.0,
+        245.0,
+        -195.0,
+        83.0,
+        250.5,
+        -141.0
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1000"
+    },
+    {
+      "name": "S09_Collector",
+      "valid": true,
+      "volume_mm3": 72049.2584527,
+      "bbox_mm": [
+        -84.0,
+        1.5,
+        -30.0,
+        84.0,
+        17.0,
+        105.0
+      ],
+      "volume_rel_error": 3.086e-07,
+      "center_max_error_mm": 1e-07,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1001"
+    },
+    {
+      "name": "S10_Grate",
+      "valid": true,
+      "volume_mm3": 38299.732064,
+      "bbox_mm": [
+        -82.5,
+        17.0,
+        -28.5,
+        82.5,
+        19.5,
+        103.5
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1002"
+    },
+    {
+      "name": "S11_Post_L",
+      "valid": true,
+      "volume_mm3": 46096.7191944,
+      "bbox_mm": [
+        -73.0,
+        1.5,
+        -64.0,
+        -63.0,
+        205.0,
+        -41.0
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 0.0,
+      "entity": "#1003"
+    },
+    {
+      "name": "S12_Arm_L",
+      "valid": true,
+      "volume_mm3": 13263.4639186,
+      "bbox_mm": [
+        -73.0,
+        205.0,
+        -64.0,
+        -63.0,
+        215.0,
+        70.0
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1004"
+    },
+    {
+      "name": "S11_Post_R",
+      "valid": true,
+      "volume_mm3": 46096.7191944,
+      "bbox_mm": [
+        63.0,
+        1.5,
+        -64.0,
+        73.0,
+        205.0,
+        -41.0
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 0.0,
+      "entity": "#1005"
+    },
+    {
+      "name": "S12_Arm_R",
+      "valid": true,
+      "volume_mm3": 13263.4639186,
+      "bbox_mm": [
+        63.0,
+        205.0,
+        -64.0,
+        73.0,
+        215.0,
+        70.0
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1006"
+    },
+    {
+      "name": "S13_Bridge",
+      "valid": true,
+      "volume_mm3": 68382.5363425,
+      "bbox_mm": [
+        -63.0,
+        205.0,
+        -23.0,
+        63.0,
+        211.0,
+        86.0
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1007"
+    },
+    {
+      "name": "S14_Collar",
+      "valid": true,
+      "volume_mm3": 17588.4700163,
+      "bbox_mm": [
+        -55.0,
+        178.1,
+        -23.0,
+        55.0,
+        190.0,
+        87.0
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1008"
+    },
+    {
+      "name": "S15_Lip",
+      "valid": true,
+      "volume_mm3": 3108.6833152,
+      "bbox_mm": [
+        -54.5,
+        175.3,
+        -22.5,
+        54.5,
+        178.1,
+        86.5
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1009"
+    },
+    {
+      "name": "S16_Seat_1",
+      "valid": true,
+      "volume_mm3": 183.124714,
+      "bbox_mm": [
+        -37.1121,
+        208.243,
+        101.5,
+        -16.1121,
+        229.243,
+        105.15
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1010"
+    },
+    {
+      "name": "S17_Key_1",
+      "valid": true,
+      "volume_mm3": 1597.9738029,
+      "bbox_mm": [
+        -36.1121,
+        209.243,
+        101.5,
+        -17.1121,
+        228.243,
+        107.2
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1011"
+    },
+    {
+      "name": "S16_Seat_2",
+      "valid": true,
+      "volume_mm3": 183.124714,
+      "bbox_mm": [
+        -10.5,
+        203.5,
+        101.5,
+        10.5,
+        224.5,
+        105.15
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1012"
+    },
+    {
+      "name": "S17_Key_2",
+      "valid": true,
+      "volume_mm3": 1597.9738029,
+      "bbox_mm": [
+        -9.5,
+        204.5,
+        101.5,
+        9.5,
+        223.5,
+        107.2
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1013"
+    },
+    {
+      "name": "S16_Seat_3",
+      "valid": true,
+      "volume_mm3": 183.124714,
+      "bbox_mm": [
+        15.9751,
+        208.7256,
+        101.5,
+        36.9751,
+        229.7256,
+        105.15
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1014"
+    },
+    {
+      "name": "S17_Key_3",
+      "valid": true,
+      "volume_mm3": 1597.9738029,
+      "bbox_mm": [
+        16.9751,
+        209.7256,
+        101.5,
+        35.9751,
+        228.7256,
+        107.2
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1015"
+    },
+    {
+      "name": "S18_Beacon",
+      "valid": true,
+      "volume_mm3": 32.6405973,
+      "bbox_mm": [
+        49.25,
+        214.25,
+        102.0,
+        52.75,
+        217.75,
+        105.45
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1016"
+    },
+    {
+      "name": "S19_Pad_1",
+      "valid": true,
+      "volume_mm3": 1862.3484801,
+      "bbox_mm": [
+        -68.0,
+        -14.0,
+        -175.0,
+        -46.0,
+        -9.0,
+        -153.0
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1017"
+    },
+    {
+      "name": "S19_Pad_2",
+      "valid": true,
+      "volume_mm3": 1862.3484801,
+      "bbox_mm": [
+        46.0,
+        -14.0,
+        -175.0,
+        68.0,
+        -9.0,
+        -153.0
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1018"
+    },
+    {
+      "name": "S19_Pad_3",
+      "valid": true,
+      "volume_mm3": 1862.3484801,
+      "bbox_mm": [
+        -68.0,
+        -14.0,
+        56.0,
+        -46.0,
+        -9.0,
+        78.0
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1019"
+    },
+    {
+      "name": "S19_Pad_4",
+      "valid": true,
+      "volume_mm3": 1862.3484801,
+      "bbox_mm": [
+        46.0,
+        -14.0,
+        56.0,
+        68.0,
+        -9.0,
+        78.0
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "entity": "#1020"
+    },
+    {
+      "name": "OD-G01",
+      "valid": true,
+      "volume_mm3": 90216.7920581,
+      "bbox_mm": [
+        -50.0,
+        176.76,
+        -18.0,
+        50.0,
+        205.0,
+        82.0
+      ],
+      "volume_rel_error": 7.8e-09,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "bbox_reference": "optimal",
+      "raw_nx_bbox_delta_mm": 0.0025,
+      "entity": "#1021"
+    },
+    {
+      "name": "OD-G04",
+      "valid": true,
+      "volume_mm3": 17086.2439312,
+      "bbox_mm": [
+        -31.176337,
+        185.79,
+        -2.52,
+        34.52,
+        203.0,
+        66.494324
+      ],
+      "volume_rel_error": 2e-10,
+      "center_max_error_mm": 1e-07,
+      "bbox_max_error_mm": 2e-07,
+      "bbox_reference": "optimal",
+      "raw_nx_bbox_delta_mm": 0.0025,
+      "entity": "#1022"
+    },
+    {
+      "name": "OD-G10",
+      "valid": true,
+      "volume_mm3": 137687.4516286,
+      "bbox_mm": [
+        -30.571398,
+        132.295552,
+        -3.025013,
+        92.039999,
+        191.311029,
+        182.083404
+      ],
+      "volume_rel_error": 3.5735e-05,
+      "center_max_error_mm": 2e-07,
+      "bbox_max_error_mm": 3e-07,
+      "bbox_reference": "optimal",
+      "raw_nx_bbox_delta_mm": 1.604402,
+      "entity": "#1023"
+    },
+    {
+      "name": "OD-H01",
+      "valid": true,
+      "volume_mm3": 114903.2689332,
+      "bbox_mm": [
+        -60.975,
+        19.425,
+        -111.025,
+        60.975,
+        74.575,
+        -56.975
+      ],
+      "volume_rel_error": 0.0,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "bbox_reference": "optimal",
+      "raw_nx_bbox_delta_mm": 0.0025,
+      "entity": "#1024"
+    },
+    {
+      "name": "OD-H11",
+      "valid": true,
+      "volume_mm3": 158463.3018531,
+      "bbox_mm": [
+        -61.054599,
+        86.555996,
+        -117.395,
+        25.054599,
+        193.444004,
+        -66.605
+      ],
+      "volume_rel_error": 1.30914e-05,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 1e-07,
+      "bbox_reference": "optimal",
+      "raw_nx_bbox_delta_mm": 0.003596,
+      "entity": "#1025"
+    },
+    {
+      "name": "OD-H22",
+      "valid": true,
+      "volume_mm3": 6395.5904277,
+      "bbox_mm": [
+        31.062487,
+        99.723515,
+        -105.8765,
+        70.937513,
+        144.276485,
+        -64.1235
+      ],
+      "volume_rel_error": 7e-10,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 4e-07,
+      "bbox_reference": "optimal",
+      "raw_nx_bbox_delta_mm": 0.002515,
+      "entity": "#1026"
+    },
+    {
+      "name": "OD-E01",
+      "valid": true,
+      "volume_mm3": 20609.8948221,
+      "bbox_mm": [
+        -50.082,
+        181.0655,
+        -57.412,
+        50.082,
+        240.9345,
+        -30.588
+      ],
+      "volume_rel_error": 9e-09,
+      "center_max_error_mm": 0.0,
+      "bbox_max_error_mm": 0.0,
+      "bbox_reference": "optimal",
+      "raw_nx_bbox_delta_mm": 0.0025,
+      "entity": "#1027"
+    }
+  ],
+  "collision_check": {
+    "pairs": 595,
+    "bbox_candidates": 55,
+    "boolean_checks": 55,
+    "contacts": [
+      {
+        "pair": [
+          "S01_Mantle",
+          "S05_Deck"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S01_Mantle",
+          "S06_Liner"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S02_Shadow",
+          "S03_Crown"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "S05_Deck"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "S19_Pad_1"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "S19_Pad_2"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "S19_Pad_3"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S04_Plinth",
+          "S19_Pad_4"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "S07_Reservoir"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "S09_Collector"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "S11_Post_L"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S05_Deck",
+          "S11_Post_R"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S07_Reservoir",
+          "S08_TankCap"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S09_Collector",
+          "S10_Grate"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_L",
+          "S12_Arm_L"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_L",
+          "S13_Bridge"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S11_Post_R",
+          "S12_Arm_R"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S12_Arm_R",
+          "S13_Bridge"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S13_Bridge",
+          "OD-G01"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "S14_Collar",
+          "S15_Lip"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "OD-G01",
+          "OD-G04"
+        ],
+        "volume_mm3": 0.0
+      },
+      {
+        "pair": [
+          "OD-G01",
+          "OD-G10"
+        ],
+        "volume_mm3": 0.0
+      }
+    ],
+    "penetrations": [],
+    "errors": []
+  },
+  "schema": "AP214",
+  "sha256": "a281224fc6063a4133d9eda7f215237286444ccdb2f2003328847d985ab0aee6",
+  "features": {
+    "BLEND": 45,
+    "BLOCK": 1,
+    "BREP": 7,
+    "CYLINDER": 1,
+    "DATUM_CSYS": 1,
+    "DRAFT": 1,
+    "EXTRUDE": 16,
+    "HOLE PACKAGE": 4,
+    "MOVE_OBJECT": 13,
+    "Pattern Feature": 1,
+    "SHELL": 3,
+    "SKETCH": 29,
+    "SWP104": 13
+  },
+  "required_features": [
+    "SKETCH",
+    "EXTRUDE",
+    "BLEND",
+    "SHELL",
+    "HOLE PACKAGE",
+    "DRAFT",
+    "Pattern Feature",
+    "SWP104",
+    "MOVE_OBJECT",
+    "BREP"
+  ],
+  "sketch_count": 29
+}

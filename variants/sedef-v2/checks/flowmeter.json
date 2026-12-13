@@ -1,0 +1,171 @@
+{
+  "name": "OD-H24",
+  "scope": "Separate reference only, outside the 35-body NX master.",
+  "source_sha256": "46e32f1bc93c7104065fd005781ef2bae75a9efd734d748954eb7ffcdb2180bf",
+  "reference_sha256": "69789994fa1f60a54da2d4e951917d947116bc61979c41faad727270037525c1",
+  "assembly_sha256": "a281224fc6063a4133d9eda7f215237286444ccdb2f2003328847d985ab0aee6",
+  "ocp": "8.0.1.1",
+  "centre_mm": [
+    -28,
+    219,
+    -96
+  ],
+  "bbox_mm": [
+    -56.5346373,
+    197.235,
+    -116.359959,
+    0.5346373,
+    240.765,
+    -75.640041
+  ],
+  "volume_mm3": 19858.8507433,
+  "nearest": "S02_Shadow",
+  "nearest_distance_mm": 4.235,
+  "result": "CLEAR",
+  "limitations": "Static solid geometry only. Mounts, tubing, wire routes, heat and service motion are unverified.",
+  "checks": [
+    {
+      "name": "S01_Mantle",
+      "box_lower_bound_mm": 0.0,
+      "distance_mm": 20.2400411
+    },
+    {
+      "name": "OD-H11",
+      "box_lower_bound_mm": 3.790996,
+      "distance_mm": 10.8355175
+    },
+    {
+      "name": "S02_Shadow",
+      "box_lower_bound_mm": 4.235,
+      "distance_mm": 4.235
+    },
+    {
+      "name": "S03_Crown",
+      "box_lower_bound_mm": 5.435
+    },
+    {
+      "name": "S12_Arm_L",
+      "box_lower_bound_mm": 13.3150842
+    },
+    {
+      "name": "S11_Post_L",
+      "box_lower_bound_mm": 13.3150843
+    },
+    {
+      "name": "OD-E01",
+      "box_lower_bound_mm": 18.228041
+    },
+    {
+      "name": "S07_Reservoir",
+      "box_lower_bound_mm": 24.640041
+    },
+    {
+      "name": "S08_TankCap",
+      "box_lower_bound_mm": 25.0013368
+    },
+    {
+      "name": "S13_Bridge",
+      "box_lower_bound_mm": 52.640041
+    },
+    {
+      "name": "S14_Collar",
+      "box_lower_bound_mm": 53.1349145
+    },
+    {
+      "name": "S15_Lip",
+      "box_lower_bound_mm": 56.4801927
+    },
+    {
+      "name": "OD-G01",
+      "box_lower_bound_mm": 57.6400409
+    },
+    {
+      "name": "OD-H22",
+      "box_lower_bound_mm": 61.1273579
+    },
+    {
+      "name": "S06_Liner",
+      "box_lower_bound_mm": 61.5571942
+    },
+    {
+      "name": "S12_Arm_R",
+      "box_lower_bound_mm": 63.5406332
+    },
+    {
+      "name": "S11_Post_R",
+      "box_lower_bound_mm": 63.5406334
+    },
+    {
+      "name": "OD-G10",
+      "box_lower_bound_mm": 72.8562674
+    },
+    {
+      "name": "OD-G04",
+      "box_lower_bound_mm": 73.1200409
+    },
+    {
+      "name": "OD-H01",
+      "box_lower_bound_mm": 122.6599999
+    },
+    {
+      "name": "S16_Seat_1",
+      "box_lower_bound_mm": 177.1400409
+    },
+    {
+      "name": "S16_Seat_2",
+      "box_lower_bound_mm": 177.1400409
+    },
+    {
+      "name": "S17_Key_1",
+      "box_lower_bound_mm": 177.1400409
+    },
+    {
+      "name": "S17_Key_2",
+      "box_lower_bound_mm": 177.1400409
+    },
+    {
+      "name": "S16_Seat_3",
+      "box_lower_bound_mm": 177.8117037
+    },
+    {
+      "name": "S17_Key_3",
+      "box_lower_bound_mm": 177.9013292
+    },
+    {
+      "name": "S10_Grate",
+      "box_lower_bound_mm": 183.8801611
+    },
+    {
+      "name": "S18_Beacon",
+      "box_lower_bound_mm": 184.1987261
+    },
+    {
+      "name": "S09_Collector",
+      "box_lower_bound_mm": 185.9238246
+    },
+    {
+      "name": "S05_Deck",
+      "box_lower_bound_mm": 195.735
+    },
+    {
+      "name": "S04_Plinth",
+      "box_lower_bound_mm": 200.235
+    },
+    {
+      "name": "S19_Pad_1",
+      "box_lower_bound_mm": 209.4644786
+    },
+    {
+      "name": "S19_Pad_2",
+      "box_lower_bound_mm": 214.3419394
+    },
+    {
+      "name": "S19_Pad_3",
+      "box_lower_bound_mm": 244.6670709
+    },
+    {
+      "name": "S19_Pad_4",
+      "box_lower_bound_mm": 248.8555299
+    }
+  ]
+}

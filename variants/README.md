@@ -9,6 +9,10 @@ Which enclosure can a home builder make, service and repair with the tools avail
 
 **Status** · Design briefs only. Share the comparison and decision in [#57](https://github.com/mikbalarikan/open-dedica/issues/57). Disclose missing evidence. There is no build or powered-use approval.
 
+## Independent styling study
+
+[Open Dedica v2 · Sedef 02](sedef-v2/) explores a narrower deck and an independent internal frame. See its [CAD review](sedef-v2/REVIEW.md) and [assembly film](sedef-v2/media/Sedef-02.mp4). It remains separate from the two fabrication proposals above.
+
 ## Common reference
 
 1. Use the [OD-000 installed model](../chassis/OD-000_open_dedica_assembly.step), [part reports](../chassis/reports/) and [base BOM](../docs/bom.csv). Pin the same source revision for both studies. Record base-plate datums and any proposed change to the OD-C01 interface. Use mm and the assembly coordinate frame.
