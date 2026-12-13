@@ -44,6 +44,16 @@ Dimensions are width × depth × height with the portafilter removed and the ste
 
 [1080p film with sound](variants/xool-coffee/media/XOOL-Coffee-XC01-Launch.mp4) · [STEP](variants/xool-coffee/cad/XOOL-Coffee-XC01.step) · [Fusion 360 source](variants/xool-coffee/src/build_xool_coffee.py) · [BOM](variants/xool-coffee/bom.csv) · [Geometry & safety review](variants/xool-coffee/REVIEW.md)
 
+## Eli Belinde
+
+[Eli Belinde](variants/eli-belinde/) supports the EC685 brew group on two machined aluminium side plates behind a brushed stainless steel shell. The rear service hatch lifts off two hooks after you remove two screws. The locked portafilter leaves **110.3 mm** above the drip tray. This is a dry, unpowered design study.
+
+| Assembled view | Mechanical assembly film · 10 s |
+|---|---|
+| [<img src="variants/eli-belinde/media/renders/hero.png" alt="Eli Belinde with graphite side plates and a brushed steel front" width="302">](variants/eli-belinde/media/renders/hero.png) | [![Eli Belinde frame, internal components and shell coming together](variants/eli-belinde/media/animation/assembly.gif)](variants/eli-belinde/media/animation/Eli_Belinde.mp4) |
+
+[720p film](variants/eli-belinde/media/animation/Eli_Belinde.mp4) · [256-body STEP](variants/eli-belinde/cad/assembly/Eli_Belinde_routed.step) · [build123d source](variants/eli-belinde/cad/native/) · [Blender scene](variants/eli-belinde/media/blender/Routed.blend) · [BOM](variants/eli-belinde/bom/routed.csv) · [Fit and safety review](variants/eli-belinde/REVIEW.md)
+
 ## KARDAG Espresso · White 01
 
 [Open Dedica v1 · KARDAG](opendedica_v1_KARDAG/) pairs a compact white enclosure with a removable rear tank and a front-access spill drawer. The body measures **256 × 450 × 283 mm** before the portafilter.
