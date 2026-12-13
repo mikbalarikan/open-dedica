@@ -1,5 +1,7 @@
 # Open Dedica V2 · Three compact layouts
 
+[NX v04 design review](nx/README.md) includes named assemblies, source journals, measurements and known limitations. The pictures below are the earlier form studies.
+
 This design study compares three ways of arranging the EC685 donor parts. The three [Blender](https://www.blender.org/) models share an orthographic camera and a 490 mm square field. The forms are provisional and the diagrams describe dry, unpowered models. Start with the [reference brief](../README.md), [installed OD-000 assembly](../../chassis/OD-000_open_dedica_assembly.step) and [donor inventory](../../docs/bom.csv).
 
 | [A2 · Twin](A2/DESIGN.md) | [A3 · Elbow](A3/DESIGN.md) | [B1 · Narrow spine](B1/DESIGN.md) |
