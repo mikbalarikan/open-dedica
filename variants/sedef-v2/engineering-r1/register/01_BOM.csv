@@ -1,0 +1,78 @@
+﻿line,rev,assembly,class,description,qty_per_set,qty_10_sets,OD_code,material_candidate,route,finish,drawing_id,occurrences,open_point,release
+E01_Cradle,R1,Control and power,MAKE,Power board cradle,1,10,,PPS candidate,Machine mock-up from billet,Deburred,E01_Cradle,E01_Cradle,"Confirm H5/H6 are permitted mechanical supports and review material, heat and shielding",HOLD
+E02-M2,R1,Control and power,VERIFY ONLY,M2 x 6 socket cap,2,20,,Stainless steel candidate,Purchased fastener reference,Plain,,E02_Screw_H5 / E02_Screw_H6,Omit pending H5/H6 mechanical permission,HOLD
+E02-M3,R1,Control and power,BUY,M3 x 6 socket cap,2,20,,Stainless steel candidate,Purchased fastener reference,Plain,,E02_Screw_H1 / E02_Screw_H2,Boss thread and bottom clearance 0.312,HOLD
+E03_Divider,R1,Control and power,MAKE,Rear compartment divider,1,10,,PPS sheet candidate,Profile cut and drill,Deburred,E03_Divider,E03_Divider,"Open bottom, review splash exposure and heat. No insulation or sealing rating",HOLD
+E04,R1,Control and power,BUY,M2.5 x 8 socket cap,4,40,,Stainless steel candidate,Purchased fastener reference,Plain,,E04_Screw_1 / E04_Screw_2 / E04_Screw_3 / E04_Screw_4,Boss thread and splash test,HOLD
+E05_Card,R1,Control and power,FIT COUPON,Three-key fit coupon,1,10,,Blank laminate candidate,Profile cut and drill,Unpopulated,E05_Card,E05_Card,"Custom concept only. No circuit, switching logic or live compatibility",HOLD
+E06_Sleeve_L,R1,Control and power,MAKE,Switch card spacer,2,20,,PEEK candidate,Turn and bore,Deburred,E06_Sleeve_L,E06_Sleeve_L / E06_Sleeve_R,Check card stiffness and flatness,HOLD
+E07,R1,Control and power,BUY,M3 x 12 socket cap,2,20,,Stainless steel candidate,Purchased fastener reference,Plain,,E07_Screw_L / E07_Screw_R,Card and front key travel,HOLD
+E08,R1,Control and power,BUY,Switch body reference,3,30,,Polymer candidate,Modelled package envelope,As supplied,,E08_Switch_1 / E08_Switch_2 / E08_Switch_3,No switch selected. Body and plunger represent one unit,HOLD
+E09_Plunger_1,R1,Control and power,REFERENCE,Switch plunger reference,3,30,,Polymer candidate,Included in switch body,As supplied,E09_Plunger_1,E09_Plunger_1 / E09_Plunger_2 / E09_Plunger_3,Not a separate purchase. Confirm travel and return force,HOLD
+E10_Stop_1,R1,Control and power,MAKE,Button retention flange,3,30,,POM candidate,Turn from stock,Fine matte,E10_Stop_1,E10_Stop_1 / E10_Stop_2 / E10_Stop_3,Bond compatibility and mechanical retention untested. No adhesive thickness modelled,HOLD
+E11,R1,Control and power,BUY,Indicator package reference,1,10,,Polymer candidate,Provisional purchased envelope,As supplied,,E11_Indicator,"Mechanical package only, specification open",HOLD
+E12_Guide,R1,Control and power,MAKE,Indicator guide,1,10,,Clear polycarbonate candidate,Turn and face,Polish ends,E12_Guide,E12_Guide,Review alignment and attachment to lens,HOLD
+F01,R1,Frame fasteners,BUY,M3 x 12 socket cap,4,40,,Stainless candidate,Purchased,Plain,,F01_Base_1 / F01_Base_2 / F01_Base_3 / F01_Base_4,Insert pull-out,HOLD
+F02,R1,Frame fasteners,BUY,M3 x 8 socket cap,2,20,,Stainless candidate,Purchased,Plain,,F02_Rear_1 / F02_Rear_2,Separator compression and rear insert,HOLD
+F03,R1,Frame fasteners,BUY,M3 x 40 socket cap,2,20,,Stainless candidate,Purchased,Plain,,F03_Front_1 / F03_Front_2,Crown stand-off lengths and flex,HOLD
+F04,R1,Frame fasteners,BUY,M3 x 6 socket cap,2,20,,Stainless candidate,Purchased,Plain,,F04_Toe_1 / F04_Toe_2,Deck thread stripping,HOLD
+F05,R1,Frame fasteners,BUY,M4 x 12 socket cap,4,40,,Stainless candidate,Purchased,Plain,,F05_Heel_L1 / F05_Heel_L2 / F05_Heel_R1 / F05_Heel_R2,Check deck bearing,HOLD
+F06,R1,Frame fasteners,BUY,M4 x 16 socket cap,4,40,,Stainless candidate,Purchased,Plain,,F06_Arm_L1 / F06_Arm_L2 / F06_Arm_R1 / F06_Arm_R2,Maintain end web to cross bores,HOLD
+F07,R1,Frame fasteners,BUY,M3 x 16 socket cap,4,40,,Stainless candidate,Purchased,Plain,,F07_Bridge_L1 / F07_Bridge_L2 / F07_Bridge_R1 / F07_Bridge_R2,Cross-axis position and wrench room,HOLD
+F08,R1,Frame fasteners,BUY,M3 x 16 socket cap,4,40,,Stainless candidate,Purchased,Plain,,F08_Bay_L1 / F08_Bay_L2 / F08_Bay_R1 / F08_Bay_R2,Polymer thread coupon,HOLD
+F09,R1,Frame fasteners,BUY,M3 x 10 socket cap,4,40,,Stainless candidate,Purchased,Plain,,F09_Group_1 / F09_Group_2 / F09_Group_3 / F09_Group_4,Group insert load and real bore depth,HOLD
+F10,R1,Frame fasteners,BUY,M3 x 6 socket cap,3,30,,Stainless candidate,Purchased,Plain,,F10_Heat_1 / F10_Heat_2 / F10_Heat_3,Bend toe clearance and deck strip,HOLD
+F11,R1,Frame fasteners,BUY,M3 x 8 socket cap,4,40,,Stainless candidate,Purchased,Plain,,F11_Pump_1 / F11_Pump_2 / F11_Pump_3 / F11_Pump_4,0.5 nominal tip margin,HOLD
+M01,R1,Inserts and location,BUY,M3 insert 4.6 OD x 6,6,60,,Brass,Purchased,Per supplier,,M01_Insert_1 / M01_Insert_2 / M01_Insert_3 / M01_Insert_4 / M01_Insert_5 / M01_Insert_6,Select insert and determine pilot from pull tests,HOLD
+M02_CrownTube_1,R1,Inserts and location,MAKE,Crown stand-off,2,20,,Al 6082-T6,Turn and face,Clear anodized,M02_CrownTube_1,M02_CrownTube_1 / M02_CrownTube_2,Check lid seating and full screw grip.,HOLD
+M03,R1,Inserts and location,BUY,Group insert 4 OD x 5 M3,4,40,,Brass,Purchased,Per supplier,,M03_GroupInsert_1 / M03_GroupInsert_2 / M03_GroupInsert_3 / M03_GroupInsert_4,"Prove group load capacity, pilot and actual insert",HOLD
+M04,R1,Inserts and location,BUY,Locating pin 4 x 5,4,40,,304 stainless,Purchased,Per supplier,,M04_Dowel_Tank1 / M04_Dowel_Tank2 / M04_Dowel_Tray1 / M04_Dowel_Tray2,"Seat 3 deep, verify 2 projection. Select fit and retaining method",HOLD
+OD-E01,R1,OEM,VERIFY DONOR,Power PCB 230 V — Path 1,1,10,AS00002829,Per donor,Source or verify actual part,Per donor,,OD-E01,Verify exact revision and inspection record,HOLD
+OD-G01,R1,OEM,HOLD DESIGN,Group head housing (open-source replacement for the molded OEM housing; strength untested until OD-T01),1,10,,PLA for now (fit-check prints only — hot zone; service ASA),Source or verify actual part,Per donor,,OD-G01,Verify exact revision and inspection record,HOLD
+OD-G04,R1,OEM,VERIFY DONOR,Brewing gasket support,1,10,AS00005377,Per donor,Source or verify actual part,Per donor,,OD-G04,Verify exact revision and inspection record,HOLD
+OD-G10,R1,OEM,VERIFY DONOR,Portafilter 51 mm (filter holder assembly),1,10,AS00002706,Per donor,Source or verify actual part,Per donor,,OD-G10,Verify exact revision and inspection record,HOLD
+OD-H01,R1,OEM,VERIFY DONOR,Pump ULKA EP5/EX5 48 W 230 V 15 bar,1,10,AS00002825,Per donor,Source or verify actual part,Per donor,,OD-H01,Verify exact revision and inspection record,HOLD
+OD-H11,R1,OEM,VERIFY DONOR,Thermoblock (generator 230 V 1300 W + plastic connector),1,10,5513226671,aluminium casting,Source or verify actual part,Per donor,,OD-H11,Verify exact revision and inspection record,HOLD
+OD-H22,R1,OEM,VERIFY DONOR,3-way valve,1,10,AS00004266,Per donor,Source or verify actual part,Per donor,,OD-H22,Verify exact revision and inspection record,HOLD
+OD-H24,R1,OEM,VERIFY DONOR,Flowmeter,1,10,5213225251,Per donor,Source or verify actual part,Per donor,,OD-H24,Verify exact revision and inspection record,HOLD
+S01_Mantle,R1,Case and bridge,MAKE,Outer mantle,1,10,,PA12,MJF fit trial,Pearl oat,S01_Mantle,S01_Mantle,"Prove printed lug strength, fit, heat and insert pull-out.",HOLD
+S02_Shadow,R1,Case and bridge,MAKE,Crown separator,1,10,,Silicone sheet,Die cut,Graphite,S02_Shadow,S02_Shadow,Confirm compression and edge profile on a sample.,HOLD
+S03_Crown,R1,Case and bridge,MAKE,Crown plate,1,10,,Al 6082-T6,CNC mill,Pearl oat,S03_Crown,S03_Crown,Confirm top retention and finish allowance.,HOLD
+S04_Plinth,R1,Case and bridge,MAKE,Recessed plinth,1,10,,Al 6082-T6,CNC mill,Graphite,S04_Plinth,S04_Plinth,Confirm pad attachment and balance.,HOLD
+S05_Deck,R1,Case and bridge,MAKE,Lower deck,1,10,,Al 6082-T6,CNC mill,Pearl oat,S05_Deck,S05_Deck,Gauge taps and adhesive dowel seats. Check deck deflection.,HOLD
+S06_Liner,R1,Case and bridge,MAKE,Bay liner,1,10,,304 stainless,Laser + edge form,Brushed,S06_Liner,S06_Liner,"Review edge finishing, retention and bonding.",HOLD
+S07_Reservoir,R1,Reservoir and tray,MAKE,Reservoir shell,1,10,,PP-H,Bore + face + weld,Natural,S07_Reservoir,S07_Reservoir,"Qualify continuous PP weld, shrink, leak and cleaning before wet use.",HOLD
+S08_TankCap,R1,Reservoir and tray,MAKE,Reservoir lid,1,10,,PP-H,CNC mill,Graphite,S08_TankCap,S08_TankCap,Lift off after disconnecting trial hose loops.,HOLD
+S09_Collector,R1,Reservoir and tray,MAKE,Collector tray,1,10,,PP-H,CNC mill,Pearl oat,S09_Collector,S09_Collector,Confirm location and lift clearance of tray and grille.,HOLD
+S10_Grate,R1,Reservoir and tray,MAKE,Slotted grate,1,10,,304 stainless,Laser + edge mill,Linear brush,S10_Grate,S10_Grate,Confirm kerf and finish all slot edges.,HOLD
+S11_Post_L,R1,Case and bridge,MAKE,Left frame post,1,10,,Al 6082-T6,CNC mill,Graphite,S11_Post_L,S11_Post_L,Keep web between cross and end holes. Gauge before assembly.,HOLD
+S11_Post_R,R1,Case and bridge,MAKE,Right frame post,1,10,,Al 6082-T6,CNC mill,Graphite,S11_Post_R,S11_Post_R,Keep web between cross and end holes. Gauge before assembly.,HOLD
+S12_Arm_L,R1,Case and bridge,MAKE,Frame arm,2,20,,Al 6082-T6,CNC mill,Graphite,S12_Arm_L,S12_Arm_L / S12_Arm_R,Inspect end spacing and sleeve contact on both sides.,HOLD
+S13_Bridge,R1,Case and bridge,MAKE,Group bridge,1,10,,Al 6082-T6,CNC mill,Satin,S13_Bridge,S13_Bridge,Gauge group inserts and front card standoffs on real parts.,HOLD
+S14_Collar,R1,Case and bridge,MAKE,Group collar,1,10,,304 stainless,Turn,Satin,S14_Collar,S14_Collar,"Trim bond, thermal growth and retention require qualification.",HOLD
+S15_Lip,R1,Case and bridge,MAKE,Lower trim ring,1,10,,304 stainless,Turn,Polished,S15_Lip,S15_Lip,Gauge portafilter swing and qualify retention.,HOLD
+S16_Seat_1,R1,Case and bridge,MAKE,Key bezel,3,30,,POM-C,Turn,Graphite,S16_Seat_1,S16_Seat_1 / S16_Seat_2 / S16_Seat_3,Measure key running clearance after finishing.,HOLD
+S17_Key_1,R1,Case and bridge,MAKE,Key cap,3,30,,POM-C,Turn,Satin effect,S17_Key_1,S17_Key_1 / S17_Key_2 / S17_Key_3,Allow switch travel and verify graphic orientation.,HOLD
+S18_Beacon,R1,Case and bridge,MAKE,Indicator lens,1,10,,PC,Turn,Amber,S18_Beacon,S18_Beacon,Verify optical fit without live wiring.,HOLD
+S19_Pad_1,R1,Case and bridge,MAKE,Foot pad,4,40,,Silicone,Form-cut silicone,Graphite,S19_Pad_1,S19_Pad_1 / S19_Pad_2 / S19_Pad_3 / S19_Pad_4,"Test adhesion, creep and slip on a wet counter.",HOLD
+S20_TankFloor,R1,Reservoir and tray,MAKE,Tank foot plate,1,10,,PP-H,CNC mill + weld,Natural,S20_TankFloor,S20_TankFloor,Inspect base warp and remaining socket floor after welding.,HOLD
+S21_Stop_1,R1,Reservoir and tray,MAKE,Grille guide,4,40,,304 stainless,CNC mill,Passivated,S21_Stop_1,S21_Stop_1 / S21_Stop_2 / S21_Stop_3 / S21_Stop_4,"Test removal, adhesive and cleaning.",HOLD
+T01_Backstay,R1,Thermal and pump,MAKE,Thermoblock backstay,1,10,,EN 1.4301 stainless steel,Laser cut and form,Satin passivated,T01_Backstay,T01_Backstay,"Confirm bend allowance, rigidity, bonding and the nominal 10.1 mm H11 clearance.",HOLD
+T02_Spacer_A,R1,Thermal and pump,MAKE,Thermoblock spacer A,1,10,,EN 1.4301 stainless steel,Turn and face tube,Deburr and passivate,T02_Spacer_A,T02_Spacer_A,"Check seating contact, end squareness and retention on the actual donor.",HOLD
+T03_Spacer_B,R1,Thermal and pump,MAKE,Thermoblock spacer B,1,10,,EN 1.4301 stainless steel,Turn and face tube,Deburr and passivate,T03_Spacer_B,T03_Spacer_B,"Check seating contact, end squareness and retention on the actual donor.",HOLD
+T04_Retainer_A,R1,Thermal and pump,REFERENCE,D2.5 x 19 gauge,1,10,,Unspecified,Geometry gauge only,TBD,,T04_Retainer_A,GAUGE ONLY. No thread selected. OD-F16 unresolved,HOLD
+T05_Retainer_B,R1,Thermal and pump,REFERENCE,D3 x 45 gauge,1,10,,Unspecified,Geometry gauge only,TBD,,T05_Retainer_B,GAUGE ONLY. No thread selected. OD-F16 unresolved,HOLD
+T06_Cradle,R1,Thermal and pump,MAKE,Pump cradle,1,10,,EN AW-6082 T6 aluminium,CNC mill and bore,Clear anodized,T06_Cradle,T06_Cradle,"Verify rail clearance, vibration travel, stiffness, insulation and tower thread engagement.",HOLD
+T07_LowerPad,R1,Thermal and pump,MAKE,Lower pump isolator,1,10,,"Elastomer, grade open",Mould and trim,Uncoated,T07_LowerPad,T07_LowerPad,"OD-H02 substitute study. Confirm compound, compression, heat and vibration response.",HOLD
+T08_UpperPad,R1,Thermal and pump,MAKE,Upper pump isolator,1,10,,"Elastomer, grade open",Mould and trim,Uncoated,T08_UpperPad,T08_UpperPad,"OD-H02 substitute study. Confirm compound, compression, heat and vibration response.",HOLD
+T09_Yoke,R1,Thermal and pump,MAKE,Pump clamp yoke,1,10,,EN AW-6082 T6 aluminium,CNC mill and bore,Clear anodized,T09_Yoke,T09_Yoke,"Verify elastomer preload, fastener access and clearance to pump rails.",HOLD
+T10,R1,Thermal and pump,BUY,M3 x 16 socket cap,2,20,,A2 stainless steel,Purchased socket head screw,Passivated,,T10_Clamp_A / T11_Clamp_B,Isolator preload and tower thread,HOLD
+V01_Fork,R1,Valve and meter,MAKE,Valve fork,1,10,,EN AW-6082 T6 aluminium,CNC mill,Clear anodized,V01_Fork,V01_Fork,"Confirm ear fit, valve access, hose movement and mounting load.",HOLD
+V02,R1,Valve and meter,BUY,M3 x 8 socket cap,2,20,,A2 stainless steel,Purchased socket head screw,Passivated,,V02_Ear_A / V03_Ear_B,Through thread. 0.26 nominal tip margin,HOLD
+V04,R1,Valve and meter,BUY,M3 x 10 socket cap,2,20,,A2 stainless steel,Purchased socket head screw,Passivated,,V04_Post_A / V05_Post_B,Post tap and valve clearance,HOLD
+V06_Shelf,R1,Valve and meter,MAKE,Flowmeter shelf,1,10,,EN 1.4301 stainless steel,Form blank and machine locating features,Satin passivated,V06_Shelf,V06_Shelf,"Confirm pin fit, retained height, heat separation and access to meter ports.",HOLD
+V07,R1,Valve and meter,BUY,M3 x 6 socket cap,2,20,,A2 stainless steel,Purchased socket head screw,Passivated,,V07_Shelf_A / V08_Shelf_B,Through thread. Tip nominally flush. No length margin,HOLD
+V09_Sleeve_A,R1,Valve and meter,MAKE,Flowmeter clamp spacer A,2,20,,EN 1.4301 stainless steel,Turn and face tube,Deburr and passivate,V09_Sleeve_A,V09_Sleeve_A / V10_Sleeve_B,"Check seating contact, end squareness and retention on the actual donor.",HOLD
+V11_Tab_A,R1,Valve and meter,MAKE,Flowmeter flange tab A,1,10,,EN 1.4301 stainless steel,Laser cut and edge finish,Satin passivated,V11_Tab_A,V11_Tab_A,"Confirm tab contact, restraint, polymer stress and outlet clearance.",HOLD
+V12_Tab_B,R1,Valve and meter,MAKE,Flowmeter flange tab B,1,10,,EN 1.4301 stainless steel,Laser cut and edge finish,Satin passivated,V12_Tab_B,V12_Tab_B,"Confirm tab contact, restraint, polymer stress and outlet clearance.",HOLD
+V13,R1,Valve and meter,BUY,M3 x 24 socket cap,2,20,,A2 stainless steel,Purchased socket head screw,Passivated,,V13_Stop_A / V14_Stop_B,Engagement only 2. Confirm clamp force and length availability,HOLD

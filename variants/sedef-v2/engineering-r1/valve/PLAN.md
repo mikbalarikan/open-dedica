@@ -1,0 +1,8 @@
+# Sedef 02 · donor valve and flowmeter supports
+
+Class C assembly study. X right, Y up, Z front, mm. The OD-C07 datum on the OD-H22 flange translates to (51.127455, 130.596485, −84.9455). OD-H24 rim centre is (−36.174678, 204.265, −96). Both use the OD-000 rotation mapping local x to −Z and local y to −X. See chassis/src/OD-C07_valve_flowmeter_mount/build_od_c07_mount.py.
+
+1. V01, machined metal fork. Extrude right-post cheek, corner blends, two fitted arms underneath the H22 flange. Drill M3 envelopes at the measured ear positions 15.447 and −15.338 from centre, then two Ø3.4 cross-bores on the post. Verify the unsupported centre stays open and the screw seating plane is Y132.856485. About 10 features.
+2. V06, formed-equivalent metal shelf. Extrude vertical return, join shelf, blend the heel, drill mounting pair through the return at Y169.5. The 3 mm horizontal seat has a recessed rim and two separate anti-rotation pin bores. Verify both underside pin locations. Check nominal rim contact, measured installed gap and air space to the thermoblock. About 12 features.
+3. Retain the stationary outer flange with two small indexed tabs and tubular distance collars. Use revolved fastener envelopes with distinct heads. Check each component's count, contact, nonzero volume, location and geometry after STEP readback. A change to the seat pocket affects only its depth or diameter, leaving the rim and locating pins fixed.
+4. Original housings are reference geometry. Hose motion, thread engagement, seal compression, thermal isolation, bonding, pull-out strength and service access await review. No powered test or fabrication approval.

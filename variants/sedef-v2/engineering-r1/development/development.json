@@ -1,0 +1,59 @@
+{
+  "stock_mm": 3.0,
+  "assumed_k": 0.4,
+  "angle_deg": 90,
+  "checks": [
+    {
+      "name": "T01_Backstay",
+      "status": "HOLD",
+      "sha256": "15acf1c9c0cba9cfc4cf305166656f710748cc3c3319dcdfdc45d86d60da3d8b",
+      "units": "mm",
+      "width": 94,
+      "length": 185.30694640914112,
+      "inside_radius": 2.5,
+      "bend_allowance": 5.811946409141116,
+      "bend_extents_v": [
+        9.495,
+        15.306946409141116
+      ],
+      "centre_v": 12.400973204570558,
+      "formed_outside_legs": [
+        14.995,
+        175.5
+      ],
+      "stock_area_mm2": 10755.507847322344,
+      "formed_volume_mm3": 32187.82664599461,
+      "nx_volume_mm3": 32187.826645994606,
+      "discrepancy_mm3": 3.637978807091713e-12,
+      "closed_contours": 3,
+      "post_form_circles": 7,
+      "dxf_audit_errors": 0
+    },
+    {
+      "name": "V06_Shelf",
+      "status": "HOLD",
+      "sha256": "e67a1f6f01e85cad5f2441943e8f7a5444fd4a50f41f13d3d1ed4cc0b9c269bc",
+      "units": "mm",
+      "width": 50,
+      "length": 95.62991118430774,
+      "inside_radius": 1.2,
+      "bend_allowance": 3.7699111843077517,
+      "bend_extents_v": [
+        36.065,
+        39.83491118430775
+      ],
+      "centre_v": 37.94995559215387,
+      "formed_outside_legs": [
+        40.265,
+        59.995
+      ],
+      "stock_area_mm2": 4781.495559215387,
+      "formed_volume_mm3": 13707.586886594921,
+      "nx_volume_mm3": 13707.58688659494,
+      "discrepancy_mm3": 1.8189894035458565e-11,
+      "closed_contours": 1,
+      "post_form_circles": 7,
+      "dxf_audit_errors": 0
+    }
+  ]
+}

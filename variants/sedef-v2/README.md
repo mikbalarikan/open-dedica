@@ -1,5 +1,7 @@
 # Open Dedica v2 · Sedef 02
 
+**[R1 mechanical review](engineering-r1/README.md)** · [Assembly and BOM](engineering-r1/R1-Review.pdf) · [55 A3 drawings](engineering-r1/drawings/Sedef-02-drawings.pdf) · [Grouped AP214](engineering-r1/CAD/Sedef-02-R1-assembly.step) · [Rebuild](engineering-r1/REBUILD.md). The R1 issue adds internal mounts and remains on fabrication hold. The film and concept files below show the earlier styling study.
+
 A compact, espresso-only study for a narrow counter. The continuous shell curves under the brew head. A smoked reservoir lifts out at the back, a shallow tray slides forward, and the portafilter locks at the existing OD-000 datum.
 
 [![Sedef 02 in warm ivory with a graphite liner and walnut grip](media/hero.png)](media/Sedef-02.mp4)
