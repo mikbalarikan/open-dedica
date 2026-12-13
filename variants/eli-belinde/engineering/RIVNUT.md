@@ -1,0 +1,16 @@
+# R09  /  A replaceable hatch with captive threads
+
+**Preferred coupon for repeated service.** This option has its own [24-solid rear subassembly](R09_rivnut_option.step) and [editable model](../cad/native/rivnut.py). It preserves the two hooks and outside screw axes. The two tapped weld blocks disappear. The 139-body baseline omits this carrier. The [later assemblies](SERVICE.md) adopt it with revised lower toes. The isolated 24-body sample records the earlier trial.
+
+There is no sheet behind either screw at X19 or X81, Z231. The door and the rear frame occupy the same two millimetres of depth. Riveting the nut straight to the door would let the screw and nut leave together without holding the door. The new 2 mm bridge R09-01 sits **behind** the stationary frame. Two existing upper panel screws capture it at X10 and X90, Z291. Their anchor faces move 2 mm inward. Legs beside the vents reach the door screws without blanking the slots. Pull on the door seats the ears against the back of the frame. Lower rebates are unchanged.
+
+| Detail | Dry geometry | Evidence still required |
+|---|---|---|
+| Insert basis | [Ornit Fast Line, p. 28](https://www.ornit.com/wp-content/uploads/fast_line_2020.pdf#page=28), ORMC 03100 POP, M3, 1.5–2.5 grip, 5.1 hole, 5.0 body, 6.0 head, 0.5 head height, L10 | Verify exact material, serration, seat preparation, thickness after finishing and set length. The listed plated steel is a geometry reference. |
+| Carrier | 92 × 76 overall, 2 sheet, radiused corners. See [through profile](../manufacturing/R09-01_carrier_through_profile.dxf). | Finish bores and seats off the same jig after laser cutting. Measure flatness and flex at the lower ears. |
+| Flush joint | 90° nominal seat derived from insert envelope. R09-10 has a separate 3.4 clearance and 5.76 nominal head seat. M3 × 12 screw gauge includes the head. | Supplier geometry and set thread may require a different screw length. Check usable protrusion and clearance with wiring before adopting. |
+| Backside reserve | Full uncompressed 10 length plus an assumed Ø10 × 3 upset zone within that length. 3.10 bore is only a clearance proxy. | Section a set coupon. Measure the deformed tail and qualify axial resistance, spin resistance and running torque. |
+
+[35 close pairs](../validation/rivnut_fit.csv) involving changed parts have zero intersecting volume. The conical heads have zero distance to the lid. The [33 removal poses](../validation/rivnut_motion.csv) recheck changed pairs against the surrounding assembly. The [baseline hatch test](../validation/hatch.csv) covers unchanged parts. No material flow, tool nose, thread, strength or preload simulation was run.
+
+For a dry trial, set inserts in the loose carrier before installing the frame. Compare a serrated variant and a positive anti-rotation alternative on actual stock. Check 50 removal cycles as an internal screening target, including flushness, repeatable seating, distortion, thread wear and absence of turning. Reject any loose insert. Verify the specified tightening torque against the selected supplier's data. No torque is assigned here. The carrier requires rear frame removal for replacement. The lower welded tabs remain. The assembly retains the same unresolved electrical access risks as the master.

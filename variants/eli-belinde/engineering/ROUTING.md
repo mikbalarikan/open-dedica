@@ -1,0 +1,24 @@
+# M11–M15  /  Unpowered line study
+
+Use [Eli_Belinde_routed.step](../cad/assembly/Eli_Belinde_routed.step) by itself. Three panels differ from the service assembly. F06-01 has five new bores, F06-09 and F06-03 have one each. The [isolated line set](line_set.step) is for inspection. Overlaying only those lines on the earlier service solid omits the new openings. [Centreline schedule](../bom/routes.csv) · [Coordinates](path_control_points.json) · [Boot positions](penetrations.csv) · [Route clearances](../validation/route_gaps.csv) · [Boot clearances](../validation/boot_gaps.csv).
+
+Inputs come from the pinned [water flow table](../../../docs/WATER_FLOW.md), its [SVG](../../../docs/img/water_flow.svg), the [base inventory](../../../docs/bom.csv), [sourcing guide](../../../docs/SOURCING_GUIDE.md) and the [electronics directory](../../../electronics/README.md). The latter reserves wiring and pinout work for phase 4. No donor-specific pin map is provided there. The open-controller thesis concerns a different control path. Do not infer OEM wiring from it.
+
+## What the solids represent
+
+- M11 carries seven separate swept study envelopes. W11 runs from the tank-seat region to H24 and H25 from H24 to H01. Tube 1 represents H01 to H22. Tube 2 returns toward H11 and Tube 3 returns to the reservoir. Tube 4 approaches the missing H23 A station. Tube 7 leaves its C station toward the group.
+- M12 contains two optional phase-two envelopes. Tube 5 approaches S01 from the B region and Tube 6 connects the valve and wand **zones**. Preserve the v1 blank in the donor. H21 is fitted in its rack. The source schematic gives it no explicit in-line connection and none was invented.
+- M13 shows distinct front-control, flow-signal and temperature-sensor bundle spaces. M14 reserves an inlet-side tail, a pump bundle and a heater/protection bundle. The coloured jackets are for locating the volumes only. No pin, conductor order, wire colour assignment, crimp specification or electrical net is inferred. E03–E05, H16, H18 and terminations await an actual donor. The IEC fit sample does not replace the original E06 cord. E07, E08 and E09 need end-to-end identification on the disconnected donor.
+- M15 adds seven two-lip boot envelopes. They are geometrical edge protection. Boot slot, strain relief, actual cable diameter, insulation class, sealing, minimum bend radii, heat protection and clip spacing still need engineering.
+
+The curves use tangent arcs between trial waypoints. Their diameters are packaging inputs. Solid sweeps represent the occupied volume including the lumen. Open ends stop before uncertain ports, fittings or electrical connectors. The reserved H23 location is a gap between the three paths. H23 has no supplier body here. The flowmeter's two port assignments and the heater end directions are provisional. The source does not match Tube 1–7 to W12–15. Do not cut from the numerical schedule. For W11 the 270 reference minus the centreline leaves about 16 mm for both ends, slack and uncertainty, which may be insufficient.
+
+## Inspection views
+
+[Hoses](../media/renders/hoses.png) · [Bundles](../media/renders/looms.png) · [Power board](../media/renders/power.png) · [Cross-system distances](../validation/separation.csv) · [Motion with fixed lines](../validation/route_motion.csv). The closest bundle-to-fluid path is L02-01 to L03-01 at a nominal 11.23 mm. A moving hose, loosened clip or fitted connector could use this space. Review support points and actual radii on a full-scale mock-up. The slotted crown leaves paths visible from above. Evaluate liquid entry and drainage before adding a shield or changing ventilation.
+
+## Fit boundary
+
+The [screen](../cad/native/looms.py) uses the distance of each arc or straight edge to surrounding solids minus the trial radius. For pairs of routes it subtracts both radii. A box separation above the test radius plus 1.5 mm rejects distant pairs. Negative residual warrants a reroute. The [first pass](../validation/route_first.csv) identified pump and valve conflicts. The [intermediate pass](../validation/route_intermediate.csv) retained a narrow gap near H22. Changed direction and endpoint offsets were retested. The revised meter signal has a 5.324 mm bound at H22. The lowest screened residual is 0.670 mm at the signal boot. At the enclosure wall the pump bundle has 1.00 mm at F06-04. These values assume fixed centre lines and nominal boot alignment. For the physical trial, check the moving return, dry couplers, pull-out slack, protection from heater surfaces and drain direction. No dry gap value is a dielectric rating or a hot-surface allowance.
+
+No line or boot is approved for connection. Keep this assembly disconnected. Obtain pressure-rated assemblies, actual termination data, qualified protection review and physical separation evidence before planning any operating build.

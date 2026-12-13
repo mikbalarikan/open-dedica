@@ -1,0 +1,30 @@
+reference,study_location,observed_interface,missing_evidence_and_action
+OD-G01,M02,OD-000 clocked with G04 and G10,Verify material and attachment load path on actual housing before loading
+OD-G04,M02,G10 nearest surface 0.478 mm in rigid model,Measure gasket stack and compression and screen alignment
+OD-G09,comparison only,separate file avoids duplicate lock,HALT source requires lug scan and physical stop measurement
+OD-G10,M02,locked +0.45 lift study and 62.24 degree swing,Check lugs gasket entry and operating torque on dry fixture
+OD-H01,M03,two saddle contact planes at X5 and X33,Confirm elastic restraint axial retention outlet sweep and terminals
+OD-H11,M03,two post contacts and spine reliefs,Measure bosses connector space thermal cutout and attachment lengths
+OD-H21,M03,3.729 mm to fork F03-12,Missing clip and tube directions. Preserve anti-drip function pending teardown
+OD-H22,M03,nominal contact with F03-11,Identify pressure ports and bypass return. Add positive retention
+OD-H24,M03,2.819 mm to fork F03-10,Measure actual flow direction barb ends clip and wire relief
+OD-W03,M04,two post contacts and 0.9 to transparent study,Measure W01 stroke and bottom valve stack. No seal inferred
+OD-E01,M06,two H1/H2 pillars span about 52.01,Verify fastening lands connectors and upper restraint. Exclude H5/H6 pending metrology
+OD-E02,M06,three axes on donor and 1.5264 to splash roof,Measure actuation return and connector sweep in a dry fixture
+OD-S01,M05,0.605 to F05-04 hub,Measure original shaft flat end stops and tightening method
+OD-S02,M05,boss gap 2.810 at parked attitude,Verify pivot and hot hose envelope against pitcher and handle
+OD-S03,comparison only,independent original reference,Record interface before approving dial adaptor
+OD-W11,W03 to H24,source L270 and feed_window space,Need connector endpoints clamping tails and radius before checking cut length
+OD-H25,H24 to H01,cold feed,Measure assembly length and removal slack
+TUBE 1,H01 to H22,pump discharge,Keep intact donor pressure system and verify union placement
+TUBE 2,H22 to H11,heater supply,Measure bends and protected route
+TUBE 3,H22 to W01,bypass return,Keep complete donor return and check tank extraction
+TUBE 4,H11 to H23 A,hot manifold,Missing OD-H23 and fitting geometry
+TUBE 7,H23 C to group,coffee branch,Verify pressure connector and sleeve
+TUBE 5,H23 B to S01,phase two steam,Retain v1 blank OD-F05 unless separately qualified
+TUBE 6,S01 to S02 and S04,phase two steam,Nozzle and moving tail space unknown
+OD-H16 and OD-H18,H11,temperature sensor and cutoff,Retain original protections. Verify envelopes before evaluating heat
+OD-E03 E04 E05,electrical,switches absent,Measure actuation and enclosure restraints
+OD-E06,electrical,regional donor supply,Preserve intact. F06-20 is a dimensional trial only
+OD-E07 E08,electrical,carrier and control bus gauges,Need actual harness connectors slack bushings and separation
+OD-E60,comparison,alternate fused inlet is a separate BOM item,F06-20 is not a verified substitute
