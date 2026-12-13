@@ -2,11 +2,27 @@
 
 Open Dedica is an open hardware project for DIY espresso machines built around De'Longhi Dedica EC685 components. The [donor CAD library](step/) and [printed chassis](chassis/) provide a reference for builders exploring different enclosures.
 
-[Compare DIY designs](variants/README.md) · [Find an open task](https://github.com/mikbalarikan/open-dedica/issues) · [Contribute](CONTRIBUTING.md) · [Agent guide](AGENTS.md)
+[V2 gallery](#open-dedica-v2-gallery) · [Compare DIY designs](variants/README.md) · [Find an open task](https://github.com/mikbalarikan/open-dedica/issues) · [Contribute](CONTRIBUTING.md) · [Agent guide](AGENTS.md)
 
 ![Real part → 3D scan → open STEP](docs/img/scan_to_step_showcase.png)
 
 > ⚠️ **Safety:** this machine runs on mains voltage (230 V / 120 V), heats water to ~125 °C and pressurizes it to 15 bar. Keep the wet side separated from the electric side, keep the 192 °C thermal cutoff (TCO) in circuit, test behind an RCD/GFCI, and never print load-bearing or heat-adjacent parts in PLA.
+
+## Open Dedica V2 gallery
+
+Three compact layouts share the EC685 brew group. Select a render to enlarge it or an animation to open the 10-second 4K film with sound.
+
+| B1 · Narrow spine | A2 · Twin | A3 · Elbow |
+|:---:|:---:|:---:|
+| [![Green B1 with a removable side reservoir](variants/open-dedica-v2/nx/B1/hero.png)](variants/open-dedica-v2/nx/B1/hero.png) | [![Red A2 with a round tank beside the low bridge](variants/open-dedica-v2/nx/A2/hero.png)](variants/open-dedica-v2/nx/A2/hero.png) | [![Plum A3 with the controls on the right column](variants/open-dedica-v2/nx/A3/hero.png)](variants/open-dedica-v2/nx/A3/hero.png) |
+| 188 × 356 × 279.74 mm | 238 × 352 × 280 mm | 232 × 365 × 272 mm |
+| [![B1 assembly sequence](variants/open-dedica-v2/media/B1/assembly.gif)](variants/open-dedica-v2/media/B1/Open-Dedica-B1.mp4) | [![A2 assembly sequence](variants/open-dedica-v2/media/A2/assembly.gif)](variants/open-dedica-v2/media/A2/Open-Dedica-A2.mp4) | [![A3 assembly sequence](variants/open-dedica-v2/media/A3/assembly.gif)](variants/open-dedica-v2/media/A3/Open-Dedica-A3.mp4) |
+| [4K film](variants/open-dedica-v2/media/B1/Open-Dedica-B1.mp4) · [Blender](variants/open-dedica-v2/media/B1/Open-Dedica-B1.blend) · [STEP](variants/open-dedica-v2/nx/B1/B1_MASTER.step) | [4K film](variants/open-dedica-v2/media/A2/Open-Dedica-A2.mp4) · [Blender](variants/open-dedica-v2/media/A2/Open-Dedica-A2.blend) · [STEP](variants/open-dedica-v2/nx/A2/A2_MASTER.step) | [4K film](variants/open-dedica-v2/media/A3/Open-Dedica-A3.mp4) · [Blender](variants/open-dedica-v2/media/A3/Open-Dedica-A3.blend) · [STEP](variants/open-dedica-v2/nx/A3/A3_MASTER.step) |
+| [Exploded view](variants/open-dedica-v2/nx/B1/exploded.png) · [Parts](variants/open-dedica-v2/nx/B1/parts.csv) | [Exploded view](variants/open-dedica-v2/nx/A2/exploded.png) · [Parts](variants/open-dedica-v2/nx/A2/parts.csv) | [Exploded view](variants/open-dedica-v2/nx/A3/exploded.png) · [Parts](variants/open-dedica-v2/nx/A3/parts.csv) |
+
+Dimensions are width × depth × height with the portafilter removed and the steam wand parked. **Dry, unpowered studies only.** Physical fit and safety tests remain open.
+
+[Compare the three layouts](variants/open-dedica-v2/README.md) · [NX assemblies and clearances](variants/open-dedica-v2/nx/README.md) · [Films and motion checks](variants/open-dedica-v2/media/README.md)
 
 ## Open Dedica v2 · Sedef 02
 
