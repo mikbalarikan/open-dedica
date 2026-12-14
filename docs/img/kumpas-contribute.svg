@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="272" viewBox="0 0 1280 272" role="img" aria-labelledby="title desc">
+<title id="title">From a donor part to a reviewed model</title>
+<desc id="desc">Document measurements and keep physical fit evidence separate from CAD checks.</desc>
+<defs><linearGradient id="sky" x2=".9" y2=".7"><stop offset="0.000" stop-color="#132940"/><stop offset="0.500" stop-color="#091624"/><stop offset="1.000" stop-color="#050B14"/></linearGradient>
+<linearGradient id="steel" ><stop offset="0.000" stop-color="#47576D"/><stop offset="0.200" stop-color="#fff"/><stop offset="0.400" stop-color="#9da8b7"/><stop offset="0.600" stop-color="#ecf8ff"/><stop offset="0.800" stop-color="#778ca3"/><stop offset="1.000" stop-color="#162432"/></linearGradient>
+<linearGradient id="glass" x2=".25" y2=".8"><stop offset="0.000" stop-color="#57687a"/><stop offset="0.333" stop-color="#161d26"/><stop offset="0.667" stop-color="#05060c"/><stop offset="1.000" stop-color="#0b0d12"/></linearGradient>
+<linearGradient id="screw" x2=".7" y2="1"><stop offset="0.000" stop-color="#e8f5ff"/><stop offset="0.250" stop-color="#627486"/><stop offset="0.500" stop-color="#ebf6ff"/><stop offset="0.750" stop-color="#737c8a"/><stop offset="1.000" stop-color="#e4f6ff"/></linearGradient>
+
+<radialGradient id="beam"><stop stop-color="#086394" stop-opacity=".78"/><stop offset="1" stop-color="#086394" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#78cbe8" opacity=".18"/></pattern>
+<g id="jaw">
+ <path d="M-126 8h33v107l-20 17h-13Z" fill="url(#steel)" stroke="#213041" stroke-width="2"/>
+ <path d="M-126 10h23v103l-13 17h-10Z" fill="url(#screw)"/>
+ <rect x="-145" y="-10" width="63" height="39" rx="5" fill="url(#steel)" stroke="#253040" stroke-width="2"/>
+ <path d="M-135 -9v21m10-21V3m10-12V3m10-12v21m-32 17v-7h41" fill="none" stroke="#151925" stroke-width="3"/>
+</g>
+<g id="knob"><circle r="13" fill="#080b11"/><circle r="10.3" fill="url(#screw)" stroke="#aab1bb"/></g>
+<linearGradient id="shell0" x2=".38" y2="1"><stop offset="0.000" stop-color="#ff8891"/><stop offset="0.250" stop-color="#ff3347"/><stop offset="0.500" stop-color="#db0b21"/><stop offset="0.750" stop-color="#db0b21"/><stop offset="1.000" stop-color="#730717"/></linearGradient>
+
+<g id="bot0">
+ <rect x="-60" y="84" width="120" height="20" rx="9" fill="url(#steel)"/>
+ <use xlink:href="#jaw" transform="translate(0 0)"/><use xlink:href="#jaw" transform="scale(-1 1)"/>
+ <rect x="-10" y="-117" width="20" height="40" fill="url(#steel)"/>
+ <rect x="-105" y="-89" width="210" height="189" rx="43" fill="#730717" stroke="#050711" stroke-width="3"/>
+ <rect x="-105" y="-94" width="207" height="186" rx="43" fill="url(#shell0)" stroke="#db0b21" stroke-width="2"/>
+ <rect x="-100" y="-90" width="195" height="178" rx="39" fill="none" stroke="#ff8891" stroke-width="2" opacity=".48"/>
+ <path d="M-96-58Q-91-86-63-87H40" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".87" fill="none"/>
+ <path d="M-103 38H100" stroke="#ff8891" stroke-width="2"/>
+ <rect x="-86" y="-71" width="168" height="105" rx="29" stroke="#730717" stroke-width="4" fill="#05060a"/>
+ <rect x="-80" y="-66" width="157" height="94" rx="24" stroke="#3a3b41" stroke-width="1.6" fill="url(#glass)"/>
+ <path d="M-77-20V-39Q-77-61-55-62H51Q63-62 69-52Q-28-48-77-20" fill="#fff" opacity=".09"/>
+ <path d="M-32 -21v18M32 -21v18" stroke="#e6ff1f" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M-13 13q13 11 26 0" fill="none" stroke="#e6ff1f" stroke-width="7" stroke-linecap="round"/>
+ <use xlink:href="#knob" transform="translate(-41 60)"/><use xlink:href="#knob" transform="translate(-2 60)"/><use xlink:href="#knob" transform="translate(37 60)"/>
+ <circle cy="-123" r="23" fill="url(#shell0)" stroke="#730717" stroke-width="2"/>
+ <path d="M-17-129Q-14-140-4-141" stroke="#fff" stroke-width="2.7" fill="none"/>
+ <path d="M-13-123H13M0-136V-110" stroke="#080813" stroke-width="7"/>
+</g>
+<linearGradient id="shell1" x2=".38" y2="1"><stop offset="0.000" stop-color="#e4ff96"/><stop offset="0.250" stop-color="#9dff2e"/><stop offset="0.500" stop-color="#71ba12"/><stop offset="0.750" stop-color="#71ba12"/><stop offset="1.000" stop-color="#2f5703"/></linearGradient>
+
+<g id="bot1">
+ <rect x="-60" y="84" width="120" height="20" rx="9" fill="url(#steel)"/>
+ <use xlink:href="#jaw" transform="translate(0 0)"/><use xlink:href="#jaw" transform="scale(-1 1)"/>
+ <rect x="-10" y="-117" width="20" height="40" fill="url(#steel)"/>
+ <rect x="-105" y="-89" width="210" height="189" rx="43" fill="#2f5703" stroke="#050711" stroke-width="3"/>
+ <rect x="-105" y="-94" width="207" height="186" rx="43" fill="url(#shell1)" stroke="#71ba12" stroke-width="2"/>
+ <rect x="-100" y="-90" width="195" height="178" rx="39" fill="none" stroke="#e4ff96" stroke-width="2" opacity=".48"/>
+ <path d="M-96-58Q-91-86-63-87H40" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".87" fill="none"/>
+ <path d="M-103 38H100" stroke="#e4ff96" stroke-width="2"/>
+ <rect x="-86" y="-71" width="168" height="105" rx="29" stroke="#2f5703" stroke-width="4" fill="#05060a"/>
+ <rect x="-80" y="-66" width="157" height="94" rx="24" stroke="#3a3b41" stroke-width="1.6" fill="url(#glass)"/>
+ <path d="M-77-20V-39Q-77-61-55-62H51Q63-62 69-52Q-28-48-77-20" fill="#fff" opacity=".09"/>
+ <path d="M-47 -9q15-23 30 0M17-9q15-23 30 0" stroke="#e6ff1f" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M-13 13q13 11 26 0" fill="none" stroke="#e6ff1f" stroke-width="7" stroke-linecap="round"/>
+ <use xlink:href="#knob" transform="translate(-41 60)"/><use xlink:href="#knob" transform="translate(-2 60)"/><use xlink:href="#knob" transform="translate(37 60)"/>
+ <circle cy="-123" r="23" fill="url(#shell1)" stroke="#2f5703" stroke-width="2"/>
+ <path d="M-17-129Q-14-140-4-141" stroke="#fff" stroke-width="2.7" fill="none"/>
+ <path d="M-13-123H13M0-136V-110" stroke="#080813" stroke-width="7"/>
+</g>
+<linearGradient id="shell2" x2=".38" y2="1"><stop offset="0.000" stop-color="#dfa5ff"/><stop offset="0.250" stop-color="#a855ff"/><stop offset="0.500" stop-color="#781ac3"/><stop offset="0.750" stop-color="#781ac3"/><stop offset="1.000" stop-color="#411071"/></linearGradient>
+
+<g id="bot2">
+ <rect x="-60" y="84" width="120" height="20" rx="9" fill="url(#steel)"/>
+ <use xlink:href="#jaw" transform="translate(0 0)"/><use xlink:href="#jaw" transform="scale(-1 1)"/>
+ <rect x="-10" y="-117" width="20" height="40" fill="url(#steel)"/>
+ <rect x="-105" y="-89" width="210" height="189" rx="43" fill="#411071" stroke="#050711" stroke-width="3"/>
+ <rect x="-105" y="-94" width="207" height="186" rx="43" fill="url(#shell2)" stroke="#781ac3" stroke-width="2"/>
+ <rect x="-100" y="-90" width="195" height="178" rx="39" fill="none" stroke="#dfa5ff" stroke-width="2" opacity=".48"/>
+ <path d="M-96-58Q-91-86-63-87H40" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".87" fill="none"/>
+ <path d="M-103 38H100" stroke="#dfa5ff" stroke-width="2"/>
+ <rect x="-86" y="-71" width="168" height="105" rx="29" stroke="#411071" stroke-width="4" fill="#05060a"/>
+ <rect x="-80" y="-66" width="157" height="94" rx="24" stroke="#3a3b41" stroke-width="1.6" fill="url(#glass)"/>
+ <path d="M-77-20V-39Q-77-61-55-62H51Q63-62 69-52Q-28-48-77-20" fill="#fff" opacity=".09"/>
+ <path d="M-32-21v18M18-7l20-10" stroke="#e6ff1f" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M-13 13q13 11 26 0" fill="none" stroke="#e6ff1f" stroke-width="7" stroke-linecap="round"/>
+ <use xlink:href="#knob" transform="translate(-41 60)"/><use xlink:href="#knob" transform="translate(-2 60)"/><use xlink:href="#knob" transform="translate(37 60)"/>
+ <circle cy="-123" r="23" fill="url(#shell2)" stroke="#411071" stroke-width="2"/>
+ <path d="M-17-129Q-14-140-4-141" stroke="#fff" stroke-width="2.7" fill="none"/>
+ <path d="M-13-123H13M0-136V-110" stroke="#080813" stroke-width="7"/>
+</g>
+<linearGradient id="shell3" x2=".38" y2="1"><stop offset="0.000" stop-color="#ffd28a"/><stop offset="0.250" stop-color="#ff9020"/><stop offset="0.500" stop-color="#ed5707"/><stop offset="0.750" stop-color="#ed5707"/><stop offset="1.000" stop-color="#872605"/></linearGradient>
+
+<g id="bot3">
+ <rect x="-60" y="84" width="120" height="20" rx="9" fill="url(#steel)"/>
+ <use xlink:href="#jaw" transform="translate(0 0)"/><use xlink:href="#jaw" transform="scale(-1 1)"/>
+ <rect x="-10" y="-117" width="20" height="40" fill="url(#steel)"/>
+ <rect x="-105" y="-89" width="210" height="189" rx="43" fill="#872605" stroke="#050711" stroke-width="3"/>
+ <rect x="-105" y="-94" width="207" height="186" rx="43" fill="url(#shell3)" stroke="#ed5707" stroke-width="2"/>
+ <rect x="-100" y="-90" width="195" height="178" rx="39" fill="none" stroke="#ffd28a" stroke-width="2" opacity=".48"/>
+ <path d="M-96-58Q-91-86-63-87H40" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".87" fill="none"/>
+ <path d="M-103 38H100" stroke="#ffd28a" stroke-width="2"/>
+ <rect x="-86" y="-71" width="168" height="105" rx="29" stroke="#872605" stroke-width="4" fill="#05060a"/>
+ <rect x="-80" y="-66" width="157" height="94" rx="24" stroke="#3a3b41" stroke-width="1.6" fill="url(#glass)"/>
+ <path d="M-77-20V-39Q-77-61-55-62H51Q63-62 69-52Q-28-48-77-20" fill="#fff" opacity=".09"/>
+ <path d="M-32-23v16M32-23v16" stroke="#e6ff1f" stroke-width="13" fill="none" stroke-linecap="round"/><ellipse cy="15" rx="9" ry="10" fill="#e6ff1f"/>
+ <use xlink:href="#knob" transform="translate(-41 60)"/><use xlink:href="#knob" transform="translate(-2 60)"/><use xlink:href="#knob" transform="translate(37 60)"/>
+ <circle cy="-123" r="23" fill="url(#shell3)" stroke="#872605" stroke-width="2"/>
+ <path d="M-17-129Q-14-140-4-141" stroke="#fff" stroke-width="2.7" fill="none"/>
+ <path d="M-13-123H13M0-136V-110" stroke="#080813" stroke-width="7"/>
+</g>
+</defs>
+<rect width="1280" height="272" rx="22" fill="url(#sky)"/>
+<rect width="1280" height="272" rx="22" fill="url(#dots)"/>
+<path d="M269 91h126m-11-10 11 10-11 10" stroke="#57ddff" stroke-width="3" fill="none" opacity=".83" stroke-linecap="round"/><path d="M577 91h126m-11-10 11 10-11 10" stroke="#57ddff" stroke-width="3" fill="none" opacity=".83" stroke-linecap="round"/><path d="M885 91h126m-11-10 11 10-11 10" stroke="#57ddff" stroke-width="3" fill="none" opacity=".83" stroke-linecap="round"/><ellipse cx="178" cy="94" rx="130" ry="97" fill="url(#beam)" opacity=".56"/><ellipse cx="178" cy="157" rx="67" ry="8" fill="none" stroke="#FF5264" stroke-width="2" opacity=".75"/><use xlink:href="#bot0" transform="translate(178 87) rotate(-9) scale(0.448)"/><text x="178" y="211" fill="#F4F8FF" font-family="Arial, sans-serif" font-weight="700" font-size="32" text-anchor="middle" letter-spacing="-1">Pick a part</text>
+<text x="178" y="246" fill="#cbdcee" font-family="Arial, sans-serif" font-weight="400" font-size="22" text-anchor="middle" letter-spacing="0">Find its OD number</text>
+<rect x="146" y="267" width="64" height="5" fill="#FF5264"/><ellipse cx="486" cy="94" rx="130" ry="97" fill="url(#beam)" opacity=".56"/><ellipse cx="486" cy="157" rx="67" ry="8" fill="none" stroke="#FF932D" stroke-width="2" opacity=".75"/><use xlink:href="#bot3" transform="translate(486 87) rotate(6) scale(0.448)"/><text x="486" y="211" fill="#F4F8FF" font-family="Arial, sans-serif" font-weight="700" font-size="32" text-anchor="middle" letter-spacing="-1">Measure</text>
+<text x="486" y="246" fill="#cbdcee" font-family="Arial, sans-serif" font-weight="400" font-size="22" text-anchor="middle" letter-spacing="0">Record the interfaces</text>
+<rect x="454" y="267" width="64" height="5" fill="#FF932D"/><ellipse cx="794" cy="94" rx="130" ry="97" fill="url(#beam)" opacity=".56"/><ellipse cx="794" cy="157" rx="67" ry="8" fill="none" stroke="#BD77FF" stroke-width="2" opacity=".75"/><use xlink:href="#bot2" transform="translate(794 87) rotate(-7) scale(0.448)"/><text x="794" y="211" fill="#F4F8FF" font-family="Arial, sans-serif" font-weight="700" font-size="32" text-anchor="middle" letter-spacing="-1">Model</text>
+<text x="794" y="246" fill="#cbdcee" font-family="Arial, sans-serif" font-weight="400" font-size="22" text-anchor="middle" letter-spacing="0">Export a STEP file</text>
+<rect x="762" y="267" width="64" height="5" fill="#BD77FF"/><ellipse cx="1102" cy="94" rx="130" ry="97" fill="url(#beam)" opacity=".56"/><ellipse cx="1102" cy="157" rx="67" ry="8" fill="none" stroke="#AFFF38" stroke-width="2" opacity=".75"/><use xlink:href="#bot1" transform="translate(1102 87) rotate(9) scale(0.448)"/><text x="1102" y="211" fill="#F4F8FF" font-family="Arial, sans-serif" font-weight="700" font-size="32" text-anchor="middle" letter-spacing="-1">Request review</text>
+<text x="1102" y="246" fill="#cbdcee" font-family="Arial, sans-serif" font-weight="400" font-size="22" text-anchor="middle" letter-spacing="0">Share your evidence</text>
+<rect x="1070" y="267" width="64" height="5" fill="#AFFF38"/></svg>

@@ -1,3 +1,5 @@
+[![Open Dedica • KUMPAS and an illustrated espresso machine with a side reservoir](docs/img/kumpas-dedica.svg)](variants/open-dedica-v2/README.md "Explore the three V2 layouts")
+
 # Open Dedica — open-source DIY espresso machine
 
 Open Dedica is an open hardware project for DIY espresso machines built around De'Longhi Dedica EC685 components. The [donor CAD library](step/) and [printed chassis](chassis/) provide a reference for builders exploring different enclosures.
@@ -87,6 +89,8 @@ Tank → flowmeter → ULKA pump → 3-way valve (bypass back to tank) → therm
 [![Scan to STEP progress](docs/img/step_progress.svg)](docs/STEP_PROGRESS.md)
 
 ## How to help
+
+[![Choose an OD part, measure its interfaces, export the STEP model and share evidence for review](docs/img/kumpas-contribute.svg)](CONTRIBUTING.md "Read the contribution guide")
 
 Have a donor machine? Start with [drip tray and float measurements](https://github.com/mikbalarikan/open-dedica/issues/9). Have fabrication experience? Review a [DIY brief](variants/README.md) and share tooling limits or an itemised estimate. Check [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR.
 
